@@ -1,17 +1,21 @@
 {
- "updated_at": "2026-11-29T01:49:59.959920+00:00",
+ "updated_at": "2026-11-30T02:24:56.904860+00:00",
  "kpi": {
-  "articles_7d": 741,
-  "articles_prev_7d": 638,
-  "sources_7d": 332,
-  "articles_30d": 3130,
-  "total_articles": 15905,
+  "articles_7d": 823,
+  "articles_prev_7d": 617,
+  "sources_7d": 365,
+  "articles_30d": 3144,
+  "total_articles": 16026,
   "oldest_news": "1970-01-01"
  },
  "wordcloud": [
   [
    "xpeng",
-   61
+   63
+  ],
+  [
+   "samsung",
+   54
   ],
   [
    "china",
@@ -19,71 +23,107 @@
   ],
   [
    "開発",
-   35
+   42
+  ],
+  [
+   "ces",
+   39
   ],
   [
    "iron",
-   33
+   34
   ],
   [
    "launches",
-   27
+   28
   ],
   [
    "技術",
-   24
+   28
   ],
   [
    "中国",
-   24
-  ],
-  [
-   "nvidia",
-   22
+   26
   ],
   [
    "現場",
-   22
+   24
+  ],
+  [
+   "工場",
+   24
   ],
   [
    "unveils",
+   23
+  ],
+  [
+   "韓国",
+   22
+  ],
+  [
+   "nvidia",
+   21
+  ],
+  [
+   "事業",
    21
   ],
   [
    "production",
-   20
-  ],
-  [
-   "事業",
-   20
-  ],
-  [
-   "韓国",
-   18
-  ],
-  [
-   "工場",
-   18
-  ],
-  [
-   "raises",
-   17
+   21
   ],
   [
    "世界",
-   17
+   20
+  ],
+  [
+   "導入",
+   19
+  ],
+  [
+   "electronics",
+   19
+  ],
+  [
+   "raises",
+   18
   ],
   [
    "時代",
-   17
+   18
+  ],
+  [
+   "unveil",
+   18
+  ],
+  [
+   "debut",
+   18
   ],
   [
    "korea",
    16
   ],
   [
-   "導入",
+   "plans",
    16
+  ],
+  [
+   "日本",
+   15
+  ],
+  [
+   "公開",
+   15
+  ],
+  [
+   "january",
+   15
+  ],
+  [
+   "industrial",
+   14
   ],
   [
    "日立",
@@ -94,19 +134,15 @@
    14
   ],
   [
-   "technology",
-   13
-  ],
-  [
-   "日本",
-   13
-  ],
-  [
-   "unitree",
+   "world",
    13
   ],
   [
    "stocks",
+   13
+  ],
+  [
+   "産業",
    13
   ],
   [
@@ -115,10 +151,18 @@
   ],
   [
    "活用",
-   12
+   13
   ],
   [
-   "企業",
+   "unitree",
+   13
+  ],
+  [
+   "tesla",
+   13
+  ],
+  [
+   "technology",
    12
   ],
   [
@@ -126,7 +170,23 @@
    12
   ],
   [
-   "industrial",
+   "戦略",
+   12
+  ],
+  [
+   "実証",
+   12
+  ],
+  [
+   "work",
+   12
+  ],
+  [
+   "企業",
+   12
+  ],
+  [
+   "CES",
    12
   ],
   [
@@ -134,7 +194,11 @@
    12
   ],
   [
-   "work",
+   "data",
+   11
+  ],
+  [
+   "south",
    11
   ],
   [
@@ -142,7 +206,19 @@
    11
   ],
   [
-   "産業",
+   "データ",
+   11
+  ],
+  [
+   "人間",
+   11
+  ],
+  [
+   "one",
+   11
+  ],
+  [
+   "space",
    11
   ],
   [
@@ -154,23 +230,15 @@
    11
   ],
   [
-   "automation",
+   "サムスン",
+   11
+  ],
+  [
+   "model",
    10
   ],
   [
-   "tesla",
-   10
-  ],
-  [
-   "cars",
-   10
-  ],
-  [
-   "data",
-   10
-  ],
-  [
-   "south",
+   "million",
    10
   ],
   [
@@ -180,134 +248,158 @@
   [
    "group",
    10
-  ],
-  [
-   "戦略",
-   10
-  ],
-  [
-   "未来",
-   10
-  ],
-  [
-   "実証",
-   10
-  ],
-  [
-   "提携",
-   10
-  ],
-  [
-   "調達",
-   10
-  ],
-  [
-   "開催",
-   10
-  ],
-  [
-   "量産",
-   10
-  ],
-  [
-   "ces",
-   10
-  ],
-  [
-   "one",
-   10
-  ],
-  [
-   "space",
-   10
-  ],
-  [
-   "yyforce",
-   10
-  ],
-  [
-   "targets",
-   10
-  ],
-  [
-   "samsung",
-   10
-  ],
-  [
-   "price",
-   10
-  ],
-  [
-   "実装",
-   9
-  ],
-  [
-   "市場",
-   9
-  ],
-  [
-   "company",
-   9
   ]
  ],
  "today_top5": [
   {
-   "title": "人型ロボット、工場配備2万5000台へ 二足歩行と車輪型で標準争い",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBnMl9RY1Ftdi1hbGs1ZHUzVXQtQzNPSVdsQUhRMlNNNUVvWXVaaTRYa2RoMjNUWnpGRC1pUkUwd1RQdXkwNExHbUgxVDZwNks3cFQyZzk5VlMycnNNYWFpMjJEVlFqRE5YSjdWR3BWYWR4cjFC?oc=5",
+   "title": "Samsung Electronics Plans Humanoid Robot Debut at CES in January",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPLUxRNmd6VngtSzl3bFRncmtLcjZ4dW9qT0IwczlSRnVUQ0RwSm90NHlrb1RsWEtoTC1GWWo0WVUxVUhLVGx5cFM3VXBJTDFmQm1aYVVleXNyM056eGp3a3I1TTRGYy1IS3BLbGhhRkdGcHVxNXp3cVdsSmJ2ZWdBS3FwQXd2YmtnVENpblQ0VF9OZlpUZjNzNXBHN2htdVBMOUJoQVp4ZFJfYWFuWXRSTWJPbWQ5cFo5?oc=5",
+   "source": "marketscreener.com",
+   "published": "2026-11-30T00:52:12+00:00",
+   "count": 15,
+   "sources": [
+    "700WLW",
+    "BigGo Finance",
+    "Crypto Briefing",
+    "Forbes Middle East",
+    "Investing.com",
+    "Korea JoongAng Daily"
+   ],
+   "score": 14.68
+  },
+  {
+   "title": "Samsung Prepares to Unveil Humanoid Robot Model",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWWUxOXVLNUpDZkpTbXgxNG15YmlPRnZiRnZjUDVmTlVyaXpDakNGU0dWZHRCcXQ2dkVDa1Fma3pOQXo4UE9UbEJna2htQlAtS0ZNYzZUYmdkSzV6OW1LS25qNlg4VFdmR3FIYmV1LWtPYWdiYU1tVk5sM1lqSjBWckQxWldEZGxJdkg4NzNVcFVXcjFibXRrb3NrbVY0VGQxR1d1TGFBRjk?oc=5",
+   "source": "PYMNTS.com",
+   "published": "2026-11-30T00:21:34+00:00",
+   "count": 5,
+   "sources": [
+    "Breakingthenews.net",
+    "BusinessToday Malaysia",
+    "Korea IT Times",
+    "PYMNTS.com",
+    "صحيفة مال"
+   ],
+   "score": 4.86
+  },
+  {
+   "title": "フィジカルＡＩで造船再生 ロボット熟練工化 日米連携、川重やＪＭＵも研究",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1WNFFIS3RxY2s5TUo2RkVDTkpBMWlPSWozZHNYMmVvemxRazVmLTE4VjFJTm9BZWxEOEhhT2NSUC05SEc3R0VaaF9xT3ByN25wWDlDb2U3WkpyQWxDamc?oc=5",
+   "source": "福井新聞社",
+   "published": "2026-11-29T20:00:00+00:00",
+   "count": 5,
+   "sources": [
+    "佐賀新聞",
+    "北國新聞",
+    "北日本新聞webunプラス",
+    "山陰中央新報デジタル",
+    "福井新聞社"
+   ],
+   "score": 4.57
+  },
+  {
+   "title": "サムスン電子、来年1月のCESで初の自社開発ヒューマノイドロボットを公開へ",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBvNjlDc20tUnoxWE9PMGRLd1dUMUZhN0JQYlNiaXVubVczOFpWMTlRR3lQLUJBYkg4Y1UyaUQ1MHN0Rkt5WFdleW9iNzBCeER6TkJ6OGp5THhmYlRuem5ERVFUM1FKV29HTHRxZmQwLTFUYS1s?oc=5",
    "source": "BigGo ファイナンス",
-   "published": "2026-11-29T01:35:00+00:00",
-   "count": 1,
+   "published": "2026-11-29T15:25:00+00:00",
+   "count": 4,
    "sources": [
-    "BigGo ファイナンス"
+    "BigGo ファイナンス",
+    "Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
+    "매일경제"
    ],
-   "score": 1.0
+   "score": 3.43
   },
   {
-   "title": "猛スピードでＡＩロボ開発する中国、このままだと他国は「下請け」に…日本は「負けられない戦い」へ総力戦",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9jVDUxWkNaYjZ0b2QwVF9TbnlxaVRKbEd4WlVuZDJmTWlzT3Uya3M3Y25nc255RWp3UC15MEs4NlVyV1p6YTl4Nm42UjNOZS1NRDdlbzJBT001MTRQcnZzaFZfNUd1QkZ6MnFYVk1tOGlmdw?oc=5",
-   "source": "Infoseek",
-   "published": "2026-11-29T01:30:00+00:00",
-   "count": 1,
+   "title": "造船業再生へ「フィジカルＡＩ」",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9hUElfNVhIbHdfWXpuNGlNVElTSFYwTW0tLWQ1OFNLQmZwQzNORFhjZllLSkZJdjNoT1ZiLXB2NmV2UzlCS2F4cXBWdV9mdDYwTnpFaF9IZWpQWGFwVHFJLXF6eUtMMFM1Q0M0c0xYQ29UU2lfSmhqbg?oc=5",
+   "source": "デイリースポーツ",
+   "published": "2026-11-29T06:08:00+00:00",
+   "count": 4,
    "sources": [
-    "Infoseek"
+    "Yahoo!ニュース",
+    "デイリースポーツ",
+    "南日本新聞",
+    "西日本新聞me"
    ],
-   "score": 1.0
-  },
-  {
-   "title": "Intended deals top 175 bln yuan at China Hi-Tech Fair",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5zQ1ZocVp3R191blRiN09FWVdsc0hiSUkyTnFHTVlSZ0lGQjNNcDFHVGZqMlo4M3JUdWptM2JjbV9NMFByQXFPb0h0YlNtY0Izd3BsM2pTMk13N3FwSG03X1R3?oc=5",
-   "source": "Global Times",
-   "published": "2026-11-28T23:55:00+00:00",
-   "count": 1,
-   "sources": [
-    "Global Times"
-   ],
-   "score": 0.97
-  },
-  {
-   "title": "韓国サムスン電子、ロボット開発の幹部2人を登用…CESで人型ロボット初公開との観測（KOREA WAVE）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5QRWJFcWhRVU1nTWU2TzdSc3JLWjgyRnJ5V3dlTEVHOUI3a3h0cWJzeWdkM0FEVDNCT25KcER3ZmtxSjNwMDIyOGpscTdRWV9GVkpSQlpGbGcwOUJNOFk5YTBQWWV6U2Jua3ZScWd4QzZGNVRBMnZ3dk5ENFZDQU0?oc=5",
-   "source": "Yahoo!ニュース",
-   "published": "2026-11-28T23:13:54+00:00",
-   "count": 1,
-   "sources": [
-    "Yahoo!ニュース"
-   ],
-   "score": 0.96
-  },
-  {
-   "title": "Hyundai Motor GroupとSamsung Electronics、ヒューマノイド量産競争…部品供給網が勝負の分かれ目に",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5qbHU5R0Z5U1B4ZF9kMXNHbDJCOTVvZFc1VGpuUDV5aGR0aGlPTGRDdDBxSk12cDVGNURMa1VBNHg0TS1OYW85YTRUdUdpR28zT2hWR0hjZ0tLVGZpWFNFTnZHQ055YndfMU1QdDZjMjJCNzNF?oc=5",
-   "source": "BigGo ファイナンス",
-   "published": "2026-11-28T22:55:00+00:00",
-   "count": 1,
-   "sources": [
-    "BigGo ファイナンス"
-   ],
-   "score": 0.96
+   "score": 3.02
   }
  ],
  "hot_news": [
+  {
+   "title": "Samsung Electronics Plans Humanoid Robot Debut at CES in January",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPLUxRNmd6VngtSzl3bFRncmtLcjZ4dW9qT0IwczlSRnVUQ0RwSm90NHlrb1RsWEtoTC1GWWo0WVUxVUhLVGx5cFM3VXBJTDFmQm1aYVVleXNyM056eGp3a3I1TTRGYy1IS3BLbGhhRkdGcHVxNXp3cVdsSmJ2ZWdBS3FwQXd2YmtnVENpblQ0VF9OZlpUZjNzNXBHN2htdVBMOUJoQVp4ZFJfYWFuWXRSTWJPbWQ5cFo5?oc=5",
+   "source": "marketscreener.com",
+   "published": "2026-11-30T00:52:12+00:00",
+   "count": 19,
+   "sources": [
+    "700WLW",
+    "BigGo Finance",
+    "Chosunbiz",
+    "Crypto Briefing",
+    "Forbes Middle East",
+    "Investing.com"
+   ],
+   "score": 18.6
+  },
+  {
+   "title": "Samsung Prepares to Unveil Humanoid Robot Model",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWWUxOXVLNUpDZkpTbXgxNG15YmlPRnZiRnZjUDVmTlVyaXpDakNGU0dWZHRCcXQ2dkVDa1Fma3pOQXo4UE9UbEJna2htQlAtS0ZNYzZUYmdkSzV6OW1LS25qNlg4VFdmR3FIYmV1LWtPYWdiYU1tVk5sM1lqSjBWckQxWldEZGxJdkg4NzNVcFVXcjFibXRrb3NrbVY0VGQxR1d1TGFBRjk?oc=5",
+   "source": "PYMNTS.com",
+   "published": "2026-11-30T00:21:34+00:00",
+   "count": 5,
+   "sources": [
+    "Breakingthenews.net",
+    "BusinessToday Malaysia",
+    "Korea IT Times",
+    "PYMNTS.com",
+    "صحيفة مال"
+   ],
+   "score": 4.86
+  },
+  {
+   "title": "フィジカルＡＩで造船再生 ロボット熟練工化 日米連携、川重やＪＭＵも研究",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1WNFFIS3RxY2s5TUo2RkVDTkpBMWlPSWozZHNYMmVvemxRazVmLTE4VjFJTm9BZWxEOEhhT2NSUC05SEc3R0VaaF9xT3ByN25wWDlDb2U3WkpyQWxDamc?oc=5",
+   "source": "福井新聞社",
+   "published": "2026-11-29T20:00:00+00:00",
+   "count": 5,
+   "sources": [
+    "佐賀新聞",
+    "北國新聞",
+    "北日本新聞webunプラス",
+    "山陰中央新報デジタル",
+    "福井新聞社"
+   ],
+   "score": 4.57
+  },
+  {
+   "title": "Samsung Electronics、初のヒューマノイドロボットをCESで披露へ",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeVRNeXZPclVBcFA2eW5obk5qRlQ0WGdhTk1xMHBSZjMwOFMzMXFFdDVPOWZGWjBqQWI0bTQ3ZHVLYVAwNkxLOUNsWlppekVyX0pzNnBWNU4xdENTOWE3S3p0cG1saG9rM052TnNWZGhQNkNaalRNUnJVRFRfd0hJYkxYbnRRaUxDeXozMzNHR0x0bk05ZFVaY3pneElTdl9oUXBvcnA3VzYtemJZZHd2ODlIeVY?oc=5",
+   "source": "디지털투데이",
+   "published": "2026-11-29T06:27:07+00:00",
+   "count": 5,
+   "sources": [
+    "BigGo ファイナンス",
+    "Mezha.net",
+    "Unite.AI",
+    "디지털투데이",
+    "조선일보"
+   ],
+   "score": 3.79
+  },
+  {
+   "title": "サムスン電子、来年1月のCESで初の自社開発ヒューマノイドロボットを公開へ",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBvNjlDc20tUnoxWE9PMGRLd1dUMUZhN0JQYlNiaXVubVczOFpWMTlRR3lQLUJBYkg4Y1UyaUQ1MHN0Rkt5WFdleW9iNzBCeER6TkJ6OGp5THhmYlRuem5ERVFUM1FKV29HTHRxZmQwLTFUYS1s?oc=5",
+   "source": "BigGo ファイナンス",
+   "published": "2026-11-29T15:25:00+00:00",
+   "count": 4,
+   "sources": [
+    "BigGo ファイナンス",
+    "Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
+    "매일경제"
+   ],
+   "score": 3.43
+  },
   {
    "title": "自律型AI実装で工場高度化、アマダと日立製作所が協業",
    "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5UMVhfMXdmWTNOOEQ3LWpKU0dJcEltTlZCRExzejY0NUFSbXdVV3pWN3JvLWd3dlkzVG8zeENKa25tZw?oc=5",
@@ -320,132 +412,63 @@
     "ニュースイッチ by 日刊工業新聞社",
     "ロボスタ"
    ],
-   "score": 4.68
+   "score": 3.32
   },
   {
-   "title": "The ‘Iron’ age: XPeng prepares for mass production of its humanoid robot",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWTdrdHQ5QjNGdFUwdEFyM3RCZmhscDRQbVN5THZoYzlFdXBSVEtvQXBrWUhCMUwyenp2M3V6UnB5cUUwU3VtQ3hVOXhSY3ROdkFKY2tvcWNGZExESm1MOVFrZWpyay16UG16cHl6ZXlNNkt6U1p2STg5anJ0TEhzYzMtODVQM1lTYkc2QWcxaUtILUhuWEpla2djMzlTa011MlRmZm5Ha0tBTlc1SlBuOXY3VlNWLUp3RXJFZFhVU2RXM1lp?oc=5",
-   "source": "Robotics & Automation News",
-   "published": "2026-11-27T19:14:21+00:00",
+   "title": "造船業再生へ「フィジカルＡＩ」",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9hUElfNVhIbHdfWXpuNGlNVElTSFYwTW0tLWQ1OFNLQmZwQzNORFhjZllLSkZJdjNoT1ZiLXB2NmV2UzlCS2F4cXBWdV9mdDYwTnpFaF9IZWpQWGFwVHFJLXF6eUtMMFM1Q0M0c0xYQ29UU2lfSmhqbg?oc=5",
+   "source": "デイリースポーツ",
+   "published": "2026-11-29T06:08:00+00:00",
    "count": 4,
    "sources": [
-    "Robotics & Automation News",
-    "Yahoo Finance",
-    "digitimes",
-    "grafa.com"
+    "Yahoo!ニュース",
+    "デイリースポーツ",
+    "南日本新聞",
+    "西日本新聞me"
    ],
-   "score": 2.62
+   "score": 3.02
   },
   {
-   "title": "Ambarella and Liquid AI partner to bring agentic AI to edge devices",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaTgzU2JOZkowMkVRX1FlaE1IaHROLUppc2diXzh6YlU5OXdYN1Jza2FGR3RQM0x4OXFwTFFyV29RWEYzNmliWkh3SFVDNkV2QUZSSXRVSHBNWkNLNE51T2t5WEVueW9rSUkyb3Y4THgxNklXWEw0TE5vSW1nTkVmdER5VjUxc2dWakswZXg3eEhFNnJ4NU05bjJhZGFackktRHhxUjZEaGxLeW51dktPMlZyMA?oc=5",
-   "source": "New Electronics",
-   "published": "2026-11-27T11:26:33+00:00",
-   "count": 4,
-   "sources": [
-    "GlobeNewswire",
-    "Investing.com",
-    "New Electronics",
-    "Yahoo Finance"
-   ],
-   "score": 2.35
-  },
-  {
-   "title": "UPDATE: YYForce (NASDAQ: YFOR) Launches Trained Humanoid Robot for Hotel Concierge Service Using NVIDIA Jetson and Isaac Sim",
-   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPZW82VTAtb3MtVm9xcDNZMzJaa21iLWFxSm5SZnh4cXE0TTY0MHY3MGFXOXFLN2Z1UFl3VUtGdjl4dmQ5UDlDdlpNTjZmY0JyS0dkM3kyWGV3Vnh2VWQ2Z0l5V0pYV2pHdE5NbzY5RU5EdkpVQ3RnRU1CWmtUZTIwMVcwWGVsR0VDaEZTbFlIV0xQQlBjODJKdUMtUkxMZ3UtclBITkpmSnFERDZmM2VubEU5bExZMVY5VVZuekRfOUlUb29MeGxnNFgtT2dYZjV6dGprcU05SWtHQ1lsX3Fjb196NU5QdW10R2FtZGg1cEdZVXUxbUN1SlRqcmptTmxNT0xtMTc0T0E3aTA?oc=5",
-   "source": "markets.businessinsider.com",
-   "published": "2026-11-26T15:49:55+00:00",
-   "count": 5,
-   "sources": [
-    "GlobeNewswire",
-    "Yahoo Finance",
-    "markets.businessinsider.com"
-   ],
-   "score": 2.23
-  },
-  {
-   "title": "レッドクリフ、アステリアと資本業務提携 フィジカルAI時代の先端ロボットソリューションで協業",
-   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1hUHpBMGpJMk9zOFY1ei1KYkM5YnFTaHFzc1BXY2RKOGhyaDhaOW9RZF9qQy1YN3ZGNS1oQUpmZXBQTjlfR3Fj?oc=5",
-   "source": "MEDIAMIXI",
-   "published": "2026-11-27T03:33:14+00:00",
-   "count": 4,
-   "sources": [
-    "MEDIAMIXI",
-    "https://kabu-ir.com/",
-    "redcliff-inc.co.jp",
-    "アステリア株式会社"
-   ],
-   "score": 2.1
-  },
-  {
-   "title": "XPENG’s WorldGPT: One AI Model for Cars, Robots, and Drones",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUGFDTVhsTWZUOFhxZm5JRkFaclhJa0Q0MUotSFNPbGVweG5oVDgzQXQwVjJCSW1UcmpoR094aXlnalJkYWliQWdENEZUaTVjMTZKNDAwWkFPUmlEdmp0b210dUU2ZEFOTm5VVFJMUEZBLTE2X1BIRTlNUTl2YTdGQjdyMnpSeFk?oc=5",
-   "source": "TechRepublic",
-   "published": "2026-11-26T19:47:57+00:00",
-   "count": 4,
-   "sources": [
-    "Automotive World",
-    "Gasgoo",
-    "TechRepublic",
-    "XPENG"
-   ],
-   "score": 1.89
-  },
-  {
-   "title": "Xpeng unveils Iron humanoid robot, targets tens of thousands of sales in 2027",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOeFhUQkVobWk3VXE4TzRhVWV3VVVDWTJSNzFPbktjQzhTV2FrbHlkM2tFNkNlYTFRajlUM1lITmpNSGE4dzFua0FPYmd0VFhZNGhVMTcwQnpXNTNLWkJlemExR19lZTJHM1RRT0xZYnF4MnBtUjdVNW9BMHBxWl94eU45OA?oc=5",
-   "source": "Mezha.net",
-   "published": "2026-11-27T16:15:42+00:00",
+   "title": "Xpeng’s IRON humanoid robot to cost about the same as an EV",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbTF4eW12c1lPN1pzdGFKcXY5Wmh0ZnVrS19qNHlBOGkxTkN1RV8xejdCdl90eVdsTlR0Q2pCZFVndUt4TGFUaGd0d1dhRVFXMnY4cko4MHdWLTZ2UDdXMXZseWdXbmdJWGVYTE9zS0FLcXdPM09rTU95ZzBqV2lEQkhuSkJWWWdyTVZsRjZrWQ?oc=5",
+   "source": "Jing Daily",
+   "published": "2026-11-29T18:54:32+00:00",
    "count": 3,
    "sources": [
-    "Mezha.net",
-    "Superpower Daily",
-    "The Rundown AI"
+    "Bloomberg.com",
+    "Jing Daily",
+    "Xinhua"
    ],
-   "score": 1.88
+   "score": 2.7
   },
   {
-   "title": "Goldman Sachs Sees 48% Overvaluation Risk in Unitree Shares",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcmtOUmhUTU1ucFZvSG83QlR3ZjR4SDdRbTA3YjR0SFd4Y01DSnRyV3dDeDZNUEVxQzNzSU1iODRydklzZ1lISl9LUmtRRy0xeDJoNHZaX2dUbW82MVg1MDVpelVLbFpEUTkyTTdCV0xxVTdkWmhqeDUtMGhnU21vZTNtUnVVQXZqWnc?oc=5",
-   "source": "ForkLog",
-   "published": "2026-11-28T14:34:37+00:00",
+   "title": "Samsung Will Reportedly Reveal Its First Humanoid Robot At CES",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSGRJTEd3YUxhM2dDZjFKUlpFVHJmSTRBWWthWTVUZGF1Qlh3ODNnbUVOYmRNckdfY3pkUHZ5VWdfMDNIckJNZzhqbW5XZ3JCRjhBSXA5VHdncnRnNEpDOWFlbExTV25PclltclhzTi12N3dUcUl6aFBLUURuNmE1U1hEYndibkkyanhKWVB2bEMxei1xZmVSRTFzOVI?oc=5",
+   "source": "Engadget",
+   "published": "2026-11-29T17:43:03+00:00",
+   "count": 3,
+   "sources": [
+    "BigGo Finance",
+    "Dawan Africa",
+    "Engadget"
+   ],
+   "score": 2.66
+  },
+  {
+   "title": "Samsung to Deploy Humanoid Robots in Factories by 2030",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbGJEYUxRai0zdWl0UTJuU0JuUFVvVlQ1cTBWNHB6Zk02amVBbFMwM0ZNeDJaSjl1TVVBeUFxOVVkNDFwNzMzWWVwOEN5R210QldfekxLazR0bkxBdGt0ekRXRHZhN1dXOWQ1ZXF1YUpsMnh1RUw3ZHpqZ0FHOEdrTU5rbmg4UWdyRzBkenQwb0pmY1BiZzAwNE16dHE?oc=5",
+   "source": "Seoul Economic Daily",
+   "published": "2026-11-30T01:30:53+00:00",
    "count": 2,
    "sources": [
-    "ForkLog",
-    "South China Morning Post"
+    "Seoul Economic Daily",
+    "조선일보"
    ],
-   "score": 1.71
-  },
-  {
-   "title": "Robbyant Open-Sources AI Models for Robot Mapping and Autonomous Navigation",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWDNxMDVsNGFNb2Jiem56M0l5N2ctb0NPUUNMOWMxZVByaDNMclE2eUIwMnVNVmJvdjlMWDVaTTlMeUVrT3BCYnVVX3BPR0JrS2hFRmU4OFlyczI2RWZaMWZOUTlHZ3EtbVl3WGFiaS00dGVQV0c1ZEpCOHhHSDU2YmhIV3g1cHJiYmd1b2J6azAzUDBLQlV1Mk1QeTFrUGhwSjhSU3M3eWR1SHVoRUtwamlVUQ?oc=5",
-   "source": "AI Insider",
-   "published": "2026-11-28T11:49:16+00:00",
-   "count": 2,
-   "sources": [
-    "AI Insider",
-    "Robotics & Automation News"
-   ],
-   "score": 1.65
-  },
-  {
-   "title": "XPENG Inc. Unveils Turing Physical AI Architecture VLA 3.0 And Debuts Advanced General-Purpose Humanoid Robot IRON",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPM21oUW02dGtUXzNMNjdGYkZfTG11RlpLVXNKX1VaWkdDeVZQRWtBVHdtRXUtZ3Vjei1odzludXh6bTc3Si1BTWk4RnRGYjc2WUhIQ0JsTHRQRUhuaUpRRHhBOVU2YUlXcWRKWjhrZ1ptRE1QYVkzWXJEblpaQ01kNUtVaWhIU0R6UVNwLUxaLWZwZUxDZG04OXVKdkxoVnY3dGZMWmdqaVhDZEhmMkl4SW9QTXhiWXprZmlNZVhXZTMxUjdzUzR5a1lRWlJwTXQyTWNHRFlOZG9VRDFjUU9OcHRFQVlNRkU?oc=5",
-   "source": "marketscreener.com",
-   "published": "2026-11-26T06:51:09+00:00",
-   "count": 4,
-   "sources": [
-    "AI Insider",
-    "Investing News Network",
-    "MLQ.ai",
-    "marketscreener.com"
-   ],
-   "score": 1.58
+   "score": 1.98
   }
  ],
  "trend": {
   "dates": [
-   "2026-10-31",
    "2026-11-01",
    "2026-11-02",
    "2026-11-03",
@@ -474,14 +497,14 @@
    "2026-11-26",
    "2026-11-27",
    "2026-11-28",
-   "2026-11-29"
+   "2026-11-29",
+   "2026-11-30"
   ],
   "series": [
    {
     "id": "physical_ai_en",
     "label": "Physical AI (EN)",
     "values": [
-     11,
      18,
      44,
      33,
@@ -491,7 +514,7 @@
      7,
      12,
      69,
-     47,
+     48,
      48,
      52,
      49,
@@ -510,14 +533,14 @@
      30,
      37,
      5,
-     0
+     11,
+     5
     ]
    },
    {
     "id": "physical_ai_ja",
     "label": "フィジカルAI",
     "values": [
-     7,
      13,
      23,
      17,
@@ -544,16 +567,16 @@
      29,
      34,
      53,
-     27,
-     10,
-     0
+     29,
+     12,
+     21,
+     5
     ]
    },
    {
     "id": "embodied_ai",
     "label": "Embodied AI (EN)",
     "values": [
-     2,
      7,
      13,
      9,
@@ -582,14 +605,14 @@
      11,
      3,
      1,
-     0
+     0,
+     1
     ]
    },
    {
     "id": "humanoid_en",
     "label": "Humanoid robot (EN)",
     "values": [
-     16,
      20,
      45,
      31,
@@ -616,16 +639,16 @@
      35,
      34,
      48,
-     37,
+     38,
      8,
-     0
+     44,
+     9
     ]
    },
    {
     "id": "humanoid_ja",
     "label": "ヒューマノイド (JA)",
     "values": [
-     7,
      9,
      13,
      12,
@@ -653,8 +676,9 @@
      22,
      21,
      27,
-     7,
-     2
+     8,
+     20,
+     4
     ]
    }
   ]
@@ -664,7 +688,7 @@
    "name": "INTEL CORP",
    "core": "INTEL",
    "patents": 1051,
-   "news": 20
+   "news": 18
   },
   {
    "name": "BOSCH GMBH ROBERT",
@@ -688,7 +712,7 @@
    "name": "SAMSUNG ELECTRONICS CO LTD",
    "core": "SAMSUNG ELECTRONICS",
    "patents": 260,
-   "news": 33
+   "news": 76
   },
   {
    "name": "X DEV LLC",
@@ -700,7 +724,7 @@
    "name": "NVIDIA CORP",
    "core": "NVIDIA",
    "patents": 213,
-   "news": 97
+   "news": 94
   },
   {
    "name": "QUALCOMM INC",
