@@ -1,52 +1,60 @@
 {
- "updated_at": "2026-11-30T02:24:56.904860+00:00",
+ "updated_at": "2026-12-01T09:42:29.643483+00:00",
  "kpi": {
-  "articles_7d": 823,
-  "articles_prev_7d": 617,
-  "sources_7d": 365,
-  "articles_30d": 3144,
-  "total_articles": 16026,
+  "articles_7d": 873,
+  "articles_prev_7d": 698,
+  "sources_7d": 395,
+  "articles_30d": 3307,
+  "total_articles": 16255,
   "oldest_news": "1970-01-01"
  },
  "wordcloud": [
   [
-   "xpeng",
-   63
+   "ces",
+   80
   ],
   [
    "samsung",
-   54
+   80
   ],
   [
-   "china",
-   48
+   "xpeng",
+   70
   ],
   [
    "開発",
-   42
+   51
   ],
   [
-   "ces",
-   39
+   "china",
+   50
   ],
   [
    "iron",
-   34
-  ],
-  [
-   "launches",
-   28
-  ],
-  [
-   "技術",
-   28
+   37
   ],
   [
    "中国",
-   26
+   30
   ],
   [
-   "現場",
+   "unveil",
+   30
+  ],
+  [
+   "debut",
+   25
+  ],
+  [
+   "electronics",
+   25
+  ],
+  [
+   "launches",
+   24
+  ],
+  [
+   "世界",
    24
   ],
   [
@@ -58,7 +66,15 @@
    23
   ],
   [
-   "韓国",
+   "技術",
+   23
+  ],
+  [
+   "現場",
+   22
+  ],
+  [
+   "CES",
    22
   ],
   [
@@ -66,63 +82,63 @@
    21
   ],
   [
-   "事業",
+   "公開",
    21
-  ],
-  [
-   "production",
-   21
-  ],
-  [
-   "世界",
-   20
-  ],
-  [
-   "導入",
-   19
-  ],
-  [
-   "electronics",
-   19
-  ],
-  [
-   "raises",
-   18
   ],
   [
    "時代",
-   18
+   20
   ],
   [
-   "unveil",
-   18
+   "事業",
+   20
   ],
   [
-   "debut",
-   18
-  ],
-  [
-   "korea",
-   16
+   "韓国",
+   19
   ],
   [
    "plans",
-   16
+   19
   ],
   [
-   "日本",
-   15
+   "サムスン",
+   19
   ],
   [
-   "公開",
-   15
+   "world",
+   18
+  ],
+  [
+   "production",
+   18
   ],
   [
    "january",
+   18
+  ],
+  [
+   "日本",
+   17
+  ],
+  [
+   "産業",
+   17
+  ],
+  [
+   "導入",
+   17
+  ],
+  [
+   "歩行",
    15
   ],
   [
-   "industrial",
+   "korea",
+   14
+  ],
+  [
+   "実装",
    14
   ],
   [
@@ -134,47 +150,35 @@
    14
   ],
   [
-   "world",
-   13
-  ],
-  [
-   "stocks",
-   13
-  ],
-  [
-   "産業",
-   13
-  ],
-  [
-   "japan",
-   13
-  ],
-  [
-   "活用",
-   13
-  ],
-  [
-   "unitree",
-   13
+   "企業",
+   14
   ],
   [
    "tesla",
+   14
+  ],
+  [
+   "raises",
+   14
+  ],
+  [
+   "人間",
+   14
+  ],
+  [
+   "volvo",
+   14
+  ],
+  [
+   "industrial",
    13
   ],
   [
-   "technology",
-   12
+   "アマダ",
+   13
   ],
   [
-   "development",
-   12
-  ],
-  [
-   "戦略",
-   12
-  ],
-  [
-   "実証",
+   "data",
    12
   ],
   [
@@ -182,294 +186,298 @@
    12
   ],
   [
-   "企業",
+   "automation",
    12
   ],
   [
-   "CES",
+   "cars",
    12
-  ],
-  [
-   "volvo",
-   12
-  ],
-  [
-   "data",
-   11
-  ],
-  [
-   "south",
-   11
-  ],
-  [
-   "industry",
-   11
-  ],
-  [
-   "データ",
-   11
-  ],
-  [
-   "人間",
-   11
   ],
   [
    "one",
-   11
+   12
   ],
   [
-   "space",
-   11
+   "活用",
+   12
+  ],
+  [
+   "再生",
+   12
+  ],
+  [
+   "造船",
+   12
   ],
   [
    "billion",
+   12
+  ],
+  [
+   "unitree",
+   12
+  ],
+  [
+   "global",
    11
   ],
   [
-   "アマダ",
+   "factory",
    11
   ],
   [
-   "サムスン",
+   "technology",
    11
   ],
   [
-   "model",
-   10
+   "学習",
+   11
   ],
   [
-   "million",
-   10
+   "com",
+   11
   ],
   [
-   "edge",
-   10
+   "自動",
+   11
   ],
   [
-   "group",
-   10
+   "targets",
+   11
+  ],
+  [
+   "ubtech",
+   11
   ]
  ],
  "today_top5": [
   {
-   "title": "Samsung Electronics Plans Humanoid Robot Debut at CES in January",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPLUxRNmd6VngtSzl3bFRncmtLcjZ4dW9qT0IwczlSRnVUQ0RwSm90NHlrb1RsWEtoTC1GWWo0WVUxVUhLVGx5cFM3VXBJTDFmQm1aYVVleXNyM056eGp3a3I1TTRGYy1IS3BLbGhhRkdGcHVxNXp3cVdsSmJ2ZWdBS3FwQXd2YmtnVENpblQ0VF9OZlpUZjNzNXBHN2htdVBMOUJoQVp4ZFJfYWFuWXRSTWJPbWQ5cFo5?oc=5",
-   "source": "marketscreener.com",
-   "published": "2026-11-30T00:52:12+00:00",
-   "count": 15,
+   "title": "LG is bringing a two-legged CLOiD robot to CES 2027",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZGxET0JPYjZfcnJxRC1TVEx3a0VpaS1LRzJUYm1rcFByTENUcUFtV19nalRlajhMUU5RcEo5TDVFbTV6QVNNSlZnVEM5VVB4UThielVNZHZXS2lteEtLV096ajM0aGJMTml2c2tLa3BnekthaFV0X0ZzX1YxSWNCd1NJcTZfd2J2RkE?oc=5",
+   "source": "Android Authority",
+   "published": "2026-12-01T08:40:00+00:00",
+   "count": 6,
    "sources": [
-    "700WLW",
+    "Android Authority",
     "BigGo Finance",
-    "Crypto Briefing",
-    "Forbes Middle East",
-    "Investing.com",
-    "Korea JoongAng Daily"
+    "ChannelNews.com.au",
+    "Korea JoongAng Daily",
+    "Seoul Economic Daily",
+    "The Korea Times"
    ],
-   "score": 14.68
+   "score": 5.91
   },
   {
-   "title": "Samsung Prepares to Unveil Humanoid Robot Model",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWWUxOXVLNUpDZkpTbXgxNG15YmlPRnZiRnZjUDVmTlVyaXpDakNGU0dWZHRCcXQ2dkVDa1Fma3pOQXo4UE9UbEJna2htQlAtS0ZNYzZUYmdkSzV6OW1LS25qNlg4VFdmR3FIYmV1LWtPYWdiYU1tVk5sM1lqSjBWckQxWldEZGxJdkg4NzNVcFVXcjFibXRrb3NrbVY0VGQxR1d1TGFBRjk?oc=5",
-   "source": "PYMNTS.com",
-   "published": "2026-11-30T00:21:34+00:00",
-   "count": 5,
-   "sources": [
-    "Breakingthenews.net",
-    "BusinessToday Malaysia",
-    "Korea IT Times",
-    "PYMNTS.com",
-    "صحيفة مال"
-   ],
-   "score": 4.86
-  },
-  {
-   "title": "フィジカルＡＩで造船再生 ロボット熟練工化 日米連携、川重やＪＭＵも研究",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1WNFFIS3RxY2s5TUo2RkVDTkpBMWlPSWozZHNYMmVvemxRazVmLTE4VjFJTm9BZWxEOEhhT2NSUC05SEc3R0VaaF9xT3ByN25wWDlDb2U3WkpyQWxDamc?oc=5",
-   "source": "福井新聞社",
-   "published": "2026-11-29T20:00:00+00:00",
-   "count": 5,
-   "sources": [
-    "佐賀新聞",
-    "北國新聞",
-    "北日本新聞webunプラス",
-    "山陰中央新報デジタル",
-    "福井新聞社"
-   ],
-   "score": 4.57
-  },
-  {
-   "title": "サムスン電子、来年1月のCESで初の自社開発ヒューマノイドロボットを公開へ",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBvNjlDc20tUnoxWE9PMGRLd1dUMUZhN0JQYlNiaXVubVczOFpWMTlRR3lQLUJBYkg4Y1UyaUQ1MHN0Rkt5WFdleW9iNzBCeER6TkJ6OGp5THhmYlRuem5ERVFUM1FKV29HTHRxZmQwLTFUYS1s?oc=5",
-   "source": "BigGo ファイナンス",
-   "published": "2026-11-29T15:25:00+00:00",
+   "title": "LGはCES 2027に先立ち、二足歩行ヒューマノイドロボット「CLOiD」を発表した。",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPOGxDeWZXd2VaaXY3ZUstYjJHT2dkT1JjRWkyRTBFbWdMTVhSR2lNdjlFa0dXUVdnUnoyNVdIOEQ5WldTcU5uVHdTYkhRazVzQVJoUWN1LVBYRWR6MElIZGpTM05ScUtCVTZFYTMtRUNBSEZVaEV5N2diN25BZ0tlZGRielZMRTN2WDBDcVNDQQ?oc=5",
+   "source": "Vietnam.vn",
+   "published": "2026-12-01T07:59:45+00:00",
    "count": 4,
    "sources": [
     "BigGo ファイナンス",
-    "Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
-    "매일경제"
-   ],
-   "score": 3.43
-  },
-  {
-   "title": "造船業再生へ「フィジカルＡＩ」",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9hUElfNVhIbHdfWXpuNGlNVElTSFYwTW0tLWQ1OFNLQmZwQzNORFhjZllLSkZJdjNoT1ZiLXB2NmV2UzlCS2F4cXBWdV9mdDYwTnpFaF9IZWpQWGFwVHFJLXF6eUtMMFM1Q0M0c0xYQ29UU2lfSmhqbg?oc=5",
-   "source": "デイリースポーツ",
-   "published": "2026-11-29T06:08:00+00:00",
-   "count": 4,
-   "sources": [
-    "Yahoo!ニュース",
-    "デイリースポーツ",
-    "南日本新聞",
-    "西日本新聞me"
-   ],
-   "score": 3.02
-  }
- ],
- "hot_news": [
-  {
-   "title": "Samsung Electronics Plans Humanoid Robot Debut at CES in January",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPLUxRNmd6VngtSzl3bFRncmtLcjZ4dW9qT0IwczlSRnVUQ0RwSm90NHlrb1RsWEtoTC1GWWo0WVUxVUhLVGx5cFM3VXBJTDFmQm1aYVVleXNyM056eGp3a3I1TTRGYy1IS3BLbGhhRkdGcHVxNXp3cVdsSmJ2ZWdBS3FwQXd2YmtnVENpblQ0VF9OZlpUZjNzNXBHN2htdVBMOUJoQVp4ZFJfYWFuWXRSTWJPbWQ5cFo5?oc=5",
-   "source": "marketscreener.com",
-   "published": "2026-11-30T00:52:12+00:00",
-   "count": 19,
-   "sources": [
-    "700WLW",
-    "BigGo Finance",
     "Chosunbiz",
-    "Crypto Briefing",
-    "Forbes Middle East",
-    "Investing.com"
-   ],
-   "score": 18.6
-  },
-  {
-   "title": "Samsung Prepares to Unveil Humanoid Robot Model",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWWUxOXVLNUpDZkpTbXgxNG15YmlPRnZiRnZjUDVmTlVyaXpDakNGU0dWZHRCcXQ2dkVDa1Fma3pOQXo4UE9UbEJna2htQlAtS0ZNYzZUYmdkSzV6OW1LS25qNlg4VFdmR3FIYmV1LWtPYWdiYU1tVk5sM1lqSjBWckQxWldEZGxJdkg4NzNVcFVXcjFibXRrb3NrbVY0VGQxR1d1TGFBRjk?oc=5",
-   "source": "PYMNTS.com",
-   "published": "2026-11-30T00:21:34+00:00",
-   "count": 5,
-   "sources": [
-    "Breakingthenews.net",
-    "BusinessToday Malaysia",
-    "Korea IT Times",
-    "PYMNTS.com",
-    "صحيفة مال"
-   ],
-   "score": 4.86
-  },
-  {
-   "title": "フィジカルＡＩで造船再生 ロボット熟練工化 日米連携、川重やＪＭＵも研究",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1WNFFIS3RxY2s5TUo2RkVDTkpBMWlPSWozZHNYMmVvemxRazVmLTE4VjFJTm9BZWxEOEhhT2NSUC05SEc3R0VaaF9xT3ByN25wWDlDb2U3WkpyQWxDamc?oc=5",
-   "source": "福井新聞社",
-   "published": "2026-11-29T20:00:00+00:00",
-   "count": 5,
-   "sources": [
-    "佐賀新聞",
-    "北國新聞",
-    "北日本新聞webunプラス",
-    "山陰中央新報デジタル",
-    "福井新聞社"
-   ],
-   "score": 4.57
-  },
-  {
-   "title": "Samsung Electronics、初のヒューマノイドロボットをCESで披露へ",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeVRNeXZPclVBcFA2eW5obk5qRlQ0WGdhTk1xMHBSZjMwOFMzMXFFdDVPOWZGWjBqQWI0bTQ3ZHVLYVAwNkxLOUNsWlppekVyX0pzNnBWNU4xdENTOWE3S3p0cG1saG9rM052TnNWZGhQNkNaalRNUnJVRFRfd0hJYkxYbnRRaUxDeXozMzNHR0x0bk05ZFVaY3pneElTdl9oUXBvcnA3VzYtemJZZHd2ODlIeVY?oc=5",
-   "source": "디지털투데이",
-   "published": "2026-11-29T06:27:07+00:00",
-   "count": 5,
-   "sources": [
-    "BigGo ファイナンス",
-    "Mezha.net",
     "Unite.AI",
-    "디지털투데이",
+    "Vietnam.vn"
+   ],
+   "score": 3.91
+  },
+  {
+   "title": "LG Electronics to Unveil Bipedal Humanoid Robot at CES 2027",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTkFCOWNYMl9qTGhLMVhNdGY3bnpfNGNST1RRN2pjamFaYzA2aU1hT0lGLTFKWEE1SHpKUFpCMDN1NU1EWXNJcnFOX09qcFlFUGdhVFpxcElZZFZsYjJMS1g2SEZOaXFuREh4NVhoem1kU0JFOXNGVGRtN0NhbGVNeFdGVlZvelJB?oc=5",
+   "source": "조선일보",
+   "published": "2026-12-01T05:44:04+00:00",
+   "count": 4,
+   "sources": [
+    "Chosunbiz",
+    "The Korea Daily",
+    "Unite.AI",
     "조선일보"
    ],
    "score": 3.79
   },
   {
-   "title": "サムスン電子、来年1月のCESで初の自社開発ヒューマノイドロボットを公開へ",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBvNjlDc20tUnoxWE9PMGRLd1dUMUZhN0JQYlNiaXVubVczOFpWMTlRR3lQLUJBYkg4Y1UyaUQ1MHN0Rkt5WFdleW9iNzBCeER6TkJ6OGp5THhmYlRuem5ERVFUM1FKV29HTHRxZmQwLTFUYS1s?oc=5",
-   "source": "BigGo ファイナンス",
-   "published": "2026-11-29T15:25:00+00:00",
+   "title": "Samsung Humanoid Robot Could Debut at CES 2027",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWWwzM2NYc2dlZmIyeFRleGNJT1pNd0JyVHA2cXE4RUo3WUc3NXVaSUtxeTdCc1Y1YkdjMkN0cWh3QlJjbFpRcGl6SGtWWi1NMDc0ODNpUERQUjlGOTc5WXJHN1h6cm5KZUxDeEsyYlNoTE9aUy1CR2NZRm90eE9zLUpLeU5vRHc?oc=5",
+   "source": "TechRepublic",
+   "published": "2026-11-30T21:09:15+00:00",
    "count": 4,
    "sources": [
-    "BigGo ファイナンス",
-    "Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
-    "매일경제"
+    "Briefs Finance",
+    "TechRepublic",
+    "The Next Web",
+    "Yahoo Tech"
    ],
-   "score": 3.43
+   "score": 3.36
   },
   {
-   "title": "自律型AI実装で工場高度化、アマダと日立製作所が協業",
-   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5UMVhfMXdmWTNOOEQ3LWpKU0dJcEltTlZCRExzejY0NUFSbXdVV3pWN3JvLWd3dlkzVG8zeENKa25tZw?oc=5",
-   "source": "ニュースイッチ by 日刊工業新聞社",
-   "published": "2026-11-28T21:00:00+00:00",
-   "count": 5,
+   "title": "Chemistry Closes $500M Second Fund to Back Physical AI, Biology and Compute",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdXo4TGpSR1RCUFhnSTdQaWd4Unk3bWdtY1VSNjl5RGQ5Y2p3cUpUSXItMW1NVThRWTRkZ0tLR3JHekdJTlVjb0k3QVY5b1AweGlLTlBZX3FCMGxTcDl1WlE5MERlSDVNTlRfQW4zak1HMDEyTEljZVVTVlZiU1Vhb2JyYWRXQXJZd3hPNlpoYVhHN2JfSEpmTXBHYjZ6d1VzeGdCVmhDN3dKMUVUZW1zTg?oc=5",
+   "source": "AI Insider",
+   "published": "2026-12-01T09:24:45+00:00",
+   "count": 3,
    "sources": [
+    "AI Insider",
+    "Dealroom",
+    "Fortune"
+   ],
+   "score": 2.99
+  }
+ ],
+ "hot_news": [
+  {
+   "title": "LG is bringing a two-legged CLOiD robot to CES 2027",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZGxET0JPYjZfcnJxRC1TVEx3a0VpaS1LRzJUYm1rcFByTENUcUFtV19nalRlajhMUU5RcEo5TDVFbTV6QVNNSlZnVEM5VVB4UThielVNZHZXS2lteEtLV096ajM0aGJMTml2c2tLa3BnekthaFV0X0ZzX1YxSWNCd1NJcTZfd2J2RkE?oc=5",
+   "source": "Android Authority",
+   "published": "2026-12-01T08:40:00+00:00",
+   "count": 8,
+   "sources": [
+    "Android Authority",
+    "BigGo Finance",
+    "ChannelNews.com.au",
+    "Investing.com",
+    "Korea JoongAng Daily",
+    "Seoul Economic Daily"
+   ],
+   "score": 7.89
+  },
+  {
+   "title": "Samsung Humanoid Robot Could Debut at CES 2027",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWWwzM2NYc2dlZmIyeFRleGNJT1pNd0JyVHA2cXE4RUo3WUc3NXVaSUtxeTdCc1Y1YkdjMkN0cWh3QlJjbFpRcGl6SGtWWi1NMDc0ODNpUERQUjlGOTc5WXJHN1h6cm5KZUxDeEsyYlNoTE9aUy1CR2NZRm90eE9zLUpLeU5vRHc?oc=5",
+   "source": "TechRepublic",
+   "published": "2026-11-30T21:09:15+00:00",
+   "count": 9,
+   "sources": [
+    "Briefs Finance",
+    "Crypto Briefing",
+    "Dawan Africa",
+    "MLQ.ai",
+    "Sharjah24",
+    "TechRepublic"
+   ],
+   "score": 7.56
+  },
+  {
+   "title": "Samsung Electronics to Unveil Humanoid at CES 2027, Betting on 'Two-Track' Strategy Including Robot Memory",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4yclUzVnAtVHNybVJRNVRvUllhZkV1QjNHOG5YOVhfTkNoSElfUDFGRkhsZkZRZkJxakc0aUtMaEhxRTM4VmhoVjk4V1lQTmtsc3dhbGdybUk3Z0pFSU9XWWw3b0xlTkZxVTRTUVhSN1JPQnRuRUE?oc=5",
+   "source": "BigGo Finance",
+   "published": "2026-11-30T22:35:00+00:00",
+   "count": 7,
+   "sources": [
+    "BigGo Finance",
+    "Mezha.net",
+    "PCMag",
+    "Unite.AI",
+    "WinBuzzer",
+    "Yahoo Tech"
+   ],
+   "score": 6.0
+  },
+  {
+   "title": "LGはCES 2027に先立ち、二足歩行ヒューマノイドロボット「CLOiD」を発表した。",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPOGxDeWZXd2VaaXY3ZUstYjJHT2dkT1JjRWkyRTBFbWdMTVhSR2lNdjlFa0dXUVdnUnoyNVdIOEQ5WldTcU5uVHdTYkhRazVzQVJoUWN1LVBYRWR6MElIZGpTM05ScUtCVTZFYTMtRUNBSEZVaEV5N2diN25BZ0tlZGRielZMRTN2WDBDcVNDQQ?oc=5",
+   "source": "Vietnam.vn",
+   "published": "2026-12-01T07:59:45+00:00",
+   "count": 6,
+   "sources": [
+    "BigGo ファイナンス",
+    "Chosunbiz",
+    "Unite.AI",
+    "Vietnam.vn",
+    "디지털투데이"
+   ],
+   "score": 5.86
+  },
+  {
+   "title": "アマダと日立、AIエージェントとフィジカルAIの実装による工場の自律化に向けた協創を加速",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5nUW1INVJuY0lScllnRGtZbHoyU1gxYjR5bE9WTjZXOXJyLWItYW9jTHZOUUpabHdvWlhQZzNjbmV2eEgxVjNDT2c0X0xDbnljS2xGUGhsdDRkZHJ0ejRTYTlsejhEVnM?oc=5",
+   "source": "クラウド Watch",
+   "published": "2026-11-30T05:38:00+00:00",
+   "count": 7,
+   "sources": [
+    "BigGo ファイナンス",
     "LOGISTICS TODAY",
     "PR TIMES",
+    "クラウド Watch",
     "ニュースイッチ by 日刊工業新聞社",
     "ロボスタ"
    ],
-   "score": 3.32
+   "score": 4.74
   },
   {
-   "title": "造船業再生へ「フィジカルＡＩ」",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9hUElfNVhIbHdfWXpuNGlNVElTSFYwTW0tLWQ1OFNLQmZwQzNORFhjZllLSkZJdjNoT1ZiLXB2NmV2UzlCS2F4cXBWdV9mdDYwTnpFaF9IZWpQWGFwVHFJLXF6eUtMMFM1Q0M0c0xYQ29UU2lfSmhqbg?oc=5",
-   "source": "デイリースポーツ",
-   "published": "2026-11-29T06:08:00+00:00",
+   "title": "フィジカルAIを造船業に 再生に向け日米連携、中韓追う",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBPazZIUThfMTZld0hQaUFnbk9mMzBjSUFZdDdiMXZHZkdSRWtqd0YzUHZ5U2VHN2V1XzV0RkszR19fMnJPb3JNcWJtc0xPV2pUbkFCUmJVajg4Sk1uRTVJaEtsYmtSOWg4YWUtUXktb2FITTB2WHQ0dA?oc=5",
+   "source": "聖教新聞",
+   "published": "2026-11-29T20:04:31+00:00",
+   "count": 8,
+   "sources": [
+    "佐賀新聞",
+    "北國新聞",
+    "北日本新聞webunプラス",
+    "南日本新聞",
+    "山陰中央新報デジタル",
+    "新潟日報"
+   ],
+   "score": 4.74
+  },
+  {
+   "title": "サムスン電子、2027年CESでヒューマノイド公開へ…ロボット向けメモリまで「ツートラック」の勝負手",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE40Y0RsajF6d1VrWFZHUllBWmpTdkk5NDZ0WUFWTnM3aFl4UjBqTHNXUzRwVS12cU5hb1Z0cmZKZFUyU1JpLUxPZ01OWmVtVTRzdmU0Nk5vZWFKOV9qY0ZDYUk4aE1lM1plSXkxVnpYdEVDZlhq?oc=5",
+   "source": "BigGo ファイナンス",
+   "published": "2026-11-30T22:35:00+00:00",
+   "count": 5,
+   "sources": [
+    "BigGo ファイナンス",
+    "Informat.ro",
+    "Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
+    "매일경제"
+   ],
+   "score": 4.28
+  },
+  {
+   "title": "LG Electronics to Unveil Bipedal Humanoid Robot at CES 2027",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTkFCOWNYMl9qTGhLMVhNdGY3bnpfNGNST1RRN2pjamFaYzA2aU1hT0lGLTFKWEE1SHpKUFpCMDN1NU1EWXNJcnFOX09qcFlFUGdhVFpxcElZZFZsYjJMS1g2SEZOaXFuREh4NVhoem1kU0JFOXNGVGRtN0NhbGVNeFdGVlZvelJB?oc=5",
+   "source": "조선일보",
+   "published": "2026-12-01T05:44:04+00:00",
    "count": 4,
    "sources": [
-    "Yahoo!ニュース",
-    "デイリースポーツ",
-    "南日本新聞",
-    "西日本新聞me"
-   ],
-   "score": 3.02
-  },
-  {
-   "title": "Xpeng’s IRON humanoid robot to cost about the same as an EV",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbTF4eW12c1lPN1pzdGFKcXY5Wmh0ZnVrS19qNHlBOGkxTkN1RV8xejdCdl90eVdsTlR0Q2pCZFVndUt4TGFUaGd0d1dhRVFXMnY4cko4MHdWLTZ2UDdXMXZseWdXbmdJWGVYTE9zS0FLcXdPM09rTU95ZzBqV2lEQkhuSkJWWWdyTVZsRjZrWQ?oc=5",
-   "source": "Jing Daily",
-   "published": "2026-11-29T18:54:32+00:00",
-   "count": 3,
-   "sources": [
-    "Bloomberg.com",
-    "Jing Daily",
-    "Xinhua"
-   ],
-   "score": 2.7
-  },
-  {
-   "title": "Samsung Will Reportedly Reveal Its First Humanoid Robot At CES",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSGRJTEd3YUxhM2dDZjFKUlpFVHJmSTRBWWthWTVUZGF1Qlh3ODNnbUVOYmRNckdfY3pkUHZ5VWdfMDNIckJNZzhqbW5XZ3JCRjhBSXA5VHdncnRnNEpDOWFlbExTV25PclltclhzTi12N3dUcUl6aFBLUURuNmE1U1hEYndibkkyanhKWVB2bEMxei1xZmVSRTFzOVI?oc=5",
-   "source": "Engadget",
-   "published": "2026-11-29T17:43:03+00:00",
-   "count": 3,
-   "sources": [
-    "BigGo Finance",
-    "Dawan Africa",
-    "Engadget"
-   ],
-   "score": 2.66
-  },
-  {
-   "title": "Samsung to Deploy Humanoid Robots in Factories by 2030",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbGJEYUxRai0zdWl0UTJuU0JuUFVvVlQ1cTBWNHB6Zk02amVBbFMwM0ZNeDJaSjl1TVVBeUFxOVVkNDFwNzMzWWVwOEN5R210QldfekxLazR0bkxBdGt0ekRXRHZhN1dXOWQ1ZXF1YUpsMnh1RUw3ZHpqZ0FHOEdrTU5rbmg4UWdyRzBkenQwb0pmY1BiZzAwNE16dHE?oc=5",
-   "source": "Seoul Economic Daily",
-   "published": "2026-11-30T01:30:53+00:00",
-   "count": 2,
-   "sources": [
-    "Seoul Economic Daily",
+    "Chosunbiz",
+    "The Korea Daily",
+    "Unite.AI",
     "조선일보"
    ],
-   "score": 1.98
+   "score": 3.79
+  },
+  {
+   "title": "Samsung’s human-like robot to be out in January, sources say",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNzdvTTlWVGJuR3hrY2hhekE1MmJRZHkyWlpPZ3Rtdl9KRkhlYjJaX3NEOFo2eEwwYlVJS1drYzFEOTAxMHVmblVxTGc4WnQwNXpsTThPbUllTUJzeTNveFVNVkt3dUtuUnFTbzBmLXo4OUhjVmRHMmNWTXlCR01MNmZlOVJiQ1FYVXJadNIBkgFBVV95cUxOWmNtSllTYnlYbERyV0RSSmFWeC1Fa2wzc0dUTmlGbDZsWEpEYWlVTGQ2RWJrYm1rb1BSNFFVZ1RfbG5Ia0w4NzFJZmRaODcwZktreldyMUhra1dYbWRpT3Qtc3FfVG0yZWNlYk0yeTZLeFZhX2FyNUg4QmRMTmUtUWNGbE5UeUxNRnVibkJrbU4zUQ?oc=5",
+   "source": "NewsNation",
+   "published": "2026-11-30T14:53:29+00:00",
+   "count": 4,
+   "sources": [
+    "Breakingthenews.net",
+    "BusinessToday Malaysia",
+    "NewsNation",
+    "www.wam.ae"
+   ],
+   "score": 3.08
+  },
+  {
+   "title": "Samsung is planning to unveil its first humanoid robot at CES",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5HT0lWR3czeHE4LXRPVlByV1RfcERFZ1FWcnUwZ0ZkMmN4aUgyQ2lxM0JTUjN3TVIwQl9SWTNzbk1hSVZhRzlQaHFOV1B0VGN1UkwxRXBrUC13Q0tnTmhvV19BU09pWnhnazQ0bHV3?oc=5",
+   "source": "Quartz",
+   "published": "2026-11-30T12:58:54+00:00",
+   "count": 4,
+   "sources": [
+    "Forbes Middle East",
+    "Korea JoongAng Daily",
+    "Quartz",
+    "Shanghai Metals Market"
+   ],
+   "score": 3.0
   }
  ],
  "trend": {
   "dates": [
-   "2026-11-01",
    "2026-11-02",
    "2026-11-03",
    "2026-11-04",
@@ -498,14 +506,14 @@
    "2026-11-27",
    "2026-11-28",
    "2026-11-29",
-   "2026-11-30"
+   "2026-11-30",
+   "2026-12-01"
   ],
   "series": [
    {
     "id": "physical_ai_en",
     "label": "Physical AI (EN)",
     "values": [
-     18,
      44,
      33,
      47,
@@ -534,14 +542,14 @@
      37,
      5,
      11,
-     5
+     28,
+     36
     ]
    },
    {
     "id": "physical_ai_ja",
     "label": "フィジカルAI",
     "values": [
-     13,
      23,
      17,
      48,
@@ -564,20 +572,20 @@
      2,
      6,
      16,
-     29,
+     30,
      34,
      53,
-     29,
+     30,
      12,
-     21,
-     5
+     25,
+     27,
+     22
     ]
    },
    {
     "id": "embodied_ai",
     "label": "Embodied AI (EN)",
     "values": [
-     7,
      13,
      9,
      9,
@@ -596,7 +604,7 @@
      5,
      5,
      13,
-     5,
+     6,
      2,
      1,
      6,
@@ -604,16 +612,16 @@
      7,
      11,
      3,
-     1,
+     2,
      0,
-     1
+     5,
+     4
     ]
    },
    {
     "id": "humanoid_en",
     "label": "Humanoid robot (EN)",
     "values": [
-     20,
      45,
      31,
      32,
@@ -641,15 +649,15 @@
      48,
      38,
      8,
-     44,
-     9
+     49,
+     56,
+     26
     ]
    },
    {
     "id": "humanoid_ja",
     "label": "ヒューマノイド (JA)",
     "values": [
-     9,
      13,
      12,
      14,
@@ -677,8 +685,9 @@
      21,
      27,
      8,
-     20,
-     4
+     23,
+     27,
+     18
     ]
    }
   ]
@@ -688,7 +697,7 @@
    "name": "INTEL CORP",
    "core": "INTEL",
    "patents": 1051,
-   "news": 18
+   "news": 17
   },
   {
    "name": "BOSCH GMBH ROBERT",
@@ -712,7 +721,7 @@
    "name": "SAMSUNG ELECTRONICS CO LTD",
    "core": "SAMSUNG ELECTRONICS",
    "patents": 260,
-   "news": 76
+   "news": 104
   },
   {
    "name": "X DEV LLC",
@@ -724,13 +733,13 @@
    "name": "NVIDIA CORP",
    "core": "NVIDIA",
    "patents": 213,
-   "news": 94
+   "news": 96
   },
   {
    "name": "QUALCOMM INC",
    "core": "QUALCOMM",
    "patents": 206,
-   "news": 3
+   "news": 4
   }
  ]
 }

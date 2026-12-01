@@ -155158,6 +155158,7 @@
    "source": "McKinsey & Company",
    "published": "2026-11-20T00:00:00+00:00",
    "topics": [
+    "embodied_ai",
     "physical_ai_en"
    ]
   },
@@ -160879,7 +160880,2308 @@
    "topics": [
     "humanoid_ja"
    ]
+  },
+  "36ea197e759b24b4": {
+   "id": "36ea197e759b24b4",
+   "title": "Chemistry raises $500 million second fund to back physical AI, robotics, and drug discovery",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSWU0cTRJRUNsZWc1TUpUUWNIR3dEOEhnVUduSkNzMnVhd1dtY0Iya2YzTWc4N20xcjdxVmdHNnJ1RTkydzRlWmVkMEtCNHNSRmRjTk1QWGRxbGZhQkd0OXpTYy15aXYxc2xJNVgtRmk5VHpuaDlJNVotTEJqdW82OHNnd2plSnRrYktEYS1IOUFQbUJtT1lMcHB4RFNUTXJUMEF3eDdHRm5aUDNTUzdfalVkNA?oc=5",
+   "source": "Fortune",
+   "published": "2026-11-30T11:53:00+00:00",
+   "topics": [
+    "physical_ai_en"
+   ]
+  },
+  "4b880374f62f4460": {
+   "id": "4b880374f62f4460",
+   "title": "MassRobotics, AWS, NVIDIA seeking physical AI startups",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOLV8tek1QeDhNWkxwY3VaZGd6NEE4bC01WENsQVlKdGpoNTBLVVYxVXVjZ21pbWNyb19Oekh3aXdtY3cxLWx4U3dZeGdORG02VnQxY0U1cldOY2tlNmZ3bTJKN05rS0psT2szOU96V0o1bjJJa2xIX1lHeWYzZ1NxeUNyeGpaaGx3MFZWOQ?oc=5",
+   "source": "The Robot Report",
+   "published": "2026-11-30T22:26:04+00:00",
+   "topics": [
+    "physical_ai_en"
+   ]
+  },
+  "8292797aa231b725": {
+   "id": "8292797aa231b725",
+   "title": "Greater Zurich: A frontier lab for physical AI",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObi1DRVEwZWtESzF6LWhlM1NCX3UtU1NUVjlWZjc3OUZQZHVpQm14V094TEtUUWQyaVdhZ2dqcTRDOTVKaUdhdGZLdmhVTWo5UUZVSHdycC12ZmR4QXp3OTdpc1BKbHJGLTdlYk9IVTM3c3NrZzlhVUdCekVJR1AtanF0ZjAxZ0ZBX0pWclBod1VpRHpTV2wwZDhRWVZpX0HSAaQBQVVfeXFMTUFxOWRSaFN3OWo3THMwUWRpS1RxdUt1SG02aXpfc1dYNDdSckcyYlY4dFlMWTlUbUZNOE5yVEk0VVBNMGJzM1Jsb3hvTGpDVk5qQ1FjMklBRmZ5Rk1NcmtPcG5KTnJKcmV0OXZta1JFdmxrallnekNqQ1N0VWFCdmRpTUJ6OEJvOHl3eTNCTUltWnhTTVZ5blQ4azMwLVY3ZGxvZWs?oc=5",
+   "source": "MIT Technology Review",
+   "published": "2026-11-30T13:00:00+00:00",
+   "topics": [
+    "physical_ai_en"
+   ]
+  },
+  "2a044d5df1139e20": {
+   "id": "2a044d5df1139e20",
+   "title": "Beyond the robot: the operating system for physical AI",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNzMzeFVHWmNzNGxvaTM4NFp2VHdpbW9XcHN6a0ZzNkNTY3pWY2NtaVhmM2RvOHZuX2ZwcUEwYUl2bDhnVTBQX3djNExnVzhjemJUNk1lY1BadkxIeHdvMEFNNklMM1Q0UWF0bE4yYWdTOWZFdDdwXzNua0ZDR3o1Q2JLMVlLODJxYVNqVHZLSTZOSW1qaXcweGNXYkc4Z1lfSkdNMlB6NzE4SWJ6TzJnVg?oc=5",
+   "source": "Kearney",
+   "published": "2026-12-01T03:33:04+00:00",
+   "topics": [
+    "physical_ai_en"
+   ]
+  },
+  "e53e247278b579c8": {
+   "id": "e53e247278b579c8",
+   "title": "Where AI meets the real world: What we learned at our Physical AI Summit",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSHdpVHdrTnBkNkF4VmVwdDVpRjBDeUlZaHRNOTN2UHlhMXJNZUllWDNlcmUtSEZhVFFLUzVJb05kdC1aLVcyYnNub3lYb19jaHpHc0duOTI0N0haeUYzSHk5MUVKMXFsWUltRFJtb2FDNEFfZnFyVU5NVmxVc2NONWJrakNlRFp3MjJ4QnhUWi01a3hUV1FWbXNtdDlVa3V4dFYwbG9Pbm9OUTMzUWZsSnRyNW4?oc=5",
+   "source": "NTT Data",
+   "published": "2026-12-01T03:48:02+00:00",
+   "topics": [
+    "physical_ai_en"
+   ]
+  },
+  "7d9038c1e8114107": {
+   "id": "7d9038c1e8114107",
+   "title": "From VR Teleoperation to Scalable Physical-AI Data Generation",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObE5oZmtaSVhiemNXbVEyZ01PVTh6S1V1dWRTenR4bzF5OGJhZVRXbk5abS1mUjlUMzBBOWRTYi1PUTRROFBIeV9uWFlYcWZDeXBxSklZa3BMN0lacHJLZGhhR09kMDV1dktfYU9wcTBIZzRtNlBaazRySUxkaW1RNU1kVG9IdWk4dUVmWXVwd0liQkZzZlJZZTE5TDgyZEhadGJJbGpn?oc=5",
+   "source": "Amazon Web Services (AWS)",
+   "published": "2026-11-30T21:57:10+00:00",
+   "topics": [
+    "physical_ai_en"
+   ]
+  },
+  "9ecf5d2e14003145": {
+   "id": "9ecf5d2e14003145",
+   "title": "Scaling Physical AI Requires More Memory Bandwidth",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTnZJZXdhQk5NYVB2RUUxQVNKMnVuYnhQc1FpR2FidDFadmlIT2kzeXptME5ndlVMcjFtR1NnN29iOGpFWlR1ZEFhWVZVeHVXb282aEE1TndJQTB2QTR3NlMwcXhwcTR2YVhyRkQ4S2I4aWZXdDJ2OVBobVBPVVppSA?oc=5",
+   "source": "EE Times",
+   "published": "2026-11-30T19:45:38+00:00",
+   "topics": [
+    "physical_ai_en"
+   ]
+  },
+  "82b53dd10fbaab05": {
+   "id": "82b53dd10fbaab05",
+   "title": "Physical AI at the checkout: turning existing CCTV into store intelligence",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNTFlcEhiVHRTREUtZVZ6Z0FTZmZiaXdGb2FyMktrX2xnU0Z6UXBtVUxzNUxWVlgzSERNRTVYb01GbXNKb0Nob1BWeTMwOVhEdzNqYi1PeVVWVEJMNnBxbFMtTGNPRjJXNmw2cnJ0bGsyTGlPVGVvQ1AyOHdXX00tbzQ3MWRtM01YOHdXODJNY2hDbjRsc0xxbkNtQQ?oc=5",
+   "source": "Imaging and Machine Vision Europe",
+   "published": "2026-12-01T08:05:46+00:00",
+   "topics": [
+    "physical_ai_en"
+   ]
+  },
+  "338180f436dd7381": {
+   "id": "338180f436dd7381",
+   "title": "Chemistry Closes $500M Second Fund to Back Physical AI, Biology and Compute",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdXo4TGpSR1RCUFhnSTdQaWd4Unk3bWdtY1VSNjl5RGQ5Y2p3cUpUSXItMW1NVThRWTRkZ0tLR3JHekdJTlVjb0k3QVY5b1AweGlLTlBZX3FCMGxTcDl1WlE5MERlSDVNTlRfQW4zak1HMDEyTEljZVVTVlZiU1Vhb2JyYWRXQXJZd3hPNlpoYVhHN2JfSEpmTXBHYjZ6d1VzeGdCVmhDN3dKMUVUZW1zTg?oc=5",
+   "source": "AI Insider",
+   "published": "2026-12-01T09:24:45+00:00",
+   "topics": [
+    "physical_ai_en"
+   ]
+  },
+  "d8aa9b39db000b85": {
+   "id": "d8aa9b39db000b85",
+   "title": "ASICLAND, Funzin Partner on Aerospace and Physical AI Semiconductors",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9FWHBqanl5UGFCcDVRcko0OFByMk0xRTEzUFBybS1DRGlDOXdfTHFaR01XbnREZmtpcTlBcDBzZ090ekNSQk4tVmNpbk0xWTA2SnJucy02eTZmUThtMkxscWN4ZmVaOVk?oc=5",
+   "source": "www.thelec.net",
+   "published": "2026-12-01T08:26:56+00:00",
+   "topics": [
+    "physical_ai_en"
+   ]
+  },
+  "cdeb2553de3753b0": {
+   "id": "cdeb2553de3753b0",
+   "title": "Xpeng says its own chip now powers every car it sells — and eyes sales to rival robot, EV makers",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE81bTFVaEc0cG04bkxoUk1VNGZJcXJPZTQ2aE5XRkhjUkd0V0kzenhsM1NXMnRvWXJDSlpHOGc5ZEJ3Z3BydmZfZklzdkstTzVOaFhVVTg2aHFwTjI5VV9lRkNySlRDdDRrbzhXTEJNOGvSAXZBVV95cUxNVU1DQjQtOWIwTXdDSkhGcExmT2FoUjFxY21YZFZIeVlPSGxja2xJeFl2NHVrMU9vWVgyYlo4OUtzdS1fUWNVZ1BicUhpTHdtN3ZyNjBSNUZFUl9sRjBCanFyb0dmRTI1UURaQmc4SUMzMTk4TzNn?oc=5",
+   "source": "CNBC",
+   "published": "2026-12-01T06:00:01+00:00",
+   "topics": [
+    "humanoid_en",
+    "physical_ai_en"
+   ]
+  },
+  "620f9e7dc409f10e": {
+   "id": "620f9e7dc409f10e",
+   "title": "Physical AI governance for safe and accountable action",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORnFIUkU1bDl0UzFEd1B3cVE3VURQQ2RfQWNNTW5SR0c5NDJXNkVjbXItTnNFcmpMWW84YWEwdzgweW4tYmlGYnpwNmtkSmZYVEQydmtzTFNHMzdNVlZGQnhPeDFad3czZWduRmhtalM4LU5LcnJhTkR3dHdLaGlzd3FoQU9IbFltekJOdjRKeUdHdUxLMnc?oc=5",
+   "source": "EY",
+   "published": "2026-12-01T05:26:33+00:00",
+   "topics": [
+    "physical_ai_en"
+   ]
+  },
+  "d9047b94460bbcc3": {
+   "id": "d9047b94460bbcc3",
+   "title": "Industry-university partnerships are essential to build AI that serves humanity",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNjhhZThXYmpueElkWUFmRlpTRjVOV2tuRUc5TUZEYV9CaFNXZk1uWk1hQUllSGFNa1p1UHdLemhLX3Y2QXJsZnEzSGQzZFlGQjh5elktQl9DRDBxcmJoVUh3MTkzbzhpc3N2UUNyRU5oRnF1ME8teFdkNUxCOWhzZnZoSUI2TkJMTm9WbFdCNms4cUNjQ0FQM1BJZ1h3el9TU0lDck5MNTZlcFE?oc=5",
+   "source": "The Business Journals",
+   "published": "2026-12-01T08:00:00+00:00",
+   "topics": [
+    "physical_ai_en"
+   ]
+  },
+  "0c9e787b25e8a6d9": {
+   "id": "0c9e787b25e8a6d9",
+   "title": "Physical AI Market by Offering, Robot Type, Level of Autonomy, Vertical, and Region - Forecast to 2032 | 47.2% CAGR Unlocks a USD 15.24 Billion Autonomous Robotics Opportunity",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE45TTIzaFdKRXdmM2d1THhhUU9zRHM3SmZBbFFiOWQyVUk1eTVKWmZUVi16RFE1MDRKcDNmVE5kU1pWbHVFMDE1a0RuUDVtQXAxWXp1M0JXSXREUlVPZ2hJVGZR?oc=5",
+   "source": "Supply Chain Digital",
+   "published": "2026-11-30T16:29:00+00:00",
+   "topics": [
+    "physical_ai_en"
+   ]
+  },
+  "0fc17a7d86bf98c4": {
+   "id": "0fc17a7d86bf98c4",
+   "title": "Physical AI Commercialization Accelerates: The Race to Prove Safety, Deploying Nuclear and Aerospace Risk-Assessment Techniques",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5nc1hieE9fVGs4UkFFcXVrOEJFS2tyb2stX3BCSHk0NVR5NHlEanNxWndxZ1NncTR2MklHR0h5TGZBVGFpNDBweHpseVQwSjdqQzVqU1hTa01fWTdnbVh4SGkzVzJ1R2hOWnpyUUZyR25VMFFPNVE?oc=5",
+   "source": "BigGo Finance",
+   "published": "2026-12-01T00:25:00+00:00",
+   "topics": [
+    "physical_ai_en"
+   ]
+  },
+  "a27cee4324ca5ed6": {
+   "id": "a27cee4324ca5ed6",
+   "title": "KUKA Group Partners With TD SYNNEX to Advance Physical AI in Automation",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQU1VORzJ5MmpGc1FfWFFmNDVYdWVPU3Z6Njk3ZER2eE45MS1FMUpNcExkSFlZMGVYakRfWkdsZEZlWjNaWlVWeWhqNWNmeWEyUlBFYUV0bVFydmZoSDZNWXpSa2dqa2dvVklVQTR6ZzVCUm9FTGVXX3VMc0puckg2SWFGUl9OZjVCeHgtYVE5XzNCVTBIV3V1Tkc0WXh0ZnFEMl9yb1BtSVRyejZQUEgxemJ0dGg?oc=5",
+   "source": "Quality Magazine",
+   "published": "2026-11-30T14:00:00+00:00",
+   "topics": [
+    "physical_ai_en"
+   ]
+  },
+  "633bb263eacda9ae": {
+   "id": "633bb263eacda9ae",
+   "title": "Dexory founders say physical AI lags far behind chatbots for lack of robot training data",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTWIwbkVnUnJURmpQUG5jalJPOEVEd3NSWEdVc3RZSEZJcnhiR21PUmFDTDF2SllvcmF1WU1McDRadTR6Nm9JVGl3anotUlotM3JiQVRnLW1GbktrMkVNYWtSWTczX0lYSUV5UmZQRkUzRG5ZN19XOVdLcW5iNTUwbm9OYW9HenVhZEFZMWdGUk9qbmItZDNhRDgycXp4ZUZwclJEUw?oc=5",
+   "source": "Fortune",
+   "published": "2026-11-30T15:31:00+00:00",
+   "topics": [
+    "humanoid_en",
+    "physical_ai_en"
+   ]
+  },
+  "19af312c4ce82d05": {
+   "id": "19af312c4ce82d05",
+   "title": "LG ELECTRONICS TO SHOWCASE \"LIFE'S GOOD. WHERE PHYSICAL AI MOVES LIFE FORWARD\" AT CES 2027",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNeVVEX08yVHFLZWRhUi1TNlA1cVJCTDVIbENseDIwRGZWQjZPY210M2ZMVDlrUmN3R2t0bGIwQjNKdjF6WjJGdmxlOGhRSi1WakJRSFI2Mmc2aXVoTzhGellIUUEwb2FXRm42UURWT1VERjlheHBWUk9GRjZVaTNkOGJQdkcwZGNNRjNPWTU4QW5tUjhRYjNzRk1oYjJBVlduU2FPMlFxdU5BOU1RS095MnFBaFZuMnE0LVBGNWtJSFRmWnJGNnRSYmtaMlJ5Z0NsTHl5SGl4S0tadXR1S29namxxVFpsQjlXWXlTRFBkLUF5TFJr?oc=5",
+   "source": "StreetInsider",
+   "published": "2026-12-01T03:12:37+00:00",
+   "topics": [
+    "physical_ai_en"
+   ]
+  },
+  "7ceba5b672feffc8": {
+   "id": "7ceba5b672feffc8",
+   "title": "Zebra Technologies: AI trends 2027 - Frontline and physical AI set to empower deskless workers",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTW5CeU9pY3l0WXFLOU1vdFFnOGVhUk1jWW91ckRKMFRfUFFsRXNhRzNuejcxdEg2RlcyWTNPMy0xdDZoMnN3ZWlFUllYdUlBZTVwLXVvUGhJTi05TXh0VVR6SFN6OUhyOHYtYUlXWEp1UDk4OUk0YktaZHpwRDJENEMwOUpLY18zVWJWdXNyUU0wbEw4dGVtM2ZQaElndEdXZDlKc3hncGFWZG02TzZER3Y5UkpIN1loSm9GMTRuTm5KTWhBMzF2cGJXbw?oc=5",
+   "source": "TahawulTech.com",
+   "published": "2026-12-01T09:28:57+00:00",
+   "topics": [
+    "physical_ai_en"
+   ]
+  },
+  "73d04779498a900d": {
+   "id": "73d04779498a900d",
+   "title": "Samsung's humanoid bet puts sensors in the hands of physical AI",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNTRXUzV6bTNma0RNNjNWNWN0aU94cDI3NUwwWEhnSVJuaUJWLTlEQXpqTDdfQzZGQ3JKdDI5OXFra283TExBVVVoZXM2b2ZhQWNEVU9nZGt0clRfbnNjRmxxTlBnc2FZR253SjI0bzYxbUVpc2dXSU0wV0ZsUFJQV1YtMVJicm1rRHpmSUQzZnVDYmhwc0cwcXkzNkFVUQ?oc=5",
+   "source": "Fierce Sensors",
+   "published": "2026-11-30T15:16:11+00:00",
+   "topics": [
+    "humanoid_en",
+    "physical_ai_en"
+   ]
+  },
+  "81d196e97f45a84d": {
+   "id": "81d196e97f45a84d",
+   "title": "Aspire puts physical AI and robotics at centre of UAE innovation",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdm05a2dTOFBsaThLaTk3WGsybUZJRDhoSkctR3k2RDh1STlUek5vS2F3ajZnYXdoMmsyZ3BIUUdNZXBDeDlablJyWF9pUGt3SkU2X3BhR2xtRzlRanV6VmdsM3REbDNZbjFMdDVxbG5OYVpmZUtsSHVXNGVfbHBkbWliWU9IdVdlRnFxcllSQXlqbnpSa2JMR2tNM3RqdWszZXhnaE5tMkpOeVd0MmZj?oc=5",
+   "source": "Computer Weekly",
+   "published": "2026-11-30T14:21:49+00:00",
+   "topics": [
+    "physical_ai_en"
+   ]
+  },
+  "27a2fec2fe2d0c61": {
+   "id": "27a2fec2fe2d0c61",
+   "title": "Newtwen secures €7.5M to expand its Twin Fabrica platform for embedded physical AI",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONnJmUllpb21RYkcwOWpoSjE4dTkxdENkX2RCVjFPZmNJZmpDaDdmTVFxa3JiNzNlZWg3b0FpNVdQVFpnWDZKTERhS0NpdnhoZzRYbnV5VzVBRE4tTzk5V2VBZkFsNDF4VzhnQ2g5aFZjZEdoUjFJZXN2SU5GLWlCU2FPeERiZVJ3MFlWTVEyYUVJekxqaUNTODFJUUZscHlBcjZ0cjViWTVON1pkZlMyZA?oc=5",
+   "source": "Tech.eu",
+   "published": "2026-12-01T07:00:48+00:00",
+   "topics": [
+    "physical_ai_en"
+   ]
+  },
+  "33505e11466c932e": {
+   "id": "33505e11466c932e",
+   "title": "Getting physical AI right in the real-world is about more than modelling",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQm1YdVNGcHhVRktSUmRqY1ZVYXY2Uy1oM0h2WWpPX2h2MnE2SjlqN0JqYmVveXphNFBRd3JXUl9aeVVPSm1CTTdTYlktU1FLNXdlTFpncFJzZkVmMEowUmVFWGpJcUExczM0TnpQTWhOeV9jbTBneDQzQW1kU1lkdWxGQkZlc1R5QTBaOTBCeGxYTEM1elo1M29DVlR2eXlaVDBWcXZrVC1oMnEySmFJal93UnpRVmJNcXp0REFnN2tCbEE?oc=5",
+   "source": "Control Engineering Europe",
+   "published": "2026-11-30T15:00:01+00:00",
+   "topics": [
+    "physical_ai_en"
+   ]
+  },
+  "606e3af945d87999": {
+   "id": "606e3af945d87999",
+   "title": "Apple Strikes News Publisher Partnerships to Strengthen Siri AI’s Answers",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTkpSV3VZSVBSeEQwLUR5VEJWeDVrT1FrSk5jaWFQLVg0MFZGQndvcGdXM1ZYU2hncXFNNmR6R1NuZjJuSTBpZ0dqUUZ3VVZ3V1dQamg0ZVF2MExpN0hNZ2JKcHdITFprUm5PdThVVXozMGhVSWxsZ1hfTWRodUdBRUhZRGhyb1JzT3N4MGt6N2JJaVJEX0NTaFU5WEo2OTRObXJvTDRKa1hVdy1vUjRV?oc=5",
+   "source": "AI Insider",
+   "published": "2026-12-01T09:33:24+00:00",
+   "topics": [
+    "physical_ai_en"
+   ]
+  },
+  "e69195dd99b937a9": {
+   "id": "e69195dd99b937a9",
+   "title": "XPENG Origin AI Day (1/3) – China’s IRON robot leads the world into the Physical AI era",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORi1wblFpRWVKWWh6QjR1V0JwbXY5RFBoTjYydHBhM1dhbnlnWXVvMm1NSWdMSGhmb1RYT2gtWWVaOERNeWlubmNYN1RiMWtCWWR3MUVUS3c1QWFSRGFoODV1OGJybUVWaDRHOHgyMnNDbGF1YXg2VjFPT3prMTBQODNxQ1ZxUjZ4a3l3ZGtIQk5SWU1Oa1E?oc=5",
+   "source": "diginomica",
+   "published": "2026-11-30T14:00:02+00:00",
+   "topics": [
+    "physical_ai_en"
+   ]
+  },
+  "b263543db2dfb33d": {
+   "id": "b263543db2dfb33d",
+   "title": "LG to unveil its physical AI vision ahead of CES 2027 in global preview",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1faXYwSkt3Y0VYdjJoRDhXanNjcjh1SFE5cXduYjZyUENLN3FOakJWQUtwUWxxU2pzWl9IdDJmeEN1VnU4TUFValBEYkR3bUQ4VGh4MW9aUWYtUQ?oc=5",
+   "source": "Yonhap News Agency",
+   "published": "2026-12-01T01:46:43+00:00",
+   "topics": [
+    "physical_ai_en"
+   ]
+  },
+  "667cebab44f1d6db": {
+   "id": "667cebab44f1d6db",
+   "title": "I Squared Capital on the intelligent future of the built world",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQN0ZFZG1SVjhudzFncXZuTWpnYml3dG5IWXBxQnJlVVo4X1FzcFRuTldtMkRpOFpINktoZlRIRmVHTU4xU1Y4czVIMW1xMjlHTjQtZ0VvLVlYNG9aTDRZbGRCYmItOWJUUlI5VGZMV1VqUkRJcnI5Mlp0NWI2ejRXREhfN2RwVEdZcVdUUXVYeHcxZnJRSHdQbGlkMGdrSkdHaEZtNA?oc=5",
+   "source": "Infrastructure Investor",
+   "published": "2026-12-01T01:32:08+00:00",
+   "topics": [
+    "physical_ai_en"
+   ]
+  },
+  "e6f5c455b6e9f594": {
+   "id": "e6f5c455b6e9f594",
+   "title": "Zoomlion Showcases Integrated Solutions and Advances Physical AI Applications at bauma CHINA 2026",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPYWJTblJMb1AyeGpnY2FCSjQtWUZMVGtLcGtadXpMeC1rNjM1SkhwQ3Z3NG9YaHRuYy1mdXJzSXBQSjVIcG85VG1reXJWNlBOZWpmeXJybnVrbC03MVNwSnlSOW9vNzZhQVpSNFV1U1VFYzFuV3U0TXQ5RENPQ25FdlZFcjZpcmVvRDFCR2FFbTlScnRyd0FLRFJ2YTVBbTZxaHRUUXpnYlpoUU4wa1pQUlc4NkI2bndlQTh4T01qRVUxX1VOTUU1bXZsd2RfNk5LVENCTndVdnBrcHBRcW90ODRBQWVnbm56?oc=5",
+   "source": "PR Newswire",
+   "published": "2026-12-01T08:12:00+00:00",
+   "topics": [
+    "physical_ai_en"
+   ]
+  },
+  "b3bf519fb7c8e6f8": {
+   "id": "b3bf519fb7c8e6f8",
+   "title": "Chemistry raises $500M second fund for physical AI, robotics, and drug discovery",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcHJBa1VCYUFsOTR1TkF4dS1zTURlajNNWkM3ZDc3WGl2S2Mtdzl2MTlPcFh2Rm80MGdPcTdwd1phLWR4d1JldzY5UHVWUHJQMjlYQnBsQ1Bfa3VCR1dwcVJ1bzFjQmdNeHRiN2QyNlhEQ3psTk9fX20wMmZPMzV2X2Y1LUItQ2dreU0zaDdTZko4R3hZdFFZWXZhWHdoLVlhS1hiaUV5Q1otTE4wWm0zbQ?oc=5",
+   "source": "Dealroom",
+   "published": "2026-11-30T12:43:34+00:00",
+   "topics": [
+    "physical_ai_en"
+   ]
+  },
+  "864bcdbaff80d4e1": {
+   "id": "864bcdbaff80d4e1",
+   "title": "Ottonomy Brings Enterprise Physical AI to Resorts World Sentosa with TAG Industrial",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbFN3T05Eb1RzVm1WN0pNdmhaWC1GaFZBQm9HZ2ZYN0U0dzdtcjg4RFZGNWNwVU4wTFlKZkdYYllsTlVWTEd4TGdfelc4NC1yVHA3OC1EM2JNU0FmLUE2SDRhWWtVbGpINzR0X2dPNmZCR2w2dXNVX2FoakpPYklKc21qaVNOY19TUHVtbktiV05nUlpPS2pYM1M4alhKc1UwaTVmS2l6ZlBkRzZ3eURLa0wyZldvamlDRXRUV2VFQ3M3anEwQ0Q5c3RB?oc=5",
+   "source": "EIN Presswire",
+   "published": "2026-11-30T15:00:00+00:00",
+   "topics": [
+    "physical_ai_en"
+   ]
+  },
+  "b1659fb6f2459df3": {
+   "id": "b1659fb6f2459df3",
+   "title": "Opinion: Safe Enough to Learn – Why Physical AI Belongs on the Factory Floor",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUzRlbExkWElaaWpZNFV1aVFqVW9pMDlEQ0hNcVFKNVVvZVhzaDFTYTNDbXh4anNrRXd0d0NzelFlWlpoMVNDUmxZZ1Nsbi0zUDlKVmVFT1U3eDQtMHBfbUl6TUp0S0tyVzFvaDFKNEJKNEFLalRnVWIyOXF5T3RhRThhdkJNbFJiT1JveDRlT1RvTWhuMi04Q3FPOWVLaGpteUNJU3JRU18wLU9sTHg0Wk5LY2R2Q2xXQllhRWZn?oc=5",
+   "source": "EME Outlook Magazine",
+   "published": "2026-11-30T12:50:56+00:00",
+   "topics": [
+    "embodied_ai",
+    "physical_ai_en"
+   ]
+  },
+  "b08fd2b5575efbf1": {
+   "id": "b08fd2b5575efbf1",
+   "title": "ZJU-Affiliated Injet Power Completes Series C Financing: Physical AI for Energy Systems Evolves for Practical Deployment",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1PUXRSQ0hFOWZKZGhQd0F0dkFZN0FCb2luV1ZjZDFBMGxseEs2UnZGZ2NFZTh3TnRIT19JSjI3c0lGbWEzQWJBMDhsSjI1al94eEZZ?oc=5",
+   "source": "eu.36kr.com",
+   "published": "2026-12-01T01:32:52+00:00",
+   "topics": [
+    "physical_ai_en"
+   ]
+  },
+  "12b82619395f4bab": {
+   "id": "12b82619395f4bab",
+   "title": "Italy’s Newtwen raises €7.5 million to make its Twin Fabrica platform the go-to solution for on-chip Physical AI - EU-Startups",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOSTVvN0t3R3ZKOTBaaU83cWNDd0tzQXRDLXhNbVRPZHdodF8xekUtRmFRQkFnX0pFTEFUWWNtVmwyZTRGWUpZQU8wWnd6ZDkzWXlaMU9HSGpUVTZEZXpvV3BDMTVfOU5uZ25vY1V5dEF1UzM4eGZ3SUk0SVNjclJHNjBIZ0twZXBPWEYwTGIwaEtVRmZNemREMzJNQVhaUFZvNGotTEpTeDlHSi1FcGZ2Vl8tcWdRRnA5YkIzS0F1bnZIaFRPZ2JjU3pET0ZER0M1TmVPUVpDR0ZreXRYT3k5cDdn?oc=5",
+   "source": "EU-Startups",
+   "published": "2026-12-01T06:13:31+00:00",
+   "topics": [
+    "physical_ai_en"
+   ]
+  },
+  "7c27dc64121f9fc4": {
+   "id": "7c27dc64121f9fc4",
+   "title": "Unmanned Trucks Formulate Emergency Plans Every 0.1 Seconds as Safety Key to Physical AI",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOU9qYVRPZDhOLXVIcXRvQkpyLXZSV0VLNC1JaldOdVVadU1wa2RaLUp0QWFGb3pZcnBqUUhsNDg5UWtQTkNBbGxkcnl1REpTQ1dPRVh1c2NjUG1QZi1CUXFhR3pDSXo2ejl2UmQxNGVLdFV5QVNOUmhwdWdadUh6aHVhY3ZsYndx?oc=5",
+   "source": "조선일보",
+   "published": "2026-12-01T01:13:40+00:00",
+   "topics": [
+    "physical_ai_en"
+   ]
+  },
+  "444608b0441ccddb": {
+   "id": "444608b0441ccddb",
+   "title": "LG Electronics to Showcase “Life’s Good. Where Physical AI Moves Life Forward” at CES 2027",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1OQXFPRGkzWFc0TnhxZWpPczU0LXhCOXN5eEVoR2ROZTljR0hLVTJ1Z1dDeXpQWk51ZVdSVjM1aHV1eEhKWHlMT3hteTJVUjdpbHd2NGl5OTBDNFU?oc=5",
+   "source": "LG Corp",
+   "published": "2026-11-30T15:00:00+00:00",
+   "topics": [
+    "physical_ai_en"
+   ]
+  },
+  "3bebb9dcc8d70fb5": {
+   "id": "3bebb9dcc8d70fb5",
+   "title": "Newtwen raises €7.5M led by Future Energy Ventures to run physical AI inside microcontrollers",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbDBsaG5rbTZLTGQycXMxVGU1dHk0b3NwMUZDUE9BVkhLYkU4dnVPRlNxWTlvelg3anF1NjNEZEF3eE5uTDczbGh1V1RycWVjOW56NGdfaWhZS2kwZmVEeFdXOG5PX0FlSWFaOEQzOWxSZzV6cTd6eVg5TTY0d0NsUXJtSnJiVDBYU1VQaDVtSmVyWW5HZE1LNnpRT0k1X3o0M1FGa2VoQ1AxUWJtdzlUVmlvNEsxY0xhbEpXcWdBTQ?oc=5",
+   "source": "Tech Funding News",
+   "published": "2026-12-01T06:01:03+00:00",
+   "topics": [
+    "physical_ai_en"
+   ]
+  },
+  "ec775479ce22e6b3": {
+   "id": "ec775479ce22e6b3",
+   "title": "FF EAI Robotics Ecosystem (FFR) Debuts Six Robots and Five Application Scenarios at Dubai Event, Opening a New Phase for Physical AI Commercialization in the Middle East",
+   "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNTnJ2REpDZjdXZzVjalBWU3FJLUNHaTFfZU5YbUhDd3pxTjBVdFlIQWdjdkNhcUFkaG9nMzRpdmdqcDBWS1BmYUdoRlBZWGg1WEhZYXItOW84VEVGU2hzLTVadVhCTno2WWhfNkx3MkhDM2tTY1I2M1JtLUxTaXYtRFA3TTM1OWxhNm83ZVl6aG1RbmpXZXdnM2xHdGdXMnd3OHZaRUNqZmtjYTZrdVN1TWM5UmgwWVdyRDhUc2NQN09uYXpaenFNeHp5WDRmUTlTaWowMWdrZWllMU5SMEdfbUJsUDAwdksyeHhELUNNZURhRGpINEVLcHV6Q2w0cWRXTlNycDlWTzdYWmV1STlQSWZUb2FjTG9NNGVGMmJkTHZGSmc?oc=5",
+   "source": "Finviz",
+   "published": "2026-12-01T01:54:58+00:00",
+   "topics": [
+    "physical_ai_en"
+   ]
+  },
+  "6e1d6dc3f1164fba": {
+   "id": "6e1d6dc3f1164fba",
+   "title": "Chemistry's $500 million fund puts drug discovery labs alongside robots",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOY2N3Z2ZReXg5aWdRajN3em84SDR2aDV3alN5NXNUckdEaTNnWkRmMWFaREl6SzVqajk5U19DSVpDVWhkdWgycXpXcFF1Vl9MWFJWRmhpVmh5c19lRGlnc2FXaDBuY1Rad25DaGZGVXhVSU5ER1UtMFlrU2p0eG9wR1I1aXhiZ2lFYkQ4Z1JRZHdWbDZlb1FiS2R5eWoxZXM0V1ctOG5CMWFMdDJiU0s2XzN6b05rQTdlMjhEeHpxNjVyWHdyZDB1U213anc?oc=5",
+   "source": "MarketScale",
+   "published": "2026-11-30T16:44:00+00:00",
+   "topics": [
+    "physical_ai_en"
+   ]
+  },
+  "98cf1f21e5a7da0a": {
+   "id": "98cf1f21e5a7da0a",
+   "title": "Lee & Ko seminar examines legal challenges of physical AI in Korea",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQnhDY2djSE1wQ1lqNHlwa3VRcnJTVEI1bWNOb2pxczF6c180QnVOcFpXYzVaVmpFTkNUaFlMNjVUajIyOFFFSTBXNlBFZkVmMm9XR2ptdGVWZEM4SVZJWWdtc19BNzljN1ROT0pBUXVLQmVsMV9HOXYzSnRvdFREONIBlAFBVV95cUxNaEVJU3Q1OXNyaURfSlZRVmRPdjVLdXFIam9MVXN6MUEwNnBzSUFYbUhkT2hmeUxVMDFHdWtabW1GVWxQS0VnMnl2TThGb2hzQW5Mem1mYlBCSWRZVE45UGZtTUdkRjlwd1prSTk0RkMtM0otWVh5R3prUTJyZDRvNF9pU1dsWndEUUpib1Fnc0t6eUdG?oc=5",
+   "source": "Chosunbiz",
+   "published": "2026-12-01T00:38:00+00:00",
+   "topics": [
+    "physical_ai_en"
+   ]
+  },
+  "27e8ca328746698e": {
+   "id": "27e8ca328746698e",
+   "title": "Chemistry targets $500M second fund for physical AI and robotics",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE15Z3lPV3E5dHMydHFIcTlQeGRzTTdXMkp4NDZWS0pwdi16T1kyNFI5THBnc3JjaTg2Mnp2QnhhVHo1ZUFMem1VLUt6ZEpYaWRCYTdubG1STkhVelJGbnktODFSOXpPSVJpei1xblIxU3hEeGUtaHBF?oc=5",
+   "source": "Crypto Briefing",
+   "published": "2026-11-30T12:14:17+00:00",
+   "topics": [
+    "physical_ai_en"
+   ]
+  },
+  "11447aebaac738e5": {
+   "id": "11447aebaac738e5",
+   "title": "LG Electronics Previews Bipedal CLOiD Ahead of CES 2027 Press Event",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZnhwZHUxb3hFVzJiSzBpMU0yZWhGa3U2N1V1QmdSNC11aUhxRWd4a1g4SkVJelJYdHZVX2pJNHkwcGN6QlhES2llaW5SM2Y3Snl5SUhUWUNmeGx1bUZBd1NwX3Iya0VNVXQ2eEhsZG5nc3FEZGxfbzJvYk1NT0l1WWVIQ1pEQnY1YjgzbEpUSHFvS28?oc=5",
+   "source": "Unite.AI",
+   "published": "2026-12-01T02:40:03+00:00",
+   "topics": [
+    "physical_ai_en"
+   ]
+  },
+  "8650c59d5ee35fcd": {
+   "id": "8650c59d5ee35fcd",
+   "title": "ASRock launches Panther Lake mini PC kit with two robot arms for physical AI",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVmpjYzdVQTdKQ3hRS1pvYjRqbVFJRnlIMGxqYjN0T3JsQXhJTGQ4TnpuVWVKeWVtMF95cDdUZzJhX1lMdjVyazQ0THUyZHZBOVlzNkRqR0YyQ3FyTGdlcWU4MDZwckFBRndmY3J6RHFMdXRWYWJ5aFFkbWI1cE5aS1hHTHZFZEk4NlE?oc=5",
+   "source": "Mezha.net",
+   "published": "2026-12-01T00:13:10+00:00",
+   "topics": [
+    "physical_ai_en"
+   ]
+  },
+  "c87110a31c86b124": {
+   "id": "c87110a31c86b124",
+   "title": "LG Electronics to Unveil Bipedal Humanoid Robot at CES 2027",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTkFCOWNYMl9qTGhLMVhNdGY3bnpfNGNST1RRN2pjamFaYzA2aU1hT0lGLTFKWEE1SHpKUFpCMDN1NU1EWXNJcnFOX09qcFlFUGdhVFpxcElZZFZsYjJMS1g2SEZOaXFuREh4NVhoem1kU0JFOXNGVGRtN0NhbGVNeFdGVlZvelJB?oc=5",
+   "source": "조선일보",
+   "published": "2026-12-01T05:44:04+00:00",
+   "topics": [
+    "humanoid_en",
+    "physical_ai_en"
+   ]
+  },
+  "ee333b648c123143": {
+   "id": "ee333b648c123143",
+   "title": "LG Electronics to Unveil Bipedal Humanoid 'CLOiD' at CES 2027",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBsNFBtS1ZvM0x0VWQ1RmpPd01zLWVPZ3lYYVo3RXlEdWhyOVI0TzRybmwwUlVTMEdlZTNQT2tnX3hWUnlsdGx4VWZTbjB4ZDhwYnVRby1VSlpudFI0NGFiVWlFU0h6cG5CTkdQZUVNRHpzNEthMUE?oc=5",
+   "source": "BigGo Finance",
+   "published": "2026-12-01T01:56:00+00:00",
+   "topics": [
+    "humanoid_en",
+    "physical_ai_en"
+   ]
+  },
+  "1e9b533b91026e0b": {
+   "id": "1e9b533b91026e0b",
+   "title": "Physical AI Shifts to Commercial Use as Safety Proof Becomes Key Edge",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQU2gyVTVQdTFMb2p4QUJzQXlWWElJeS15b2duQnVtTmlhYzFSZE5hU1c0SzNybi1wZW5EQUxDZFFrMDhla3hPR0hCUGxReDF3LWtLOE1yemJEU0VFZTRhZlZUWmFVRVNSdENOTHlYNEZQd2F2MGE5TDd1a3VNdTNrWXE1ejcxVFdHMUtCTjItUUo2RUtPbmNJYnJHUQ?oc=5",
+   "source": "Seoul Economic Daily",
+   "published": "2026-12-01T00:00:47+00:00",
+   "topics": [
+    "physical_ai_en"
+   ]
+  },
+  "7bc9337a368d7c44": {
+   "id": "7bc9337a368d7c44",
+   "title": "Latham & Watkins Advises on Sony Spin-Off Altair’s US$100 Million Round, One of the Largest Physical AI/Semis Investments in the Middle East in 2026",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNS1Z6bGZTVTFKZVFRNHlGc1VGNldyVHkyY3huZTF6bHNIMVV0WXB3M1U5ZW52eHI2RzJSNm5WVjBHdzVvMnF4RXZZaU0wZzd1Z1hOR1ZjcmlRamhjdHVCQmlyNnQxZWd2RVFaMU0wWDNwc2dOc0NNa1ZiY053SW1pRldfT3hzdTUyR2pkdXg3cElyWWM3a3RHNndWdThtOGZkc0sydTg4NWJqWGpxWXpLRl9QQTZjMzh1alltYzNxV0w5VS04a1B4RmVZU183Qk9sdVJQQ3hRLXJIR0ZpbGZKZ2JLNnM1dGh3eWp0VnNsbjVoaXVHa29mU0Zwd3g?oc=5",
+   "source": "Legal Desire",
+   "published": "2026-12-01T04:53:25+00:00",
+   "topics": [
+    "physical_ai_en"
+   ]
+  },
+  "f11cf545b406984c": {
+   "id": "f11cf545b406984c",
+   "title": "IL Launches Two High-Dexterity Robot Hands for Physical AI Push",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdl9vOG9seGpfcTRkRDhWTC1BdlFUYkVkbTRWejhjU3hSdWtfMW9JNGN4NHB4dzBjODhqNTVZWW8wV3hlMnBIbE9sUjUybEhTbXN0RFJsRkU1RFkzR2E2RmozLUhfZmx2TTJXTTlXSS1CdGlsck9aU1FTZmhrVkpnQlNhblpzekpPMTNpeEhtel96R0tGWW9FUE44aFl3SnY1ZklV?oc=5",
+   "source": "Seoul Economic Daily",
+   "published": "2026-12-01T05:21:28+00:00",
+   "topics": [
+    "physical_ai_en"
+   ]
+  },
+  "0470ccf49d685c1f": {
+   "id": "0470ccf49d685c1f",
+   "title": "LG unveils bipedal CLOiD robot ahead of physical AI presentation at CES 2027",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE12N0VxMkVvNE5fOUw5Nmd5Y2VPN05mUVJSbUF1OTVVeUZpTGpnSW9kVTRnSmxVZEtjWDRmeUFFU0J6Z0tOamJXN3FyWW5wTjRfend4ZXFoWXZTWFg3SkdDUUpHU2ZXaUNIckVPMlQ1UnNqZWJpcVhtTzZR0gGOAUFVX3lxTE0zRGw2Z1djWEgyZXpqQURydS1nUkw5REVfNmxWZ1U2aWkzZ3NzMEVaZXNqNkJSTjdCcTY1ZDNSR2tEOE5fOWowbTZjcDJnNDZpWGpjZi03MTdVQmlzX1FZNnV0Y1RRSGtQR09oSlppMjJXSWxkdDN4YUkxUExYSHc1M01UWGJ6bEhtekJjOEE?oc=5",
+   "source": "Chosunbiz",
+   "published": "2026-12-01T01:04:00+00:00",
+   "topics": [
+    "physical_ai_en"
+   ]
+  },
+  "71db43ed7fc33cd8": {
+   "id": "71db43ed7fc33cd8",
+   "title": "LG humanoid robot CLOiD — LG Unveils Bipedal Robot for CES 2027",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBfNnc0SWQ5Q0NmaWZDUm1WUDV4blRrd1hxTGQxWnROM2IyVEsxNlZfM1hqMlk0anlabnBINGZDZGJMVXA2ZHMyYUxld2M3Y3FuT1g5aFVNUFA4Nm5LSkU2YW01MHh1RDJ3SmVv?oc=5",
+   "source": "The Korea Daily",
+   "published": "2026-12-01T03:14:58+00:00",
+   "topics": [
+    "humanoid_en",
+    "physical_ai_en"
+   ]
+  },
+  "646b548503d9c2af": {
+   "id": "646b548503d9c2af",
+   "title": "Robotic Barista Marks Physical AI's Daily Expansion",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPV3E0SzhwaUtqaHpRRlZxYXhsSDFxV1dDanU2cDVGR1hTNnBIejJId3dMbi12UnBzNE9zRzBFbnd0OXFDSUNwX2RKbEw4VlFIVnRvQnU5WjM4TTQtX2JDXzlzU3M3cXlEbnNIcjlHRVNKR0owel9peWdodk9iR0R1ZllaZUFBUFdv?oc=5",
+   "source": "조선일보",
+   "published": "2026-11-30T02:12:21+00:00",
+   "topics": [
+    "physical_ai_en"
+   ]
+  },
+  "d1db62b304710a32": {
+   "id": "d1db62b304710a32",
+   "title": "Xinhua Silk Road: Zoomlion strives to be pivotal player in high-end equipment physical AI ecosystem",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPRkwzeHJrSkU0VXY1ay1XYmVtXzZJZWViX096V05ZSE1JSGlZOW04anRXeDNjUWhPejFtandhZzR5N2xVa21CdWZRakhyTUQzUHhZaU9MV1RGSWFjYnQ2OFJ0SlpQamNfRWtMbUhJOHUtYjR1Q2txc2YzdGJBd0IyYlp5V3ZqSzNQZkFzalJxbHVxbEczbjFvRUdaV3EyODA0aURHYmJwTXdOU0JFNndSTS1uQmpETmQzT2RJTkJkLWQ2d3ZQblcxcmRPM3hyQ3lhTENLUkdXZ3JzeUdoOEpfaTFEVEs3em1qRTBwZ2pVY2dBTVVENHhsRXZ0NlF5ZjTSAYQCQVVfeXFMT0pBOS1kVHVhQUVMcTJzX2RTUnZGMXFleU12T0p3UksyWG9vMmc2ekROcW1ORUQyWkc2YmsyWTFoM1VCckQ2bFlRY1Y1dGJNMjhpLVZDTVJHaTlMdWpRY0o2d19KdmZHQmt2Mk5Fa2Z0WDBwWURZeFd1amZpNmE1YWFsTkxwaUJWcER5TEVEZVg4aklLaThETGY3ZFI4ZlNzUnA0WVI2WXppWGN6VVBlRUlJVWV3ekpxb2lvempoR0xWV2d6Unc2N1lRaTFUZlM4S2FiWmdkVXVyUGdFWXgxNXd3ZkVmV09BMlRmRnp0OHdUVDVPNVYwaV84aEZsNUYwY1AyVWc?oc=5",
+   "source": "The Manila Times",
+   "published": "2026-12-01T02:09:46+00:00",
+   "topics": [
+    "physical_ai_en"
+   ]
+  },
+  "e43354ff2b7a2987": {
+   "id": "e43354ff2b7a2987",
+   "title": "K2VC Attends CIFTIS 2024: Focus on Commercial Implementation, Decoding Physical AI & Robotics Track Investment Logic",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE43RUNXQWxDMjJGcVZ2YjlselFZSkcxSnNWYVhiM1pZZHB5SVRCRzQ5S0pQOGlMdV9CTkV6YXk1WFlqbU9GUUlOck4tWlZsaGJDZmNJ?oc=5",
+   "source": "36Kr",
+   "published": "2026-11-30T09:02:07+00:00",
+   "topics": [
+    "physical_ai_en"
+   ]
+  },
+  "cfca4ba176b68cbb": {
+   "id": "cfca4ba176b68cbb",
+   "title": "Surgical robots, physical AI for elder care… Filling the gaps in healthcare",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9HSUp0MVQ3VDdFTUhETHdnRDhSRGlFbjB5RE5McVJMenFVV3A0U3R3UnEySXRNMzd1ZDNtei1ZbUJiSXltS2hiUGp3OUk5RWt4enRLdkhpTktTNnV0dVpiaEFSN2J0enFOajl2V1l3?oc=5",
+   "source": "머니투데이",
+   "published": "2026-12-01T06:43:21+00:00",
+   "topics": [
+    "physical_ai_en"
+   ]
+  },
+  "7e9b658041f5b9ce": {
+   "id": "7e9b658041f5b9ce",
+   "title": "EU must lead on robotics, Commission AI envoy says",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQS2hGUUJRNHRsZmVrYk5XOXJDRzQ5Q3dtS0c5ZGh6ejZTSnBVNUxvRlB6WS1oeE9zSVZiS1Y2ek5NcGxzbnlhUzYyRnV1S2Q3Mk8tTzM3VFZFdnVfWGNjZ2pmRHgtdjRwZjdCenM1c2JfTmc0WkRrWjVhM2ZTUmRLTHdkd0NqNG02dEE?oc=5",
+   "source": "POLITICO.eu",
+   "published": "2026-11-30T11:17:00+00:00",
+   "topics": [
+    "physical_ai_en"
+   ]
+  },
+  "f48bdf423883fae7": {
+   "id": "f48bdf423883fae7",
+   "title": "Serve Robotics Advances Physical AI Services with NVIDIA",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNV1h3MnRlRXlBSnVhTXBkOG1XRHlTVm12LTBGWmNqaldnNWF3SE12MF8tUDMtYmJzd1dxTkhjZ05Gam1oMDdyd01WUGdjclo1S2ROd1FBYmpQTklidEZPX1QyWWdMRXRQbTQ0NElhOGJ4SFNiWHJ1bVAzeTg5OXhZcnd0T3l0enJoRWt2Z3BjeUtpZFl0ck5GUHU1ZVpkei02S3ROVVJsWUJidkNXYk5yR3NSdzEzcGxPQk55LXdfNWt0N2JPNG84?oc=5",
+   "source": "GlobeNewswire",
+   "published": "2026-11-30T13:00:00+00:00",
+   "topics": [
+    "physical_ai_en"
+   ]
+  },
+  "cb12f6889429cc66": {
+   "id": "cb12f6889429cc66",
+   "title": "South Korea's CeeLab to Expand Across GPU, Physical AI on 360.3 Billion Won Order Backlog",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE42cDltdEREUU9OM05ybFkyaTd1N3FzblB3VkhOMTRHRWh0Vi1mSndxLVNQdEhQWGZDU1U1V295RExUeHFYWlRmOUQ0bEZzbTdubnJIei1XREotTTNFb3NhQzRZNEk3bV9YTTRoRVNpMUlMTkFXRWc?oc=5",
+   "source": "BigGo Finance",
+   "published": "2026-11-30T07:55:00+00:00",
+   "topics": [
+    "physical_ai_en"
+   ]
+  },
+  "d5720bfd05e9fe7b": {
+   "id": "d5720bfd05e9fe7b",
+   "title": "A robot retrieved medication and another played soccer in Dubai demos; real-world use is still being explored.",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVWxpQmswclhLNGczcWpITkNPaUh1aVZFNUVIZlNsT0pRZy00dzNIQUFIb1lNTVgtbTY2N2laR1JNNGJDNTFqaVVwTmE1OG15UDdZVUdxYm55VTladWlOUXJHYkE1c29sMTBJSF94R1VMU2VPM3FjVjJRR21PRVBrQkZSaWdLckllVnduWHk2N1RmTXZnOXV3b25UNzBZQjFWellucndNa3JPX1E5dGRwNzg5SS13ZjZJMnZvMmY1NA?oc=5",
+   "source": "Stock Titan",
+   "published": "2026-12-01T01:50:00+00:00",
+   "topics": [
+    "physical_ai_en"
+   ]
+  },
+  "057db8781f1e38d6": {
+   "id": "057db8781f1e38d6",
+   "title": "Ministry pushes for RI-S Korea tech cooperation review amid AI boom",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQ0FnSU40d1J3X0RfTmY4WjBrbUx3a1ZoWGcyQmNJTTB2OUxlZU9wM0FyUF9Fa1NlRENXMlRfZEhZcE1WQjd2azdUWWhjQndLVVJLMHhzZ1ZrWkdrZkw5TmdZNU5KcVBNT2tKeW4yT1pFVDV2YjN6WmdoTXN1THc2aXRPSk5udjJ2aTJaZV9KNWQwNXROWThBSkdzOTdNei1XcTczNnQ5V2jSAa4BQVVfeXFMTXprM3pfVnd1M1JfdXVLWDZ1aVVyeEwyMjRXV0xQdC05d3EtaXZ5N2plMG5UWUlHV2tHWHAyNml5VGs4QTJ4bUVhNllYQllnZ2NaREh3S0ZoUkF2b0VjWnJLWjBrNG9IT3VXd1FmOHVLekRkRk5KTi14MzA4U2lURTN1RjNhTWFkLW9XVXkwSHY0Sk5OMUNlRVFITUQ1QzRjNUloTzFQUEpvNXRKWGF3?oc=5",
+   "source": "ANTARA News",
+   "published": "2026-12-01T09:25:33+00:00",
+   "topics": [
+    "physical_ai_en"
+   ]
+  },
+  "37a7c9dcb1e30b81": {
+   "id": "37a7c9dcb1e30b81",
+   "title": "EY Han Young Opens \"Physical AI Lab\" in Seoul to Support Adoption and Validation",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9URUdVTGhwTWVJS3J6WUE1SWFpMlAySnVMSVJUeHRpRkNrZFFxTjIwOU1aajlIY0dNN3JKcm1wVk5IckItNTNSQnNtVlI1YVIxQmJMNHJzTkhmMHRTT0ZkbkJ1NmxMSUpraFBjNTRNd016QQ?oc=5",
+   "source": "아시아경제",
+   "published": "2026-12-01T01:24:47+00:00",
+   "topics": [
+    "physical_ai_en"
+   ]
+  },
+  "dd4e3fd6409c9450": {
+   "id": "dd4e3fd6409c9450",
+   "title": "フィジカルAI、後追いの日本は「有利」 ウーブン・シティで家事データ収集",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE12U2I4TE4xUzRjbjZQcE5TZTdocXZzSGtqczQwcUdTTFdWYV9mcVdUNmgtX0pjc2NHRVVGMnluTzVsajEybXdXa21udWpVbW95dVRiV3M1R1Fsakl6SmQyQV9CZmZuV3dPY3Q2ZA?oc=5",
+   "source": "日経クロステック",
+   "published": "2026-11-30T20:00:00+00:00",
+   "topics": [
+    "physical_ai_ja"
+   ]
+  },
+  "b2202bc718792f6d": {
+   "id": "b2202bc718792f6d",
+   "title": "KDDIテクノロジー、フィジカルAI向けエゴセントリックデータ収集ツールをXR Kaigi 2026で展示",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBmU01JWTVKeGQ4QkNzT0dmY1VrS1ROZHV1SHVBaW5pWExhVFVUejFJMnF5ZnhiMzREN2VfNU4weERIV1NLOGxpZnZhSExJZUE0bnpnWVVILUF4d1R4QkdyRmdqSks?oc=5",
+   "source": "ロボスタ",
+   "published": "2026-11-30T03:00:03+00:00",
+   "topics": [
+    "humanoid_ja",
+    "physical_ai_ja"
+   ]
+  },
+  "6eac0a13c40b8788": {
+   "id": "6eac0a13c40b8788",
+   "title": "フィジカルAI・模倣学習向け双腕ロボットキットを開発",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5iWkxvNkstUDZUYkxmTWlIWG16ZnRkZTQ4M3d0UXFBcl9kMGVJNGc4WjhoS0NNRldFY3NybGxnekNjN3Z3SWF4TWQtd0hhT0U5QVJ4TnFHbnNRVkRNT2lHeGQxWk1USURGTmc?oc=5",
+   "source": "PR TIMES",
+   "published": "2026-12-01T05:30:01+00:00",
+   "topics": [
+    "physical_ai_ja"
+   ]
+  },
+  "fd8f96b57876ccfe": {
+   "id": "fd8f96b57876ccfe",
+   "title": "アマダと日立、AIエージェントとフィジカルAIの実装による工場の自律化に向けた協創を加速",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5nUW1INVJuY0lScllnRGtZbHoyU1gxYjR5bE9WTjZXOXJyLWItYW9jTHZOUUpabHdvWlhQZzNjbmV2eEgxVjNDT2c0X0xDbnljS2xGUGhsdDRkZHJ0ejRTYTlsejhEVnM?oc=5",
+   "source": "クラウド Watch",
+   "published": "2026-11-30T05:38:00+00:00",
+   "topics": [
+    "physical_ai_ja"
+   ]
+  },
+  "c069e6f1bdb74d64": {
+   "id": "c069e6f1bdb74d64",
+   "title": "熟練工の技をロボットへ。長野がフィジカルAIの「つくる・使う・育てる」拠点になり得る理由",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ydVdyWmNZMXg3Q0Uwa1BBM0ZXMXJFVXRuU0xONXZlREp4YVJ6U3ZwdFZTXzRLWHF2Y0NybVNPcTJfVTRpdWdTVG00TXcwSWVYQXNVMFFjQ3VDRVh3OWdNUHpmOTFIY1h3ckRQbGtLX3pQbkdYVVE?oc=5",
+   "source": "Business Insider Japan",
+   "published": "2026-11-30T09:00:00+00:00",
+   "topics": [
+    "physical_ai_ja"
+   ]
+  },
+  "c9bfec3e6cd00568": {
+   "id": "c9bfec3e6cd00568",
+   "title": "TERRAISE、フィジカルAI部門を新設し、専門メディア「フィジカルAI",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE95MkxHSG5VNHRkNFFHR0QxZ3NPOUZrRVducEJlTkJuYXVyeFpPZTFEcG42WjhJMTgxMlpiYVktMHIzMF9sc0RrTy1yTGxHX0xfamJHYQ?oc=5",
+   "source": "ニコニコニュース",
+   "published": "2026-11-30T07:15:29+00:00",
+   "topics": [
+    "physical_ai_ja"
+   ]
+  },
+  "a706c86ece6ce226": {
+   "id": "a706c86ece6ce226",
+   "title": "AWS re:Invent 2026 におけるフィジカル AI",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9RWndjQ0hIYXJxcFY5eDJyelpScmpqS0lGNW5WaC14bTBtR0lhVXVYS2pvZzdRY1NvcEdBdmxrbHp1bWVJMjAyRkhHLWM1M3ZuQkFiaDhaYW5YbS1QdVhZTGN1bU43NDIwb2I5WVRSTVMwbE0tR0NKTXBn?oc=5",
+   "source": "Amazon Web Services (AWS)",
+   "published": "2026-12-01T05:31:07+00:00",
+   "topics": [
+    "physical_ai_ja"
+   ]
+  },
+  "da31228068d3e4f5": {
+   "id": "da31228068d3e4f5",
+   "title": "ウェビナー「AIは答えるから動くへ ～AIエージェントとフィジカルAIで実現する次世代の製造現場～」開催のお知らせ",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Lc0xUQWZmRzQxMXptak1HZzUwUnFxUThoYmplYW1laXZxMW1rcVNCU3phS0ZFbFlQelVPeDNjX3ZEY3ZXV01HZFR1blZ4WjVLNTVfOUE4VXdiWWJhZG82NExkbFh6d25nVUFhODZB?oc=5",
+   "source": "株式会社アスク",
+   "published": "2026-12-01T01:00:00+00:00",
+   "topics": [
+    "physical_ai_ja"
+   ]
+  },
+  "ac3739ca5b3eba7c": {
+   "id": "ac3739ca5b3eba7c",
+   "title": "『ウーマン・オブ・ザ・イヤー2027』大賞は、 日本発「フィジカルAI」の社会実装を牽引、 AIとロボットで人手不足時代の産業構造の変化を支える技術リーダー 久保田由美恵さん（安川電機）",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pd3EycmFZTGlSdTFlV2UxR0thVzFrX2wzNzdpeVMxQ0dmb2l1Qm1GbVdDQy1SVjdYc01oTU1LVm9kWEtYallpdE1SbDVPaWh6aGNGcEdUODZDRFE?oc=5",
+   "source": "共同通信PRワイヤー",
+   "published": "2026-12-01T03:30:00+00:00",
+   "topics": [
+    "physical_ai_ja"
+   ]
+  },
+  "e2bdbcb06f02b8bc": {
+   "id": "e2bdbcb06f02b8bc",
+   "title": "ダイドー（B-73）フィジカルAIやヒューマノイドなど次世代自動化を提案【RoboNext2026特集】",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kOUVaQnJJSU1aYmdfTDkyU0VsWlZURW1MeXI4b2lqMHllOTZ2eVR5bXMwSHFsT1VEVE83VUFGcUtuUHFUM0s2X2JvSHEycGdVTE40ZG9MdFk3QQ?oc=5",
+   "source": "オートメーション新聞WEB",
+   "published": "2026-12-01T06:00:00+00:00",
+   "topics": [
+    "physical_ai_ja"
+   ]
+  },
+  "cac9bdec15e591f6": {
+   "id": "cac9bdec15e591f6",
+   "title": "成功率95％のロボットでも仕事は任せられない？ フィジカルAIの次のKPIは「人間を呼ばない」こと（2026年10月7日）【編集長のロボトピ！】",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBXUFA3TGxUZWNhUjZGTWsyY3VXWDB6WTBJZnE1d1FZTHVJYjJjMHVBby1NWUNhWDI4V1YxaGp1TkpVY19EWEdjcjNCZ0ttUTZBckpnRjJ5SExFNEFNVURITG1xdk8?oc=5",
+   "source": "ロボスタ",
+   "published": "2026-12-01T03:55:35+00:00",
+   "topics": [
+    "physical_ai_ja"
+   ]
+  },
+  "84c7b06f533a567c": {
+   "id": "84c7b06f533a567c",
+   "title": "ローカルAIからフィジカルAI、ラックスケールAIまで、すべてがAIに「AI Everywhere」",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9mam1PU2ptamhaYkt5bVlFWUljVmNyQlJIY0J3TTR3UjR0dHlocDFyaEZ2Sjd3cER2LU41MFJNS3NwWjNQa0xwR09UcGhpM0xDU0NLVVozYkhnT05mdG1Na0UwYw?oc=5",
+   "source": "株式会社インプレス",
+   "published": "2026-12-01T09:35:02+00:00",
+   "topics": [
+    "physical_ai_ja"
+   ]
+  },
+  "2dacb49f1307b252": {
+   "id": "2dacb49f1307b252",
+   "title": "電力などにフィジカルAI実装へ/開発基盤構築を共同検討/Jパワーら3社",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Lei13d1Y0dlZWWnBQamlXWm9LYmNpaklzY2JqVkxweVBybGVJN0o3ekkzTG5xXzl3VllyWDdILWp3MHROQUQ1cnRoZ1JGT1BfOHh3OWhn?oc=5",
+   "source": "ニッキンONLINE",
+   "published": "2026-11-30T20:00:00+00:00",
+   "topics": [
+    "physical_ai_ja"
+   ]
+  },
+  "5bc6074020d3ef26": {
+   "id": "5bc6074020d3ef26",
+   "title": "フィジカルAI商用化が本格化…原発・航空宇宙のリスク評価手法まで動員した「安全性立証」競争",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE53em1DVy12YXB5X0lwNGVtZzlRQXVQV1N1STFLNEFWbmZ5UTlDMURBcTFyNzZvQ1VhQjVqVm1jZW91NGcwSWlPQlZSNnJaM29zVTNQTUx4WUdpRFQ4ZThFSVR1Q01INnd4aG9LQ3J6WkU4Nm1s?oc=5",
+   "source": "BigGo ファイナンス",
+   "published": "2026-12-01T00:25:00+00:00",
+   "topics": [
+    "physical_ai_ja"
+   ]
+  },
+  "fa43db00eb56779e": {
+   "id": "fa43db00eb56779e",
+   "title": "ロボットの自律作業やリアルタイム翻訳を実演。フィジカルAIをテーマにソフトバンクが「北海道ビジネスEXPO」に出展",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB2QzVmd3RMWTlfM0xIX19hZHQ3ZmFLZjVzcFFKeHBrX05MQVllZml3a0MxTEpvZkxya0NOQ0NuZGxIdnBfeFhObUg4UWJXUHdzdkxScm01bHB1V0N1?oc=5",
+   "source": "ソフトバンク",
+   "published": "2026-11-30T05:59:50+00:00",
+   "topics": [
+    "physical_ai_ja"
+   ]
+  },
+  "faa55c6406003e0e": {
+   "id": "faa55c6406003e0e",
+   "title": "最新のAI研究を学ぶ講演会 「フィジカルAI」など事例紹介 「若い研究者を育てる会」が富山市で開催",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9Ta1N6WVB1ZlZqZE5idWJOUFBacGlQU3BjdjN3SU83VGVfWDBBVEp1YW9IWWFxVEY3WnU1YVVGRVlFLWExR3lIS0NtbVZEQQ?oc=5",
+   "source": "FNNプライムオンライン",
+   "published": "2026-12-01T03:20:00+00:00",
+   "topics": [
+    "physical_ai_ja"
+   ]
+  },
+  "36922af9a2a9df7d": {
+   "id": "36922af9a2a9df7d",
+   "title": "人のように働くロボットに、AIによる電話対応まで！ 「KDDI SUMMIT 2026」注目の展示をレポート",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5vXzNwNzVZcUdvYm5zR0UxMF9jZGJKSDFnT3FEMF9OYlBWNFotb01wYzJFMXZRTGlMa0Q0RGE5YmJHa2VmeTVmaHJQYmI5NDRmZUFfWDNDdlBnVFBpSWZkeWhGVXl1dw?oc=5",
+   "source": "Spark Journal by KDDI",
+   "published": "2026-11-30T19:00:04+00:00",
+   "topics": [
+    "physical_ai_ja"
+   ]
+  },
+  "7b3ffdbe3d1928c1": {
+   "id": "7b3ffdbe3d1928c1",
+   "title": "成功率95％のロボットでも仕事は任せられない？ フィジカルAIの次のKPIは「人間を呼ばない」こと（2026年10月7日）【編集長のロボトピ！】 1枚目の写真・画像",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE50bmpRMXlhWG00QUo3ZVpQaHNNaDlCQUNvZkp0Z21CMFBOaVhCQmxxZU90Qi1aa1BHTW1tcWNHM19TM0xkUkYtZDBVU2dMT0kzYnVvY0pZTjFaRG4wVm1ZTEd0UmxOUlBVbDh3TDFoajlKdFk?oc=5",
+   "source": "ロボスタ",
+   "published": "2026-12-01T03:55:35+00:00",
+   "topics": [
+    "physical_ai_ja"
+   ]
+  },
+  "d15d5b2585736fb9": {
+   "id": "d15d5b2585736fb9",
+   "title": "【中国】広州ＭＳにフィジカルＡＩの波 ヒト型ロボット、ブースで接客（NNA）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ONEhMeGNvUlRURFh5cFlNbUxlcEtrZGk3c1kxd3hMRnpLSHJhV3gwNHFwUnJJa1hSejFkdjEzZm1qTFRteWZMbEJ5SWJyVno4N1REdUtoeHpNMm1TclljSTl2R2RZcVJOLWxodWpJd0VWUEFwbVhQMDgzaEV2ZEE?oc=5",
+   "source": "Yahoo!ニュース",
+   "published": "2026-12-01T02:31:01+00:00",
+   "topics": [
+    "physical_ai_ja"
+   ]
+  },
+  "e565916fa9b077b2": {
+   "id": "e565916fa9b077b2",
+   "title": "走るスーツケースが虎ノ門ヒルズ案内 フィジカルAIの視覚障害者支援",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1CVTVCbk82REtRYUpDZmhsWTljRjFmajl6dVJSOTVrbzdJU3JDeGlmNm9vTnNWRFFKQXI1S1V0U3M2elZfSWZlWV9yT2M0RWQ1SUVWUUFaSHU5Wl80VEE4Wmlyc1FYUQ?oc=5",
+   "source": "日経クロストレンド",
+   "published": "2026-11-30T15:00:00+00:00",
+   "topics": [
+    "physical_ai_ja"
+   ]
+  },
+  "7f70ff0c347feec2": {
+   "id": "7f70ff0c347feec2",
+   "title": "HCI、フィジカルAI実装のヒト型ロボ開発 アーム動作の教示レス",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB2QTlqVTFEbjhKaXdoMnJOWUlDN1hoNmlVT3hLNzdISlloMmhFN015eS1yLUVibWJVcUxNYUJRNTAzUTNsbVVnZ0huNjNETVV4UW5IZW1rRWo?oc=5",
+   "source": "日刊工業新聞",
+   "published": "2026-11-30T20:00:00+00:00",
+   "topics": [
+    "physical_ai_ja"
+   ]
+  },
+  "681a6850f24f86ce": {
+   "id": "681a6850f24f86ce",
+   "title": "車を売るヒューマノイドに、CEO代わりのヒト型ロボット。フィジカルAIに伸びしろ見出す中国自動車メーカーたち",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcUdNNklEZWpRUVZKRldpQTZLSU9ZYXFtTzBfUm41RFZBbXp2WXcyLUp5b2h6T2VsS3U2VHkxNjZWNm53Y3Y5cW1EZnZLRlU2MU9TRmRVRGJaemJjZDdNSVVPaG1QcnBJUGVaWWJsbWYzdzJQU2djZGRqNjJsd2J0SUoxZDVvYzI4S0Nvb01HcC1vTUNmZ1pQblhlSjc4Zw?oc=5",
+   "source": "Business Insider Japan",
+   "published": "2026-11-30T22:30:00+00:00",
+   "topics": [
+    "physical_ai_ja"
+   ]
+  },
+  "36eb63522e914bd6": {
+   "id": "36eb63522e914bd6",
+   "title": "東京海上・ フィジカルAI日本株ファンド特集",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5KSGl2bF9zQ2JqOTYxZVBFcThabWl3M29wLWZCUG9tUkhYdlliZ3ZiVGp3T3kzdkJkMktBRm5nQ2Q3Slh6VjNVR1Z4Rzk3NUpWTzBGYUFjV0tLVThhMFM4QjBDNy0?oc=5",
+   "source": "東京海上アセットマネジメント",
+   "published": "2026-11-30T07:48:18+00:00",
+   "topics": [
+    "physical_ai_ja"
+   ]
+  },
+  "1d1c8f18a146ee50": {
+   "id": "1d1c8f18a146ee50",
+   "title": "AIショベルロボットをZoomlionがbauma CHINA 2026で披露 ヒューマノイド「Z01」「Z03」も出展 1枚目の写真・画像",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBxeEZpNUxLX192NnVMT20wdS0yR3pZZFFnOU9hb1ZNc0tOMnhDOW84OVFDWFEyamFPR0RFcXhmTGJ3UVN3MXZPMDRPVEVpdnFMOExCV2tXZ2FRakFrNFJyLVFIQ0x1dDNWVEJGY2NQSW5lUTg?oc=5",
+   "source": "ロボスタ",
+   "published": "2026-12-01T01:40:02+00:00",
+   "topics": [
+    "physical_ai_ja"
+   ]
+  },
+  "a32eaefaf1cb4c4b": {
+   "id": "a32eaefaf1cb4c4b",
+   "title": "【フィジカルAI】【ロボティックス】産業の現場に3Dビジョン 広視野・USB給電の小型3Dカメラ『GM463-U2』",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5XbFBFM2EtUTFmYU14ZkV2aVgzX19lTGJSTzg2bWt1WUFfdHdaRFlEZkRtNzkxcC16OXBBSHczeTBPa3FhcVc3MmhFRGhueDNqZkc4S2ZRX2w?oc=5",
+   "source": "日刊工業新聞",
+   "published": "2026-12-01T09:12:33+00:00",
+   "topics": [
+    "physical_ai_ja"
+   ]
+  },
+  "218f9dabfcc5b114": {
+   "id": "218f9dabfcc5b114",
+   "title": "無人トラック、0.1秒ごとに非常時計画…フィジカルAI商用化のカギは安全",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOY1BYejZBWWZOa1VrQ3Jpd3JNZHgwREpySkVHeGxUQkVlUzdLbVFfenVCTXBCRnJST1RDdTExdXEyQ0NScTVXWGh6WmI3YXk5SFYxckRFWmJWSjNtamdDR252cXBKQjllUGJnNjFtSjhpbGNFTU1JTlpkU2M0R3FnTQ?oc=5",
+   "source": "조선일보",
+   "published": "2026-12-01T01:00:00+00:00",
+   "topics": [
+    "physical_ai_ja"
+   ]
+  },
+  "23d1004824254644": {
+   "id": "23d1004824254644",
+   "title": "ドローンの基本機能を最短30分で構築、NXPがフィジカルAI向け開発基盤を提供",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE84Y1cyVWtSbFFjVUx1OWN0QURydG5LaWdnYUxkWVFDTFJkZU1pb21zelJ0cy1OWG4xTUdRTmZmU2lEc1hPY0I5UWh6SjBUaDc4Rk1udnFwZzF6MU41NkJrM1lyQTdRVmNF?oc=5",
+   "source": "マイナビニュース",
+   "published": "2026-11-30T22:00:50+00:00",
+   "topics": [
+    "physical_ai_ja"
+   ]
+  },
+  "e32fd7f370cbc966": {
+   "id": "e32fd7f370cbc966",
+   "title": "【フィジカルＡＩの新局面】エヌビディアＧＴＣ、ロボットの実用化が焦点、ファナック・安川電機に注目 - https://kabu-ir.com/",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5EdDRIM3FxUzJyUGRhZmJaUEFLZDM1UkdRUGRlRW13Sk9xZ3M0X3hEODlkSE1Ta0NPcVdyVUZMc2lpZzJwcmdURVBUMjBOQy1xUXQ5Tw?oc=5",
+   "source": "https://kabu-ir.com/",
+   "published": "2026-11-30T23:59:44+00:00",
+   "topics": [
+    "physical_ai_ja"
+   ]
+  },
+  "551af2770ff5e467": {
+   "id": "551af2770ff5e467",
+   "title": "フィジカルAIを造船業に 再生に向け日米連携、中韓追う",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBPazZIUThfMTZld0hQaUFnbk9mMzBjSUFZdDdiMXZHZkdSRWtqd0YzUHZ5U2VHN2V1XzV0RkszR19fMnJPb3JNcWJtc0xPV2pUbkFCUmJVajg4Sk1uRTVJaEtsYmtSOWg4YWUtUXktb2FITTB2WHQ0dA?oc=5",
+   "source": "聖教新聞",
+   "published": "2026-11-29T20:04:31+00:00",
+   "topics": [
+    "physical_ai_ja"
+   ]
+  },
+  "50f7866b6e676604": {
+   "id": "50f7866b6e676604",
+   "title": "LG電子、CES 2027で二足歩行ヒューマノイド「CLOiD」を初公開",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5CTHdIcjVYT1NVU2p3R0FHYmU3S1AwQTBkeVg5d1dLcTFTem1JZlpVZmdpZUhHTXpzRkhyZi0xS2MtcnJwZTJJU2MwOTRRQ2F3aEpudk95REttcGVqYVJBSF9rVXJUM2pyWUJaNmJOUTIwako4?oc=5",
+   "source": "BigGo ファイナンス",
+   "published": "2026-12-01T01:56:00+00:00",
+   "topics": [
+    "physical_ai_ja"
+   ]
+  },
+  "a05126b0b5227c48": {
+   "id": "a05126b0b5227c48",
+   "title": "建設現場でフィジカルAI活用広がる 人手不足に対応 | NHKニュース | ＡＩ・ネット・ＩＴ、企業・経営",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1uWHo2YzdiRzNaZGdQOE14RU55bGtGM2tvME05VnlTOXhQWFU4OExlSFA2SGJvYVNKdlFxWXBRWWxNaUR4RTllaVkzaHBEZmlOcGduZ19MZDFoallQOVFB?oc=5",
+   "source": "NHKニュース",
+   "published": "2026-11-24T21:29:47+00:00",
+   "topics": [
+    "physical_ai_ja"
+   ]
+  },
+  "0c93467796bc9689": {
+   "id": "0c93467796bc9689",
+   "title": "フィジカルAI時代のロボット産業 ロボネクスト2026（12）ダイヘン執行役員FAロボット事業部長・中川大輔氏",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1VX3FsX2dzS1VlZmhDYV9oN2dONUFuSkFkSkJjUGFwSF90S1U1NW9CUFBYWVR5bGQyV1dxSWI4VVJlUEZFSTk3TXdGbks5UkZEV2J2SGNQWGs?oc=5",
+   "source": "日刊工業新聞",
+   "published": "2026-11-29T20:00:00+00:00",
+   "topics": [
+    "physical_ai_ja"
+   ]
+  },
+  "7d8aa92897c31df0": {
+   "id": "7d8aa92897c31df0",
+   "title": "富士ソフト、フィジカルAIとオンプレミス生成AIの開発を加速 「Qualcomm Partner Network」に参画",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBSZzA4OUpremstN2ZZM185WVBSSHVSNEQ0Ylpyd2d4OHYwRmxMYzhocHFpVWlEcGNMamQybmxYZG5KWHduNWNIdk9Qci1YNjUwSGhJV3RHNFdGdTB5VnlOaG80MA?oc=5",
+   "source": "株式会社インプレス",
+   "published": "2026-11-30T07:07:52+00:00",
+   "topics": [
+    "physical_ai_ja"
+   ]
+  },
+  "805785279a9d406d": {
+   "id": "805785279a9d406d",
+   "title": "『ウーマン・オブ・ザ・イヤー2027』大賞は、日本発「フィジカルAI」の社会実装を牽引、AIとロボットで人手不足時代の産業構造の変化を支える技術リーダー久保田由美恵さん（安川電機）",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE84bm9Xc3BGUVFmejhEWXItYXNlOGJSY256X1Y2WnZlQjFnaEJlc2V6YTBzSWQ0dnFXcTZnYnNVWjZFaUxVNmNLX21jUTl5LV9xbFRGbVFwaDRKMTdicDB6bVhGY1VINUNLVE9nRVJaTU9jTjcwNVRN?oc=5",
+   "source": "Excite エキサイト",
+   "published": "2026-12-01T07:45:00+00:00",
+   "topics": [
+    "physical_ai_ja"
+   ]
+  },
+  "ca7a5264c407dc65": {
+   "id": "ca7a5264c407dc65",
+   "title": "人型ロボと車を競わせるテスラ、フィジカルAIで統合する中国EV大手シャオペン",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBEY01zVW4zRS1UdTRSdjBCeXp6UzB0S0dMaThHTEVNaUJWVXZwN0w5aklnSy03cE14ZFMwV0xSZlV0cUhPa0Nhd19OOXFlVk04UGg0X3laU3dHQQ?oc=5",
+   "source": "Forbes JAPAN",
+   "published": "2026-11-30T05:00:00+00:00",
+   "topics": [
+    "physical_ai_ja"
+   ]
+  },
+  "bf64e7ae5c99db4a": {
+   "id": "bf64e7ae5c99db4a",
+   "title": "アスラテックら、模倣学習向け双腕ロボットキットを開発",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5RVFdHNF9LZUZBQzRlOHFoTGJWcXZpczA2UDhTR29BLWN1Z0JXNTRQUURPdzVkV09lUGlDT0p1ZkZ5UDc0RjlfY3A3Ql9ud2Zrc2pPWTJsbnJNd0V1LUJ6bA?oc=5",
+   "source": "Infoseek",
+   "published": "2026-12-01T09:05:00+00:00",
+   "topics": [
+    "physical_ai_ja"
+   ]
+  },
+  "364d9b1185f38320": {
+   "id": "364d9b1185f38320",
+   "title": "LG電子、二足歩行ロボ初公開　CESでフィジカルAI構想",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBsRmZjaVNqeWtXQUt3VnhnTVkyalV4eWlVelNrdVpXckl6SW9FX2FpNU93TVlVZXY2cUk5ZnJlNmVDNXI3d1RvQ3YzNmNFcnNoakVvUDBTOEVqMmNrZ3hmZjJ1SU1wRFJSNWIwbTBZZUpkVVJ1RXd2dUp30gGOAUFVX3lxTFBnVUJPcFdvczBudDhjaXJJSXhRaFV2VW43cmsydFU2OU9SSGl4d0tiQ3psenlMaDhHWHMweWlZR2tncmxxN3JPd1NSY3ZkYnlfTnVBVzliUzVYaGt3NFB2OFV3OXVTVVZRLUxQeXhUaTJMTDFtY1BneHFJR0poTWNXVF9CaHpyeHdndzZjd1E?oc=5",
+   "source": "Chosunbiz",
+   "published": "2026-12-01T01:05:00+00:00",
+   "topics": [
+    "humanoid_ja",
+    "physical_ai_ja"
+   ]
+  },
+  "3296305e3f9ed122": {
+   "id": "3296305e3f9ed122",
+   "title": "3D認識AIの識別能力と弱点を見極める検証方法を開発",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5zd2VRV1gwN1gzZ2pVS3NJWkFQYXc1bHM2NEZUQURtMzVKQWVfUXV4NzRSX0puZDhCVENEZkhmQ3BHcXpldzZPb0pqN25FVXRaSF9pMURVTjhLWXRRdmRveURCbW5taGM?oc=5",
+   "source": "Infoseek",
+   "published": "2026-12-01T05:00:00+00:00",
+   "topics": [
+    "physical_ai_ja"
+   ]
+  },
+  "9f044834807c686e": {
+   "id": "9f044834807c686e",
+   "title": "【NXPセミコンダクターズ（NXP Semiconductors）】車載・エッジAIとSDV（ソフトウェア定義車両）の絶対王者〜次世代モビリティとフィジカルAIを神経網から支配する「車載マイコン・レーダ｜Semiconductor Geek",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ld29XNjFTRE1QanotNll6REZ1VFNFTHJCZ2V4M2x4SFVPVGtpNHBDQ2F5dTZOb0cxTkQ5cF9qYTlHOEE2bUZvRFR6TWdNRUtiZDVPMGg4c1RnUGpTU0E?oc=5",
+   "source": "note",
+   "published": "2026-11-30T22:08:01+00:00",
+   "topics": [
+    "physical_ai_ja"
+   ]
+  },
+  "53b44cdbe7249eef": {
+   "id": "53b44cdbe7249eef",
+   "title": "夜の都庁を守れ、ＡＩ搭載し自ら飛行するドローンの実証実験へ…不審者や不審物を発見し警備員に通報",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9oeU1zcV9NdWRSMko3UVduMFZQYjFydTZfZ0xUam1BR3I2YWZPYjEyN2RBQTNnbUpDdVpoZk9qdTJUS3lYZmtmQ0E5R2llcENvaEtNaFE4eFJsRWFMMFNISzg3ZEp4UQ?oc=5",
+   "source": "読売新聞",
+   "published": "2026-11-30T06:00:00+00:00",
+   "topics": [
+    "physical_ai_ja"
+   ]
+  },
+  "b67eb2cc7ada4449": {
+   "id": "b67eb2cc7ada4449",
+   "title": "造船業再生へ「フィジカルＡＩ」 日米でロボ開発、川重やＪＭＵも",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9HeEQtQjA0VE5Fak1EOGJkSjNXOGR4WHlMajFLRjVVbC02STB4c25lSFpsUUNYWmFMMUo5UmxRc3hsYXZQNEF5UU1VN1FiOEhSd2w1Rjh5cktSRmt6dnc?oc=5",
+   "source": "新潟日報",
+   "published": "2026-11-29T06:06:47+00:00",
+   "topics": [
+    "physical_ai_ja"
+   ]
+  },
+  "b2c4b2b689ed95c2": {
+   "id": "b2c4b2b689ed95c2",
+   "title": "アマダと日立、AIエージェントのPoCで効果確認 フィジカルAIの現場実装へ（MONOist）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5oOV9CQ1NNaGVOYlZoVWhYaXFjOGpkd04wMVRRRkFKQkpTUkZkVVZkX3YxZmxCS1JLSmJQUEVscGhEazhrWjBkUGxETGpZc1RfcUl6czFsbGc0WGtQdzkxRk1sWFBoUzJfZFQ1UUQyODZfRFVtTWptVFVSS0xVNjQ?oc=5",
+   "source": "Yahoo!ニュース",
+   "published": "2026-11-27T07:50:09+00:00",
+   "topics": [
+    "physical_ai_ja"
+   ]
+  },
+  "9910d765d2fd8f6f": {
+   "id": "9910d765d2fd8f6f",
+   "title": "フィジカルAI時代のロボット産業 ロボネクスト2026（14）山善、NACOL",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9HZHJXR2MxQWJScGlfYjJDeU5qQzFZRW5pT0MtQXZzbEs4NU53T1RYdF9fMEo4dTNZWE1nbkU4OXNmYXFXT1VtVTdWX25HLVo2d3NYRUZEOHE?oc=5",
+   "source": "日刊工業新聞",
+   "published": "2026-11-29T20:00:00+00:00",
+   "topics": [
+    "physical_ai_ja"
+   ]
+  },
+  "b8eb928b03a3d142": {
+   "id": "b8eb928b03a3d142",
+   "title": "CES 2027の記者発表を前に、LG Electronicsが二足歩行型CLOiDを披露",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPS1lYYmxPVFBYUkJ6dTY1LVlMOGYyanZwaDZpWWZOWjNxbmQwSnM2Uml6bnMtNVBtbGZzWkRkdF9WY3dqRVlHRl93a1ZSN0w5TkR0Sk1DVGVsTkU5UDQ4UTFMRzRXUmFudW1VbGFJOGZzN3RDZHFSTEhHTVpLMm14al8yejlpRjNlQmg2amtlaUFrOFFhYWdv?oc=5",
+   "source": "Unite.AI",
+   "published": "2026-12-01T02:40:03+00:00",
+   "topics": [
+    "physical_ai_ja"
+   ]
+  },
+  "781724ff9a19b554": {
+   "id": "781724ff9a19b554",
+   "title": "Forcesteed",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1rWFpmU295QnR6azhyWjl1cm9WM21hVlk1ZEtwaVhMMmZfS1VBcUtWQ09yc2dEVURLRWhvUnpFVWhHX1BNT29fSy1FZEJqbm96OGNaNUd4R2EzQ2s5V2JVcFQzWm4wREhKRjhERFpCRUJ0aVBKZHc?oc=5",
+   "source": "ニコニコニュース",
+   "published": "2026-12-01T02:30:25+00:00",
+   "topics": [
+    "humanoid_ja",
+    "physical_ai_ja"
+   ]
+  },
+  "3f1fce078012600a": {
+   "id": "3f1fce078012600a",
+   "title": "韓国CeeLab、受注残高3,603億ウォン（約430億円）を基盤に来年GPU・フィジカルAIの3本柱を拡大",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1BdmtnY1JlQW5FLTUtMTFucGhCWDFEUkJpMzhRTHNWMmM5SkVrYVVzQzZWaWY4Qm1ya01rR1N2dVhTNWtSeWcyV1o2a05aYnJoczNMZ2hpZEE0ZVF5eTY5S0dTUE9WNnN1YXFfVW9IUU1PTEEz?oc=5",
+   "source": "BigGo ファイナンス",
+   "published": "2026-11-30T07:55:00+00:00",
+   "topics": [
+    "physical_ai_ja"
+   ]
+  },
+  "8ee4bb6b8cbde906": {
+   "id": "8ee4bb6b8cbde906",
+   "title": "「二足歩行を作るのが早すぎた」 急速に進化する人型ロボット 米･中に遅れをとる日本の勝算は?（CBCテレビ）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1VdGtUTjhRMWtmZndfNDNGQ0k3SW4zRVVsZ1oxR3lNeTVPUmkzY3VXaklhY1JtX2VjTXl1MmRvOEtkSmh2dHkzQXVxc2h6ZGtIdzFQWmNLTGc5SkVEM2tMdTJTeG5PbXJXZ2dldkx6dXVGUWtEWUZ3azNSVFRwams?oc=5",
+   "source": "Yahoo!ニュース",
+   "published": "2026-11-30T03:39:00+00:00",
+   "topics": [
+    "humanoid_ja",
+    "physical_ai_ja"
+   ]
+  },
+  "7fc30471efe77b87": {
+   "id": "7fc30471efe77b87",
+   "title": "韓国のLotte Innovate、Lotte World Mall駐車場にヒューマノイド投入…「フィジカルAI」実証を拡大",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9TekQ4U040X2N3Q1pjbm4tYkM5NkFDRDV2aG9Belowend1Z2l2OXBIdWFicVhfU2FMUjNfWkFFWVlZY3RrUXdya3JGakVVb09pZHJVc2YtZTE1TXNocnhob1lwQjhOVnZaSnB1dzl5OWtDMWlp?oc=5",
+   "source": "BigGo ファイナンス",
+   "published": "2026-11-30T08:55:00+00:00",
+   "topics": [
+    "physical_ai_ja"
+   ]
+  },
+  "6637c95c6185e44b": {
+   "id": "6637c95c6185e44b",
+   "title": "【業界を読む】フィジカルAIが導くシリコンアイランド九州の次章 九州・台湾・シリコンバレーが別府湾で描いた未来｜NetIB-News - NET-IB NEWS",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB3R0U3UzdIeUVTbUNoYzZ5VXY4cjdnVDBEeGUxNVRfak9wMTJEWndDWmI2QXZMYktIYVpXNmttTmdpeWo5dU84d2drbENnR3Iza0E?oc=5",
+   "source": "NET-IB NEWS",
+   "published": "2026-11-30T04:00:01+00:00",
+   "topics": [
+    "physical_ai_ja"
+   ]
+  },
+  "3352e0837dac8f31": {
+   "id": "3352e0837dac8f31",
+   "title": "ウミトロン、「海洋 × フィジカルAI」の実装技術・運用ノウハウを生かし、協業パートナーの募集を開始",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9QQUVhMUtRZnVmZl9IN0RkbGpOcVZYYVNTWUVfV2lsTTBhV2xTY3V0Z3BpbWJ5ai1oT1NMS29mTENraHZSSWNZdWctcGFxVThyUm12VDhJdDBzd2l2R01DX2NxVmJJc0ZYSFE?oc=5",
+   "source": "PR TIMES",
+   "published": "2026-12-01T02:30:02+00:00",
+   "topics": [
+    "physical_ai_ja"
+   ]
+  },
+  "bea537ec99bd900e": {
+   "id": "bea537ec99bd900e",
+   "title": "AGIBOT Wins UNIDO Award for Embodied AI in Manufacturing",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcFNha0tHbEpTT3Y1RU1UYWxXLUhxNXVvUmdZanNrZVo0eUlSQnJaelhpUkQwSXJNYmVsbWdfaFVKbzhRWG1xQlpFZ21HWlI4VkFFVDdZQzc3cF9JM3BTLWxUWFZuN3lOaVJadTFzM2NHbVlvcVNIb0dvUkZkZ29DMVFHdXowUk1VcTUw?oc=5",
+   "source": "AgiBot",
+   "published": "2026-11-28T08:00:00+00:00",
+   "topics": [
+    "embodied_ai"
+   ]
+  },
+  "7eb696a3a87934da": {
+   "id": "7eb696a3a87934da",
+   "title": "Tencent Hunyuan researcher Tan Xu joins Agibot to lead 100-person team developing embodied AI models",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5KZHR6ZHRLQ3JFLThpTThpamFOd05fVUdqLVBQVmYxenB5aXQzdldRS1N3bnpSMDB5em5uUHpDNTJpVk5XRnROMW4wSHR4ZjllVnJMTU9FOEwyTDRUYWZ1dUpyMC12YWlscUtnSl9oOHdvcmlEeVE?oc=5",
+   "source": "BigGo Finance",
+   "published": "2026-12-01T00:56:00+00:00",
+   "topics": [
+    "embodied_ai"
+   ]
+  },
+  "a7eab93bb735c9ac": {
+   "id": "a7eab93bb735c9ac",
+   "title": "WALL-API-1.0 Powers Hands-On Robotics Development as X Square Robot Wraps Up Shenzhen Hackathon",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5mcUdYNmUtb0NOQ2diYkkyNU5PWVV1Y2lrRVd5cEM2cjRRckZiM19pTlI5dm5uYlBjOERNU2tUSERZU0J3Y1FfYUdjRVE1Qjh5am4zelZlX1lSX2g1?oc=5",
+   "source": "ACROFAN USA",
+   "published": "2026-12-01T00:41:11+00:00",
+   "topics": [
+    "embodied_ai"
+   ]
+  },
+  "1bbbb7bd44f6cbc4": {
+   "id": "1bbbb7bd44f6cbc4",
+   "title": "Huayan Robotics to Showcase Integrated 2.5D Vision, Embodied AI, and Intelligent Robotic Solutions at ROBONEXT Japan 2026",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQNjBlSFVNbU9CT0VZZlBrTWNISm0yc3NwZm1TcU9scnpWTkZIaWJ0WDZvQXFJZTdUXzhRSm93YWJCc3lLWTN5TkNkVTlYU2pHNjBjNGY1YVBDbGE3bTNWZldzZWVCb2dUZ2d3ZWY3ZF9POHBSd01IYjZzQUpnNXdaSlBqZmkyWURRWTVMeW9JSlVfY0FxN1BZYktLdmJxckpXaU5pWmhvaU5aODhIeFpHY2lwNGhWQW9oXzJsV0RRbThEWkVycEVBUHdUdjRBZ2ZFMnVSNXFMNWVkTElKQnhNT0J5WkM?oc=5",
+   "source": "Koreabizwire",
+   "published": "2026-12-01T04:25:53+00:00",
+   "topics": [
+    "embodied_ai"
+   ]
+  },
+  "b5a63fe434d88387": {
+   "id": "b5a63fe434d88387",
+   "title": "GBA's AI-Robotics Summit 2026: Talks on Agentic AI and Robotics",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdTZTRl9yMnFqSGluaTVXSmtUZWk5VGQ3bVlPMkhkMlEyNFBKY0FsZzUzRnZFU0ppR3RoMDA3MzFVeG5sNUpZQXFxRnJ4NndMc0huc1FQUHBtbDBhMS1NTzRpNFRJSm01TXdvbGN4NUxRYlBrb0VMRktTVDhjb3lWVjVvT181Z0NiRXRpczN5ek16Y2ZiU3B3dWdER3VwYUpIRFRFb0YzS0JhMnpCcEk4eFVVdlRQdw?oc=5",
+   "source": "Bisinfotech",
+   "published": "2026-12-01T06:08:03+00:00",
+   "topics": [
+    "embodied_ai"
+   ]
+  },
+  "0096c73176b1984e": {
+   "id": "0096c73176b1984e",
+   "title": "GEIA EUROPE 2027 Brings Global Embodied AI and Humanoid Robotics Innovation to Munich",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQeXVJa1kwWm01Tlc4SlhZTEZHcVpmbnBNS3lONGxqbVp6N1JXZHVNSVd0TkNmM2NXTXZWeHljMnRPMTdzbGZ2OTBXS1hRaEc4QXdneWRvb3JJZGo1dFhTVGtKTG5Tc0o2eFc1UjVvOTRETERYQkxCVU5GQll4dGVoeV9KX2pGdHQ2S2NBLVNONUUyNVluc0kyWktpVDRVekwya0ZNa3FCeWJUOHJJQzA2aXFKeXFheERxNk1JQ01rVC1pVUJUSjJDczZLNlBkM0RMVU5laWZxaTc?oc=5",
+   "source": "PR Newswire",
+   "published": "2026-11-30T07:00:00+00:00",
+   "topics": [
+    "embodied_ai"
+   ]
+  },
+  "83cea0a948394b80": {
+   "id": "83cea0a948394b80",
+   "title": "LightDecision-1: 4B/27B Open Decision Model (Hugging Face)",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdjY0YzgtRjFFUC1xUXcwRnVnbHUwampRUUNQZm5zcHVzT3pYOXN4NlpGU1NYa0E1elVOY2hDR01hUXhPZFVpWE1HbFRjMU9LVHNYMFJaMjZaZkhtNkNNLUUwTVdvYXJiengzWDNSVHNvTnZHdGJwdHM2N0tkMk9Qa1VERlRrREczeVhMZkktbHZXbmk3ZndkcEhZWGtEQQ?oc=5",
+   "source": "explainx.ai",
+   "published": "2026-11-30T00:00:00+00:00",
+   "topics": [
+    "embodied_ai"
+   ]
+  },
+  "fb0400c39b754df6": {
+   "id": "fb0400c39b754df6",
+   "title": "WISER-RL Explained: 340/340 Robot RL Trials",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSXVxTEJDUWNMQjlLUEhvbG4tMWNWLTN3TmdTV1hYQ2F4NmxEYWZxc0E2TjFGeG1ZRjVXT0t3ZzdXdXdfRkh5Tm9mWURxVnhOZ01ubG9WUVFfdDRJZjFRak9leFV4WWNQdF82T050bndsc3lXTUV1MVdyUUhzVkdsVVFReTVjTnBBUjZXTHVxYkk?oc=5",
+   "source": "explainx.ai",
+   "published": "2026-11-30T00:00:00+00:00",
+   "topics": [
+    "embodied_ai"
+   ]
+  },
+  "b6be8f52c73480be": {
+   "id": "b6be8f52c73480be",
+   "title": "China restricts exports of humanoid robots — and underlying tech",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE93b05sRm4tSjM1TFpkZUVJTThESnNya1NDSEF1VFZjTmhoVmdFS0NydllSSWVkWG9Nc2lfSmNMR2tTRjVPQzVrUXI1LTBreTBRaUx1YXU0MzRhSkljSUVLRktmZjZVN2tET2M1eTV5b3R5SlBjWEJyN3U2MGNPZ9IBgwFBVV95cUxOVUxpdmN4MGxvVmJXUWVMMlBBNlgtVmZaR21VUUNLTHZERE9wWnUwbktqdE5VOF9nNzRkdTdxZ3JxVC1jTXFYaTlzTzNqdUdrNWNMTE1ZcDY5SVRZRGpDM3hwX2ZrOUlfVENKSHJMekZ3WVlkU1lGMHlpVF9IN3dTS08xWQ?oc=5",
+   "source": "CNBC",
+   "published": "2026-12-01T02:56:00+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "737fdbd454ced22c": {
+   "id": "737fdbd454ced22c",
+   "title": "Samsung Prepares First Humanoid Robot Reveal for CES in January",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQLXJYRHp1TXltS0xva3AxVlpHLWctS3k5el9lbnc2WXdJYi1SZnZ5Z1czWEpjRm1jUzdJbDcwOTd5SU5sVU9qS3FZWnVlSk95amNDNk1aN1FfTHJuR1NjakI3Z1NLdjVoV0tFQXVYaHJ1cGZCUXhtMy01eVJMejkza2ktX2dUajdlTk9Sb1ExZXVlbU9CWHQxM1VjT0VhVDVIREVWZVdmbUhTZXdQejhrcjYyTko?oc=5",
+   "source": "Bloomberg.com",
+   "published": "2026-11-30T07:23:00+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "c6dcae35ab51d82e": {
+   "id": "c6dcae35ab51d82e",
+   "title": "Samsung’s Rumored Humanoid Robot Could Be the Coolest Thing We See at CES 2027",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOV1hudnZxbm5KT1VlM2Z6RDdtSHE2Sk84bGlGeTE5TW9Hdy0xZzlCbUVPNjZ2N1U5UFBzN25JTWpNQk81OVdWQmtNME5yeEJTWFBxSXZmNk8wOGJnUHF6T2xqM1hsdHVDWklwaDZ2blNxT2QwQlktZDFETnZBbE12TWNn?oc=5",
+   "source": "CNET",
+   "published": "2026-11-30T17:37:05+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "f6f0de5617b60cb4": {
+   "id": "f6f0de5617b60cb4",
+   "title": "China’s new export rules may block US access to robotics hardware",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOb2ZuWS1pWFpySHZuWDZhR1JPdG1pdEhuODF4V2hfSTBJNXMwSEtBRFBLcThjSkVaa19jQTUzQVJXLTFiZkF1ODRZTEdTR0REX2hEV2pqMlFNR2UyeGliNDk4dXB6dXgzbGZVQjhnUko5andYM1hlNlZEZXZxUjFlMUk2TGRsTEhIYll1bU5GZDVVTm5GYUo1M2wwZXRDei1ub3p6cy1KMjY?oc=5",
+   "source": "Ars Technica",
+   "published": "2026-11-30T22:07:30+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "0563352152e36b57": {
+   "id": "0563352152e36b57",
+   "title": "How Generative Bionics built a humanoid robot in six months",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRW9HR0FJS1owVWxuZU5DWjhWM3ktdUZ4Z0dlVzVXRkU0eGlTT3RHb29jNEJRcEFMZ2JGT191YmpvSFoxeHJ1N2x4bnkya09lZW5DZGowOXZJNFNIalhaUE03bDJnckl6ZV9UMzJHMEhjRkR4akdVdlptclZjM1Vvd1ptU0VWNkEwZGdPVGNITDBwcUdXY0E?oc=5",
+   "source": "The Robot Report",
+   "published": "2026-12-01T05:46:44+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "5b826d9da6ba8ab9": {
+   "id": "5b826d9da6ba8ab9",
+   "title": "Tesla Rival XPeng’s $45,000 Humanoid Robot Could Deliver Nearly 4X the Profit Margin of Its Cars, Says CE",
+   "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOdDZ3WDBYX1FGcWo0RHlTWGlob2FoQ3NsQmFKQzYxZzNaN3dlVTRaNjQ1eGxWYXZkbjVYY0ZuQzRZb1ZHUXBTZHNzRUoxQWV1NzBFZGg1NWZSWl9SSTZxMVJndXl0cHdXVGZoZHRqVHE3MUw0UU1CQ1UzOG1qNmZmdUtkY2RTU09rNXBGRF9sYWotRWRwNWxmZVd2WG40b0JWYkwxYmI4UElvak1IdG9IeE9lQ2JwSEJDcFZFRzdhWWF1SjhUbVhzVWpwMzRNbnVaa3plTlpmQnJCcmh1ZkFabW0xMEJ1dGczZEhib2ZRMWR0Vlg4Q3htSHpBVFRaS3ZPcF9Hb09LRzk1SzFDV0d2U252VHhVWTV2RW9ac0RZclQzNEZJelZn?oc=5",
+   "source": "Benzinga",
+   "published": "2026-12-01T07:09:22+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "6b10d42fc5e57878": {
+   "id": "6b10d42fc5e57878",
+   "title": "These humanoid robots will bring clarity to all the hype",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVXJfYThIamNDZkk2UFVJdEd5MVpsbGcyN05fZUlWM2pxRkRFNHdpMk5oQU1rSGVyeUdicTEwbWhXSHpEczRzSnVEVHU0R29zeVhxU1ZZOWRIMVJmSWFDWkt2QVNxY1BzY2FRemVxYWlRVjlRLWJqbmJEekpuSzAtNThicGExWVFkNndPUw?oc=5",
+   "source": "The Japan Times",
+   "published": "2026-11-29T02:06:00+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "efd0620a7ba20bc7": {
+   "id": "efd0620a7ba20bc7",
+   "title": "New humanoid brain with 35 billion parameters tackles 40+ chores without human help",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTURocEtuOHhIalM4bkY5SUJhY3pHdnppWkFFQnNuVkFaaFUtV3N1SkNkeW1mUmp0OG15WEZ2ejJsQVVJcnRtX2p6NERhMFdLcUpnT29LdFRJTUgyWDdVblhud3VHdWl4MHNlM2RiZDkxV2NfZi1PVVNGUkNnWWlIWUR6S29keXRLbnFFeUlyMDVCOW1ELVFv?oc=5",
+   "source": "Interesting Engineering",
+   "published": "2026-12-01T02:54:00+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "59cc6a947ffb3ea7": {
+   "id": "59cc6a947ffb3ea7",
+   "title": "Samsung’s human-like robot to be out in January, sources say",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNzdvTTlWVGJuR3hrY2hhekE1MmJRZHkyWlpPZ3Rtdl9KRkhlYjJaX3NEOFo2eEwwYlVJS1drYzFEOTAxMHVmblVxTGc4WnQwNXpsTThPbUllTUJzeTNveFVNVkt3dUtuUnFTbzBmLXo4OUhjVmRHMmNWTXlCR01MNmZlOVJiQ1FYVXJadNIBkgFBVV95cUxOWmNtSllTYnlYbERyV0RSSmFWeC1Fa2wzc0dUTmlGbDZsWEpEYWlVTGQ2RWJrYm1rb1BSNFFVZ1RfbG5Ia0w4NzFJZmRaODcwZktreldyMUhra1dYbWRpT3Qtc3FfVG0yZWNlYk0yeTZLeFZhX2FyNUg4QmRMTmUtUWNGbE5UeUxNRnVibkJrbU4zUQ?oc=5",
+   "source": "NewsNation",
+   "published": "2026-11-30T14:53:29+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "cc2133a19fb8208b": {
+   "id": "cc2133a19fb8208b",
+   "title": "China Curbs Some Humanoid Robot Exports Over Security Concerns",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeXo5QTQ4S0JJcnNaTW9kZV9oTzkxajZMVFpRWkN5ZWxRZVZBRnl4cGZyaVkycXJIbEVvbXFmVHJhNzZya3dRbUlNVVZmUzZLNXVEcmxnNFVVbjdFSG5VT3hvaWk4bGExaWR2R19ZVGFoQ09hR01rMWpMUmMxSUxJMnhGWU5hNnY2MGxfbHpBam9QQ2lrTXBEU0lZcUtuVmhxWXJQMEhQS2kyMkNYaGNReHYzMA?oc=5",
+   "source": "Bloomberg.com",
+   "published": "2026-12-01T03:08:00+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "ad23df63c69abf2b": {
+   "id": "ad23df63c69abf2b",
+   "title": "Samsung readies humanoid robot for CES",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUGpETElScmxPR2NQNjlqdjZkV1RQY29EZURNMDN6SUc1TjJNa28yZDZzOEpHUVZHMUpNclgwTHUzVXBncEZnbHlkaFhZZE1RdnF1c1dENjBobDJsb1JaVWIzcC1RRGZzeUw3OFZBZF9WbHlORUsyVjZIVDVPZC1QaUxucjY4UWpndVRxcE1sUUJYUQ?oc=5",
+   "source": "Briefs Finance",
+   "published": "2026-11-30T16:30:00+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "1c81c60fdb4b9cf5": {
+   "id": "1c81c60fdb4b9cf5",
+   "title": "China’s robot industry leads the world. Now Beijing is restricting exports",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdFQtTGotNnVqaERpdVF5emFjM2dla29zWDJqckdrQXJSWnk5UXowVXpreXplNWRfMGo4c29HMjlnVU1ZWlVZVG1BdDdqNFV1X1hyMXp6NnhESWFKV2NxTk9lS1l0bzVEZHVGbWFnbG56OUg2UWNOQVlXcm5yRkEwa0JtanU5YW9KMklVSkRkYkhJYXM3T2drc3BhU3l0MXU0UFowejZ6Uy1LZldoSTRSTFNjTFRfTmh2VFE?oc=5",
+   "source": "Los Angeles Times",
+   "published": "2026-11-30T18:22:01+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "51fcf184fbc5da4b": {
+   "id": "51fcf184fbc5da4b",
+   "title": "Samsung Expected to Unveil Its First Humanoid Robot at CES 2027",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSUxLLWtycjdfYVZNeXJhOW5tU0F2S0pVcU5QblIwcXpnUkg1czZ4ZWVjdXJjSVREX1BHYWV5WTVFZFVQalZFUk1qU3M4QzhZTkUxWjN2MlZ2ZDhVcXQ0d3plY1JFQ1VfOVhTblQzaEJXZlQ5X08ycHpzYllNaGJrYlp1ZnlwZTNhaGxHVVBwLUFlSzV4?oc=5",
+   "source": "PCMag",
+   "published": "2026-11-30T15:26:21+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "0b85957c978ae125": {
+   "id": "0b85957c978ae125",
+   "title": "China Curbs Robot Exports: 3 Specs, Dec. 29 Start",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSnN6alhqQWdRSXNZRVVYZnN6SWxxVjhfNVMyUGRvQ3V3ZTVFX19aYVpGX2lYLV9FanNtYmdMa1RsaVJPRjNKY05FTk50UG5iZmhHRk1wMHVZcDB2WWh6QTNDai0zT3pUMkZhMDNSWDhFUTBkcTE0YW43bUVOT1NFaXVwS2NVZU4yaHZWX2JrT3M?oc=5",
+   "source": "shattered.io",
+   "published": "2026-12-01T05:45:46+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "a4da4a29b0c46d2b": {
+   "id": "a4da4a29b0c46d2b",
+   "title": "Chinese Humanoid Robot Makers Set Sights on South Korea",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBJQVFoY3lGNHVwYi1Bd0l3MXBfSVpwYWxkbXFwd0xRRW1wbVpINlRJN1c4bm00QTkyTVJONFNEREFnaWwxak44a1c4UGFjbExMR2VacnFWalhKQ2RldmxZenlkMUthWTZ0MEtoU3NQZHFsQm04?oc=5",
+   "source": "Businesskorea",
+   "published": "2026-12-01T03:11:09+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "b1949ca9f998775f": {
+   "id": "b1949ca9f998775f",
+   "title": "LimX Dynamics Proposes \"Robot Net Value\" Formula: Humanoid Robots That Can't Balance This Ledger Are Just Expensive Showpieces",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1adDUxY29qcHlUT3JNZkxHcS1qT2R4c0otXy1UaGRaOFg1NVNhVUVKYnBOeVFQaXRqSkFkckhuZVlfMTQ5bjZvc2d5c21jZXJ6UEtwRWlRTDhXQmlrOGJkUlBGX2I4TmhRdEtJRUVkY2pHTndOSkE?oc=5",
+   "source": "BigGo Finance",
+   "published": "2026-12-01T08:05:00+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "416c1c2f026ef1e3": {
+   "id": "416c1c2f026ef1e3",
+   "title": "Samsung humanoid robot to debut at CES after a board demo last week",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5XQmUybWJPSkFmTXBrSUpZQS1XalBnNUJlTnBwX2FKWU5TazJDTGp4bGZJTnlrM1VwdnlLY2g0MTFBOHhoeVBSVF91bE9FNjk5RjBOY1ExbkQ1OTVHTGJEalJ0Tng0WGZLd3FRLWRQdjJqXzhibERTVUJB?oc=5",
+   "source": "The Next Web",
+   "published": "2026-11-30T11:47:13+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "763e728b0390324d": {
+   "id": "763e728b0390324d",
+   "title": "Samsung is planning to unveil its first humanoid robot at CES",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5HT0lWR3czeHE4LXRPVlByV1RfcERFZ1FWcnUwZ0ZkMmN4aUgyQ2lxM0JTUjN3TVIwQl9SWTNzbk1hSVZhRzlQaHFOV1B0VGN1UkwxRXBrUC13Q0tnTmhvV19BU09pWnhnazQ0bHV3?oc=5",
+   "source": "Quartz",
+   "published": "2026-11-30T12:58:54+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "ae8652b9bb7274ce": {
+   "id": "ae8652b9bb7274ce",
+   "title": "Samsung's rumored humanoid robot has about as much chance shipping as you finding a Cyber Monday deal on RAM",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSlpCS3dxb1JjQnR2MzRiUTNUZ1Y2ZmFxZHZ2aEtDZU03MW9BajY1YTdpUnZIbGI5LTc2RnVrSGhMWC05WmVGNldyN3Vub2xZSHlUbGl4RW03VlBqZ0hsRkg3cVNIejlmSlFnOU9QVGtPbHVQa2txckNPWHQtcmI2R0l0ajk5RmY2RVdCS0RmOUQ5dGhCU1FBbVM5NnpMNVpHOWs5RXpzc1d2aloxckxFZ1d0cXdVWDRXZEJ0Ql9wZjI2TWE4QnZfWWp1TjgxODBhZGQ3YUIyaUV0QnlrQzlOT0h5RGE?oc=5",
+   "source": "TechRadar",
+   "published": "2026-11-30T19:48:37+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "c80c7168e7815946": {
+   "id": "c80c7168e7815946",
+   "title": "Samsung is reportedly gearing up to debut its first humanoid robot at CES 2027",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSUl1NF9BX09xQjc5VmUzNW9BTE1SdWRFdWZCMFJfWWs3N09SZTU4Tm1vLXBIemVxcGV5c1hlam1vOHhfeVlQS0M0T21GWEdrSEFvNzVCdXBkR2g0b0drRFd5VVV0Z2NpZVFLWHQtRzNtLW55bWk5UWxSUEk4VlM0bTh2dVFqLWI1LXZvTTlyZ1hsbXNaR2xuQVA5RDQ1clFrcU9VS2Fuc2hzMVJ0U1NIOW9aUm85T0JtZ1lwVFQ5T2F5RUdheHlEY2lOZlE?oc=5",
+   "source": "Yahoo Tech",
+   "published": "2026-11-30T16:33:30+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "3bf5261489eae79d": {
+   "id": "3bf5261489eae79d",
+   "title": "China imposes export controls on certain robots, Unitree shares plunge",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTVZIREpLQmpWOXkyU2cyTUhIUVZYOFFVNDQ3a09XaVp3V1ZRUUNtX2dEZFRESHVKVXFhXzNMX3MwZ2hLX2R3Y2ZUQWt3SjBlOWlDS3draTVKV2k1Q0hQVGJrOWtadGJRSW9xT0F3NlZjVFNlcWpZYXplRy1HZ0tXX2hlNjJiNElWdkI2RlNFRHFIS0F6NjYwcDBpeHlRZ3B5TFhDUVBR?oc=5",
+   "source": "Reuters",
+   "published": "2026-11-30T12:11:00+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "7fa34552fb947047": {
+   "id": "7fa34552fb947047",
+   "title": "Tesla eyes EMAG acquisition to scale humanoid robot production",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNS1lfM2k5NnZGcGtLXzNfRkVHcmdjTzZRNFVxa2ZLR1gySUxTMVdfUHQ5RXdsY0g1YjY2QUFqaDVJU0dGbDhnSEYxZ05DN1JZaWZIMGQ1b0tUcEdva3BXU09Nb1VYN0lMaGJZMlJiVHhmWDhDNlBiTXdjcjZhcWZPcjl0UlhWeXFySlZVemVoYjBaaHNfUHhLdmYyWkZMQQ?oc=5",
+   "source": "digitimes",
+   "published": "2026-12-01T03:12:20+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "79f30ff87e686e49": {
+   "id": "79f30ff87e686e49",
+   "title": "China imposes new robot export controls as tech rivalry with US intensifies",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYWxOM0NQOXQ5Q0pCQk45X1JqWGhMVmhtNnRjclBXY0ZxY1E5YkdjNnJydXhycUNUOWpFS2tlUGx6aENhRV9ob3JVYTU5eWRsTThYSTBxeGhxTkFGakVrTnJpZW96WG85VktTQmxQV3dTTmppa2tNVE5rcE5jZlBxYS1BTnJGUHdTSFhyM2hpVnk3Ym9sTHVWQVYwTnJUMWRZQ1NpWG5iaHktSTJGbHFxbkhCVTdaTnBZRmfSAboBQVVfeXFMUHRkWDZieGpTdnM0M0theWk2WWN3NThSN2VnMXZoempqY2ZCQUd6S0twSzQ3c1pRbkpwbnFuOUJGQUtvaFphYnZHMEhNRlE4OEJ5dFJ5ck5mZzFRVFVpV3ZZSS1WU3dBNXBpS3QtMXR3VzlvMEtXU3drRHg0VEtpamtUTGF6WDlwVUFqcmlKM042cG5keEpISGtKa25QMFlkTWR6S2Rrc3BVZVFfNkdvbllTbG55dXBQZXh3?oc=5",
+   "source": "South China Morning Post",
+   "published": "2026-11-30T14:12:57+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "278142dd532d042b": {
+   "id": "278142dd532d042b",
+   "title": "LG to unveil two-legged humanoid CLOiD at CES 2027",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSjBEUFZwNHlfTGRWT016aXBmRXVWM1pMX0JzQV9VNUFRVkMzcnNFSzZCRzN1YTJFQ2dyOEdOSFhScm5PTW4xNTNpVG5rUEpOZmRpcC03QXRRbFFCbjJmVWcteE0yTXFIdnIxVHQzWUl2Z3dQdFpjN0pPRloycEM0cExBTVE2YVpzNVlXQXhfN1lHOThhME4wWTA0RFg0Y2pVVFQxQw?oc=5",
+   "source": "Korea JoongAng Daily",
+   "published": "2026-12-01T01:00:00+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "8f72dbfdac923693": {
+   "id": "8f72dbfdac923693",
+   "title": "Xpeng Says Robots Could Overtake Cars in Profits by Decade’s End",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSFVES2NNVUNFZ2dzM1Q5ODlHSi1qYW5rYkF0ZnlNbWlGR3p4alB1VDJxR1phVjAzbVBhX19RQk5WUk5aU1EyS3ExYmpjUl83WHF1Q2tnVk5HUVRRU2VKRU43MVNRWHYza3hWN0FNbVlLcHYyUzlYZ08wc1NPYjFmMV9XMl9aRzhZblM3akhrU2d5akRKLW11TkJOOThxbFNlWUlnNDFPZW9hdmQ2Z01NVmZRbU5yUQ?oc=5",
+   "source": "Bloomberg.com",
+   "published": "2026-11-30T23:00:00+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "29a6069d52139ea0": {
+   "id": "29a6069d52139ea0",
+   "title": "Samsung Humanoid Robot Could Debut at CES 2027",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWWwzM2NYc2dlZmIyeFRleGNJT1pNd0JyVHA2cXE4RUo3WUc3NXVaSUtxeTdCc1Y1YkdjMkN0cWh3QlJjbFpRcGl6SGtWWi1NMDc0ODNpUERQUjlGOTc5WXJHN1h6cm5KZUxDeEsyYlNoTE9aUy1CR2NZRm90eE9zLUpLeU5vRHc?oc=5",
+   "source": "TechRepublic",
+   "published": "2026-11-30T21:09:15+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "c0b6993cb02a2757": {
+   "id": "c0b6993cb02a2757",
+   "title": "LG to unveil bipedal humanoid robot at CES 2027",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYU02c2JheUxDVVpJbmJ1aVpZWG9hTFJKeGZWUjlESmF6M0dFTUlCR2FqZ0lUSmpzOUlVc3U5c1lkUTJXdzh5YXB0dXhRNGpGMnJSb0o2RUZSdWhSajJTd0JTWC1PSEtYOG81X2laN0o1YktZM2s0ZDFtOHJVVjQ4VFRSd2tobW1CaW9rQzVoRWJ1Zk1FRDJ3UFZEa0Y4RWo1M2MxenYyZ9IBrAFBVV95cUxNR3V3UnowSnFyWTcxNXRZQVdOc2dzTXEyUXVkZ0F6ZXJVVU0td3Z3RVZ5MUJpWnVMVGZsVU5CZ0ZHZEw5TFJJU3d3SU9JcG05blBXYmU4REo3a3ZBUl9jUkltczJSU3lKSGdxbnpvX0I2YUR5VHo0SEFHRWdnQ2ZNbmZxZzE3MUplQ1dSaXV3MDAzWmdlNktTOEZiSC1pZzdYU2E2b1NqZVJob1BK?oc=5",
+   "source": "The Korea Times",
+   "published": "2026-12-01T02:07:03+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "f7022e3aced92106": {
+   "id": "f7022e3aced92106",
+   "title": "XPeng's He Xiaopeng Bets on Humanoid Robots: IRON to Sell for Over 300,000 Yuan, Profits to Surpass Cars Within Three to Five Years",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5NQTcydFZ5c29WMmlkdHRLV2FlNEl3RmN2cGp6Q1BGN0FnbkVDdVRzTnozSklreF9hR3AzVGk1QW9hV1lYU0FwNG9XeHdWelJEa1RPdU9obnhBYWJOaUVTYTgwaEg0ZjhibDFRaGtLX3RKUXkxNmc?oc=5",
+   "source": "BigGo Finance",
+   "published": "2026-12-01T03:56:00+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "6fea2c3ae4872702": {
+   "id": "6fea2c3ae4872702",
+   "title": "Humanoid Robot Growth to 2033: 34.62% CAGR and 14 Company Profiles",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1vV0ktNmVKcDUwZXV4UXY4THNMX2dSMHU2Sk14Tlg3eVlPX2ZPeWgxdEE1ZEdtX3hSWmgzN3R3YThFWC1OMWtwM2Y0TnFmV2IwWk5HQXB5UXU1VlpWd3p3dVJzQTZDaFRiU1l6Yk91cUljMm92ZnZz?oc=5",
+   "source": "Market.us",
+   "published": "2026-12-01T09:40:49+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "a86aeb50d62b1fa5": {
+   "id": "a86aeb50d62b1fa5",
+   "title": "Samsung to launch humanoid robot at CES",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNU0RHZy1TdFh6Y0hTdnJwa1pORVlNamlRaUZxeXhUWm1MdEQzajVUZjVLOTFFVHZnTmltTGZvMFYzTUpldmtxU0gtd2JZMHBrN0Y3bFRrblUwTTE0NklzVmI3b0V3M1FFS3hpejNNNHlyblhrbmV4V0RyclBQVFVuZHNPOXljSUJiUVVEWFhFeGZIMldvQjlhY2w0bw?oc=5",
+   "source": "Electronics Weekly",
+   "published": "2026-11-30T06:22:41+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "ed35fe7809c7149c": {
+   "id": "ed35fe7809c7149c",
+   "title": "[Insights] Samsung’s Humanoid Bet: Building the Factory of the Future",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5QeEMyNGxnSUlGSUt5bE5mcDk4V2FtWnJQNDY0WWd5MDN5V2xMbEk2OGYwYVlSMFMtX3VuRVRPVXhCM3Z3OWF0dXFvOTIzYkJSVjYxei1jUzB5QlpiYXJ2MkFvQ0ZONEJKaGpGdnRQYWd3amtB?oc=5",
+   "source": "Businesskorea",
+   "published": "2026-12-01T03:06:55+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "645b3df66ddb72d2": {
+   "id": "645b3df66ddb72d2",
+   "title": "PIA Automation and Siemens Test AI-Powered Humanoid Robots in Industrial Manufacturing",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWndZd2dzMkJ4dTg2RnVFWGR0T2lwZ05EMy14VTNwVXdQT29RYk1rMktQWkxURm1fb0xOMFVyLVB2TENpNGNOd0t6NVVoNHFieTlwVjdJM2trSUM1OThjXzVwdFF6aE9iTTNMdnA0dWY3Ry1HeENDVGZ0alF5UVpFeHhvYWE3enZmU3h5Y2xVSzVBcGtHVHVSa1dQYTNnYzZoUVJrU19FRFczendvaFZKZnNPcnFkYUZwd3F0RmJ3dldreWM?oc=5",
+   "source": "citybiz",
+   "published": "2026-11-30T20:16:24+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "6b7dd0f605e04076": {
+   "id": "6b7dd0f605e04076",
+   "title": "Samsung Humanoid Robot: 90-Min Demo, CES 2027 Debut",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeUpsWWZVWEFVMV9rNVJNNktDV0Fqc3dYMWd6d0ZkdDktRlFNZi0wVGJRcW5YVDd1WGowdHM4YVBCTFNOSm9RbmlTM0VGd1hXa2JBNFJPTlRjbGdDMm9hSkpFMl9DbkxfbkFuUVRGTGthdHg4WHFlZmY4ZFhnRHVBbklCczA3QkxBRF9fTDFjdnc?oc=5",
+   "source": "shattered.io",
+   "published": "2026-11-29T04:00:31+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "83e3d5fffd8d2e7d": {
+   "id": "83e3d5fffd8d2e7d",
+   "title": "Could people be replaced in the workforce? Meet Xpeng’s human-like robot",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQb2hQTC1Fc1VCX3g0emhWeUh0ZVoxRk8xMF9lRWhlVWNvS0kyUlZsbkhqSTdfZTBrdjFvLWt4ZTdfUHE4Q1lsaHJrSDlVaENQN0xTcFRlSnlZRjBacWVrd3NsWjg3RldickVRQ19pN2tvTWhOTmJDT29OaTQwN042b3dQRHI4QU5XMmxGWnFkUHLSAZYBQVVfeXFMTnZYc1JLRU5tMkEyQkZQcHhHS1dJZTcxRVBjYm5vT0xPd3BvQi1zVnZsMjNrZWRINWYzSzloY3l6c1BnZjN3MVpVeGhEMlVlQktLdncxV0lDazBJR2tBemJZbmo1elRTMG1FUzYyVTc3cmh0R2dKaWpuQzN1ZEtBWE5DaGVYdVpJd1lZeHRJOHdSTjloZk9n?oc=5",
+   "source": "NewsNation",
+   "published": "2026-11-30T21:47:18+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "8fc2954c6732a3f1": {
+   "id": "8fc2954c6732a3f1",
+   "title": "Siemens, PIA Automation test humanoid robots for materials handling tasks in industrial applications",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMnRtd2xMajcyUnJXMFgxRVFKUXpIVkFMeEVRckxqYUxQNkpjN19RSUx1dGZQcTU4VXE2ejdaaW1mbzlYN0ZFRXBZMW5XQXg2TXVKaXJSODkzTG1YNmRqZzJlVTQ3eWZicWZmMnV6M2tlZkI5Zkxram1IbmtHWDh5eWdtS3lGNXNOZjFkbVNiekhJUldtam9iWHNUV3ZVOHJUWW1meEZYbks5VU1iUlNPUmZBcmpxRGdhX29BdUduc2RoNUpEWGc?oc=5",
+   "source": "Modern Materials Handling",
+   "published": "2026-11-30T16:32:15+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "4721a8890ee9bb58": {
+   "id": "4721a8890ee9bb58",
+   "title": "Xpeng says its humanoid robot will cost about the same as an EV",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbTF4eW12c1lPN1pzdGFKcXY5Wmh0ZnVrS19qNHlBOGkxTkN1RV8xejdCdl90eVdsTlR0Q2pCZFVndUt4TGFUaGd0d1dhRVFXMnY4cko4MHdWLTZ2UDdXMXZseWdXbmdJWGVYTE9zS0FLcXdPM09rTU95ZzBqV2lEQkhuSkJWWWdyTVZsRjZrWQ?oc=5",
+   "source": "Jing Daily",
+   "published": "2026-11-29T18:54:32+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "d6d93b47232f950b": {
+   "id": "d6d93b47232f950b",
+   "title": "Samsung expected to unveil first humanoid robot at CES in January",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQX3M4b0h2bGExY081ZndoYjBaQjZfNVVFMzVWeDRZNHlLTEF2aHVEV1pILWlXakFqUGxOUzFHdlpudzlraHowLUxwY0QzLVJKUE9IdzdYMkdTakdCV0s3TUFLSUVQWUpiN2hBZFYxaHlidXZ4M3pyNDliZGtIR1YyTU41b3BlZXRFLW05R3hSX1QtXzRzdTJoNQ?oc=5",
+   "source": "Yahoo Tech",
+   "published": "2026-11-30T13:33:32+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "a3c942ba2a72df37": {
+   "id": "a3c942ba2a72df37",
+   "title": "Volvo and BMW start Hexagon's humanoid robot on very different first jobs",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbnl2XzZIMWlSTm4zOTRqV21KUW42Z1U1QmRVS0FFdWoyNTFXRDRxMzIwS05OSTZsWTJvNU05aXpVNFNpU2JxSnhjY0JnSEVFRTlaWlRLa3NiUzJHZ3BaRmVNeTRQNkRCbXhkcEFFTXpSVGxvTWZZSkhiUlh3Y1JabW5CZ2FrTHNpc013MzZ6NDJvc2p2dTRpNFJleXZKSkRWSS1CekU1Umpjbm5SWkswVVFuVFQyV18zUk85LXFHaTN2QUhW?oc=5",
+   "source": "MarketScale",
+   "published": "2026-11-30T12:07:00+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "03e58ddae86bc8e6": {
+   "id": "03e58ddae86bc8e6",
+   "title": "LG is bringing a two-legged CLOiD robot to CES 2027",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZGxET0JPYjZfcnJxRC1TVEx3a0VpaS1LRzJUYm1rcFByTENUcUFtV19nalRlajhMUU5RcEo5TDVFbTV6QVNNSlZnVEM5VVB4UThielVNZHZXS2lteEtLV096ajM0aGJMTml2c2tLa3BnekthaFV0X0ZzX1YxSWNCd1NJcTZfd2J2RkE?oc=5",
+   "source": "Android Authority",
+   "published": "2026-12-01T08:40:00+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "5cf82f8845e25006": {
+   "id": "5cf82f8845e25006",
+   "title": "China curbs humanoid robot exports over security concerns",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZmxWeGs1VVI5dm9TR0d4bHc2MGpBSnVnZVc2cU5ZMkRuYkl1SWF3a1BwTTJ1d2JBd2lCRkdWaUloWmNIcWlfYm9mRzlLWUdxTXJJWGpJX2kzVHJ3Q1FmSW9wbTI0d0Y1dTk4VTJXZTFqTDk5b2owaVhNUzZCNlNzRnRXaU1obVVwclgxcU9GSGhhMTNZRHVSVW5NMGlvb1cxWE1z?oc=5",
+   "source": "The Straits Times",
+   "published": "2026-12-01T03:52:00+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "452cc85bd371bac5": {
+   "id": "452cc85bd371bac5",
+   "title": "China's Robot Export Controls Spare Some Humanoids but Not Their Software",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdm56ajM0dnY1ZElkamM1MmVFNDRES3VId2lMNFpWLW56S3phTUNGY09uSWJ1bVFtWi12X2VINjdDdnczNTdjTmJ2SXZ2cUFTYktUaXo1dm1mQzFHMXN0TGJZamdRUHJwVDF1bk54ZTNmWGlQRWc5NFVhMGpIQkF4VXIxWWxjTHp1S1g4aVFjUVI5QmU0NmtYNzU4QWdsSzlqRkE?oc=5",
+   "source": "Startup Fortune",
+   "published": "2026-11-30T14:33:49+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "b892c6abb36ce68b": {
+   "id": "b892c6abb36ce68b",
+   "title": "China Tightens Export Controls on Quadruped Robots, Opening Door for Korean Suppliers",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE41SlVrRkJJdHJVVzlLVGxld01Xd0JPWHFEUDROV0xFaGJmQXBHNkRfVTJpRmxSbDRLZXFBQzI5MUhTRjlHT2haUEtWTjVfNUZTeEJ3VGlKYklmZDlRRWJoRWNBWTlzaFBGM0VKVlQ1YmF5QzNU?oc=5",
+   "source": "Businesskorea",
+   "published": "2026-12-01T02:30:31+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "817d0771d11775cc": {
+   "id": "817d0771d11775cc",
+   "title": "PIA Automation Tests AI-Powered Humanoid Robotics in Real-World Manufacturing with Siemens",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZDhkRnp6d2xOMDV2NmtiZXNCLUpRajA5VWduNjdkN21fekg5eHZjUGxpdWw0S1dMZHVPTnZYcmo1ckZwUVRxSWY2WEFuTTBIZ1JqdWVSakNuaTc4U0NpRHBzWW9tY3JyQUtUNjZ2d3ZFWGtta2E4M1ZITGV6NmZBNGNrcVVWWmc?oc=5",
+   "source": "Yahoo Finance Singapore",
+   "published": "2026-11-30T13:02:00+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "4faf22ab83d0ac99": {
+   "id": "4faf22ab83d0ac99",
+   "title": "After years of robot teasers, Samsung may showcase a humanoid at CES 2027",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdFY1YjZSSEc2ajNZeG9hQ3FHMGh4U3hnVUphQXo2aU1aczN2azNfb0hHZTItY1VjYXhYSTlYUUY5bmtOZDg4NzZUZnRzMGk3WkxraElZZTIyZWVoZk5OZURLYUc0eWJPSmhLRjJOYk9FXzBwazBTeE9jLVBDb0NYT1EzY3JnWUw1SEJZSXFZVzZia0N4cGs2U2hDYnpXMVRLUlRGeUNOTjRPYmNLQWpRSjdVSQ?oc=5",
+   "source": "Digital Trends",
+   "published": "2026-11-30T06:36:54+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "064b3844912fc6bb": {
+   "id": "064b3844912fc6bb",
+   "title": "Humanoid Robot — AI Parking Assistant Deployed at Lotte World Tower",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSzhEdGFJcVZ2eWphU1R4RHpHYm5KWWVlcFdyR3FodEZxYllYbnhRQUtsQ3VZWTEtZGpGVW1YUW1JdlM2VTd1el9ub1JvWHBZSDMtN093anBKckpIdkI3LUZWMHJaUENQTDJLSHdWZ0N5emE0eUxONlp1YWswbXVTU2lMQQ?oc=5",
+   "source": "The Korea Daily",
+   "published": "2026-11-30T15:15:22+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "4f1a83c467c42b22": {
+   "id": "4f1a83c467c42b22",
+   "title": "Your next Samsung Galaxy phone might be made by a humanoid robot",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZGtMV2MxUWJEMjdlTXI4VjVRdnNsQVIxY0I1aUY1NXQwUXRTcG5yMGhwUkk5QUZPYUhWcUpuZjkzOVBzekRWMlpyd2haaDVfNDByLXZVQmZqZXBsXzNFMkZRNjlZV0NsQVFYa19CbnlSYzZyVXQyXzhxMkRNMUtZMTZpU2cxM2szVFJQZFh0WEpWTkdVUUV4MUFyWlpHc1ZkYWVwa3V6V2U?oc=5",
+   "source": "PhoneArena",
+   "published": "2026-11-30T03:18:32+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "2a9943dccfbbbbda": {
+   "id": "2a9943dccfbbbbda",
+   "title": "Samsung’s first humanoid robot could get a (literal) hand from its Galaxy foldable engineering",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0wY2h0d3pveUFIcUtGc0RibFFfY3NrZ0Z5dVh3aVBxNGFtWU9LS1QxdGN1ckVhTDJ6Y1p3cmd5NGd4aXZpV1RnZnRZcndFcjBzRVZ5MFJIdUJ5OHc0OGdkcHdSWjJQb1hJZk9kQUdpUktMN0JfaGliY0trcDhEdw?oc=5",
+   "source": "Android Authority",
+   "published": "2026-11-30T08:11:00+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "69a479ec9464dbf0": {
+   "id": "69a479ec9464dbf0",
+   "title": "Samsung Humanoid Robot Reportedly Approved for CES: Hands Use Galaxy Foldable Hinge Machining",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNdm5zTmRMaXB0eHpfOG9TUXRETXlrTU5UamppaXpoNXQ0dnZnd2lrSjhwejd3c04tZWJLUmtyQUROQ3dHSFY3bHZocU4zeUp5aVFsT01EZ3poSGhpajE0SnBsMjhBZXBObmtkUXNTYjh2RmhaT3Rvb1U4NGhZUGVva1RtTEVCVkNnWTBUaVdNVzZtQ2dKaEFLZVZIY05TZnRvWURzdHNWQ245ci12dl92bURFNGRHNktpR0JuRGJnanVrSi13UGVsSjhiSkZKR0NHODQ4bG5yOGRrV1E?oc=5",
+   "source": "Tech Times",
+   "published": "2026-11-30T10:53:14+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "51809ba2715a4edf": {
+   "id": "51809ba2715a4edf",
+   "title": "Samsung Electronics to Unveil Humanoid at CES 2027, Betting on 'Two-Track' Strategy Including Robot Memory",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4yclUzVnAtVHNybVJRNVRvUllhZkV1QjNHOG5YOVhfTkNoSElfUDFGRkhsZkZRZkJxakc0aUtMaEhxRTM4VmhoVjk4V1lQTmtsc3dhbGdybUk3Z0pFSU9XWWw3b0xlTkZxVTRTUVhSN1JPQnRuRUE?oc=5",
+   "source": "BigGo Finance",
+   "published": "2026-11-30T22:35:00+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "97638db5918b3668": {
+   "id": "97638db5918b3668",
+   "title": "US Blocks Chinese Robot Imports, Moves to Counter China's 95% Grip on Global Humanoid Market",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5KcVJweGVvejlpY3RzQkVTQjNITnFWekJudU1VQmVneWlBTEpKSkhjeWNfRHliUWZUNzdmbFVWSm9UOVJFb0RSMUNBdEh3ZFQ5QW5rVGxLYU1qMF9FMFdXelloTi1JTnBhYkxIMVZlRFdlMnRDUFE?oc=5",
+   "source": "BigGo Finance",
+   "published": "2026-11-30T22:26:00+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "91c7d921aa51e197": {
+   "id": "91c7d921aa51e197",
+   "title": "Ubtech targets industrial automation with Walker S3's 2,070-TOPS humanoid robot platform",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZm51NVBQWUd6MjVMaktJV2lSdVMzLXZtOTN0bldhVjc0M3habkEwVVVwWmFfN3pKN1o3dG1KN3ZsVjM4bWphRFV0MmZXLUp1cUlfa05NY3gzMVJ5aW5ESnBxaXBldTBzVzhnVzNaRHJTVHJZV2RCdUxCOGVlekNJT21qd1ZUYzRVazhFREctZjVwVjJfUk9ySGtB?oc=5",
+   "source": "digitimes",
+   "published": "2026-11-30T09:00:13+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "f018e6d4b112d108": {
+   "id": "f018e6d4b112d108",
+   "title": "Go intros its first customer service humanoid robot for retail stores in Malta",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRjh0R0NIRV9RVDY2ME9TY1NCUnRuV1F0Z0M4c0s3X2JrWTRmbDhkcHRHS21TS1JKQUplNW1lZUZONjh0b3d2eC05M1llWTZVR0wyUzc4TWNMT2tCbEp4ZkZmQVZELS1mTUZxeHJ5SWQ5TWtlajh4UGN1ZFBJVzJvMHBUS3NqZlhTbDNwWFAxSGNvcXBzdGx0MnNJcG43cW5LTzFLbk1pMkk3U0FuUVpma29sdkN0Y0RtbENnZ2l3?oc=5",
+   "source": "Telecompaper",
+   "published": "2026-11-30T04:58:13+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "f4d7116ba0ce69ea": {
+   "id": "f4d7116ba0ce69ea",
+   "title": "Samsung Plans to Unveil Its First Humanoid Robot at CES in January",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNS0lsOXZiall1SW51eHFoRnB6MGV1YXNJcUF0OHo2UUh4RFcxa1N0LTBLZEMtODQ0cEZ2SE5JY2VPNWxOa2lLQWFyS3pLMWlMclFwaEN5VWQzVk9SUmlXSTFiZUU0OFlmNFJ6MmI0LUF6VXhBeDdoYWwyUTNoTzZiSFVZYWZwYkhPX0hTeExvb0VaOGdXWGFuTW9PUW4xcHV0WVE?oc=5",
+   "source": "WinBuzzer",
+   "published": "2026-11-30T08:43:34+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "21b2a3bd39fb825e": {
+   "id": "21b2a3bd39fb825e",
+   "title": "China to impose export controls on certain humanoid and legged robots",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE02VGg4WnBuUDAxd0FTQVl3ZjRRRjFSa2hMSFdNdzNDRjFZWFJkSFdsdVBpc1lGSWVDWVVUR0VxWkVTRC1LNV85SFp4NkxvSFFYUXBkUGs2NEtYYnV5X1NOYTF1LUZOSmVZbVVsMmp6cnFEUm9F?oc=5",
+   "source": "Quartz",
+   "published": "2026-11-30T14:03:54+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "8120f66175a15128": {
+   "id": "8120f66175a15128",
+   "title": "Samsung to debut its 1st humanoid robot at CES 2027",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOLU5RZUNDTXpRWHRqMWo1U28yZkNZb1JhcFFfY1lHdWFMUUlmYlIwY0VKYzVlM05Xa0ZzVWR1OUdNTWFvNmd6dE43MWU4YjQwVjc2WXhUMXhSb1hoM05kVmJaSzNTNHZUQ2pvMTEtaHVEN3pXbkJHM1VpT1lfR0E0RXlFdmd3b2JTZk16YThYZHhkOTFBeE9HSHBfQXQ2dUI0LU41QdIBpAFBVV95cUxOLU5RZUNDTXpRWHRqMWo1U28yZkNZb1JhcFFfY1lHdWFMUUlmYlIwY0VKYzVlM05Xa0ZzVWR1OUdNTWFvNmd6dE43MWU4YjQwVjc2WXhUMXhSb1hoM05kVmJaSzNTNHZUQ2pvMTEtaHVEN3pXbkJHM1VpT1lfR0E0RXlFdmd3b2JTZk16YThYZHhkOTFBeE9HSHBfQXQ2dUI0LU41QQ?oc=5",
+   "source": "The Korea Times",
+   "published": "2026-11-29T06:47:02+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "a5e989f452ff1c44": {
+   "id": "a5e989f452ff1c44",
+   "title": "China restricts humanoid robot exports: Key reasons and new rules",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTmdWWm00cHVoRlRoSVlhYUdlOFJ5cE45QWgtMWNZMzBXTld3NGFrVnJZcGVFT3d4RjROMjM4Y1htU0pqbjVVOXNyOUR3TnVnMHJUQ3lTR1ZUZGZ3eW82NE1RYk4xcFgzQWN5a0ZTS3k0SmduYnRibC1ITk4yVk95VldxUTBtRktndFdiakFLY2ZlTk1VX3J0ejJ5MEJfbllVSDJpa184U3U?oc=5",
+   "source": "IDNFinancials",
+   "published": "2026-12-01T08:40:00+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "2bf0b24c90f6fade": {
+   "id": "2bf0b24c90f6fade",
+   "title": "Inside a humanoid robot's final exam",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1zeEFndlhUNzJNYW92OUMyMWRsVGZsOWFua3c5WWx0a3NPSlpvTlJUZ0tNQmgza09KWUtxc0dRM2dBZmRDcmtnbWUwMFJtOXh0bkhTOVZFbGtfR3UwODVjQ0hVYmVPdy1Obno2UzFyd1NndFNkSXdXTVFZX0k?oc=5",
+   "source": "Xinhua",
+   "published": "2026-11-30T10:40:48+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "bac3ba99e351c6b1": {
+   "id": "bac3ba99e351c6b1",
+   "title": "Samsung eyes 2027 factory trials for its first humanoid robot",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVVJ2Z0JqT0dtQ2Q0aWRpZmRNMVVyX0JFN0d0YmhmdWU2aHhtREduYzZ1cE55dTBYQnBQZi1kLXluSDFhRmlwZVpVVUdadVNWbFgtWjhzR0JxbkNUc19ZSmM1Z2J1Ukp1YnZ6dnllb2xybUtSdC00djd6UzdpMzlhZHotMkdSRUszRXhJY1pTbEZLdlk?oc=5",
+   "source": "digitimes",
+   "published": "2026-11-30T05:44:59+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "c41a3f46cfb9c28e": {
+   "id": "c41a3f46cfb9c28e",
+   "title": "LG Electronics to Unveil Walking Humanoid Robot at CES 2027",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNM0lVSWpIaV9OcTFWSU9SdVd1eHlWa0ZSRjZvamJkbmJTWUNHSlRYQXZLWFZYV2pOdEhzX2lSSHMyckNNTnBrRkdKZnZlOFoyd0d6amVuc0h5SHpPckVUV0hBYzdVWmMwV2RvSDNMNzYwRndDVXBqd1dWazREeUlGMVpfaTU0aFZIZ3dTS21PVmZCVmY0dEVDOW1TWW9hajh4SHlQcQ?oc=5",
+   "source": "Seoul Economic Daily",
+   "published": "2026-12-01T01:08:15+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "9797d631c554f32b": {
+   "id": "9797d631c554f32b",
+   "title": "France Considers Humanoid Robots for Submarine Crews",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQLVN5dXNjR2lZbUFsWE1falJaczQxaHBnTHBBMmw0T0oyenplRUxoV05MN00xdVgzdzlrQVR5T2daU3YzUWRrTVppSDN3dXdIbzhqUk8wRTZhSE94YWRLSEt4UmdjLXNoYWpxOXRuY05LRml1OHJXeXRtakJpekQ2SVdEMVBpbzNKZ0hfRWVVZGJVbV9vaTM1OA?oc=5",
+   "source": "Военное дело",
+   "published": "2026-11-30T21:00:02+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "18d35d1682469aec": {
+   "id": "18d35d1682469aec",
+   "title": "Samsung Electronics focuses humanoid robot development on precise hand movements ahead of CES 2027",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9jbUZzN3I4aDN5eTRVVHBWWmFhRjZUMW91RVRJQm1Ga0QwOUdjRHA1Z0tEclJUdXQzQmozUm0yUTRKNHc4cnZCdXAxSnRpX0dOZzIxSA?oc=5",
+   "source": "DongA Science",
+   "published": "2026-11-30T06:45:00+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "ffa65f6f8d0a46c7": {
+   "id": "ffa65f6f8d0a46c7",
+   "title": "The rise of humanoid robots: from Italia to American hospitals",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONWhKU0NGb3RMQWFLa0NnRWp3cG1XSkt5aEZnb3p0UW5OQjNmYnlRaC05cDQwY3gzMjV2cUl5Y19COFNoRkxpcmlxWEpqRzZTMzBoZjJvZ2ppWHpCbVlHZmc4Y1RabjBucGxXVURpQk56elcteXlvVVI5enk0amdHc1BDQmQyRkFFVHNnRFZ5NXhvVFBnMzBZVG56cHdDajJj?oc=5",
+   "source": "Il Sole 24 ORE",
+   "published": "2026-12-01T05:01:12+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "8d02181c8be460f7": {
+   "id": "8d02181c8be460f7",
+   "title": "Third-Generation Optimus Set for Debut This Week; 46 China A-Share Humanoid Robot Stocks Hit Limit-Up",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5XenNJaVBKTkNySHFpV2NFakVaQ1RDbmhyY0hxSF9sc2I2amhhY0ZScnJBUmR5TWl0TzFwUDRMTk1RSXdPSHJYclFCYy1HMnB0djY4YUVSY0c5LXBWbGVuNnNLQXBCUUdLMjlkQlVrSzdiTTk2eWc?oc=5",
+   "source": "BigGo Finance",
+   "published": "2026-11-30T11:06:00+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "057f00253bce1bda": {
+   "id": "057f00253bce1bda",
+   "title": "Samsung Aims to Unveil First Humanoid Robot at CES 2024, Focusing on Hand Manipulation Challenges",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQR1c0Zk1rd2VISmNrZjVKQzBxa0xWbzh4ODhsNG1wMEVUaERfY3hUQTZvMC1EZXZja3FyZ2VJMHlRVTF6RXpMUE1pc0wxcU5memlBV01fbWlvR05nTHh4TV9hWDBmZkYwYk5JWGJBWm03VVRuUkxrUVM5ME1YTk50NE1yWWZxaFFFUVVJOGhsVEphYzh4ekg5LTdib1RDemdOcklaTGtzOXpOallhbW1uWjlRWlRaeEZBdE1oa19VZUZIdW9CQ3Jwclh6bjBGbUxoUExMdS03X3BVa3ZoTHN4dGtSTnVFenRtaGdYVkJzOWtFZnJPWDJSd1FwenNmYVZu?oc=5",
+   "source": "Shanghai Metals Market",
+   "published": "2026-11-30T10:21:00+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "770a948db581ada0": {
+   "id": "770a948db581ada0",
+   "title": "Volvo Trains Humanoid Robots in Belgium Ahead of 2027 Pilot",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNb0JYYVB2SEwxNllEeS0wcC02bHc1QUpiRTQ2LXppWmhwZ2dUZm8zV19VNmU0V0xtbDNDTlU0UUFkUFd4am1Ca01VY2JQdm1KbE5PVzBjeUlta3JCUGl3cWdtcUNNNjgweThEWHNOd21VbEVBN3BHblNnUjBfTE1ieFpuVEo0eFBV?oc=5",
+   "source": "TechRepublic",
+   "published": "2026-11-30T18:05:15+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "23f2fc3f86fa7761": {
+   "id": "23f2fc3f86fa7761",
+   "title": "Samsung humanoid robot set for CES 2027 debut in Las Vegas",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBFcS14OGs0NTZTNS14eDdoSFR2SmE3Y2RscF9CQlFvUzRpOEh4aUttaUx1YTdrNlZHblAwWmF0bk9tMC1JVzh2Q3dDOENldG9XS0F4djNNYTJES3ZVX2tMOEtvaW5yZ19pa0tGS0doVHRKckFQaXZF?oc=5",
+   "source": "YourStory.com",
+   "published": "2026-11-30T10:50:47+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "2143360277cfee21": {
+   "id": "2143360277cfee21",
+   "title": "Chinese EV maker Xpeng says robots could overtake cars in profits by decade’s end",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMjdyMUpUa2t4VUFxM0pYQWZmeGtCOWFRYnVDd2s2MDVpVnlMWFc3N1BZTFJsRnFSTEVuMElxbi1qSWxQY09sdXUwbGhlY2RVRzdCSGhwa0p4eXZSQnpaeUVCdDlCZU01Mm9CMGVwd2xndlVrejhHcU05amNCZ1c0bWRieEsxWlJ5RHVJbXhJYy1mNzQwNV9MYzJrTmQ3UGRSTGd0aGZUMXFyWHR6Ym1Sek1kcDZRR0NCNFE?oc=5",
+   "source": "The Straits Times",
+   "published": "2026-12-01T01:00:00+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "215127a630b55bd7": {
+   "id": "215127a630b55bd7",
+   "title": "LG To Unveil Two-Legged Humanoid Robot At CES 2027",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNLVFlYWtUMzFjM2RJZW92UDBmRmFIQUFQUld5RXh2YndJbUVSTUI3d2F3bzRiMk9tZ3FpYjJZZTZQLUxHTjZpY29RdzJQNHBZMlRaWTVqZm1vR0k0NmliWW5DZVBuX2JDeU5vVUJqSG9yUDczT09Jb1p1Q0FUS0JGXzZPQVIySGxwY2c?oc=5",
+   "source": "ChannelNews.com.au",
+   "published": "2026-12-01T03:53:26+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "d674bf63136cd1a7": {
+   "id": "d674bf63136cd1a7",
+   "title": "Xpeng aims to lead humanoid robot sales in 2027, plans AI fees",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdlA3RnppTmVMQVNlcUE2V2wxeVRvSXJ2b1R6bUdJQmpVbWp0T2YxV040U29FTVBia2pZVHdmcm90Q2dDdWh6WVE5NnZrZkR2ZnJzZWU3U01WLXJpYWJ2UEVqSDlQNnBuWEZ4OTdSWUNnOHFXdnFKOFcxZEw3RXVaZlIyOWZZSXNLelE?oc=5",
+   "source": "Tech in Asia",
+   "published": "2026-11-30T08:01:00+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "a76696394cd1e52e": {
+   "id": "a76696394cd1e52e",
+   "title": "Samsung Humanoid Robot Reportedly Heads to CES",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE83OWQ1eE5adzRqTEs3VXd6M3E2aFFOa1lXVHFLNDByVkY1a1VtMXFoRU1Uc2xQWjFkVlFkUHE2VHE1Sm52UFduRDdHVm80Tm91X19UUGpxUFhsSFdjUWRKcGVhMnZkdkxCU3NYM3BpT04wd1cwaGVHRHBRbnE?oc=5",
+   "source": "remio",
+   "published": "2026-11-29T22:37:46+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "2531d69554c2fba6": {
+   "id": "2531d69554c2fba6",
+   "title": "Samsung Plans To Unveil Humanoid Robot Early Next Year",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNc01LYVNoX042dW1pTlBwYS1WWFJkM05lS1gzUmUyS0hJbEVndkQ0UDgwSHRMU3Y2Q3FqMGtLcmZ3X1ZaYVNmUHV5ZDF1ZnViWHZlY2I1Y2dmc0FjWHpWMlpwTHZnTVJ2VS1pd2Z5UnEzSmJPdi1rR3VQNUpsakNOSEpnOWFLS2RSOWNQN0xrb01CdXhDZDViLW5LeHhyTGF4TmRaUjFR?oc=5",
+   "source": "Electronics For You BUSINESS",
+   "published": "2026-11-30T08:01:43+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "78cb19a5b4b269c5": {
+   "id": "78cb19a5b4b269c5",
+   "title": "The Real Progress Bar of an AI City: Tracking Tangible Development Milestones in Smart Urban Construction",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB5SUg1ZGZaMzNTM3pGc3hkb3N4UUxJVG9FMFlmNHFGSG1fT3ZVY1YtQVV5UVowM0VBS01nTVgtdmU0MEp2OE1qakpQQ0FmanE2LUln?oc=5",
+   "source": "36Kr",
+   "published": "2026-11-30T07:32:07+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "9d3447ed7e28735f": {
+   "id": "9d3447ed7e28735f",
+   "title": "中国の「人型ロボットが工場で人間の代わり」構想が早くも失速! 巨額開発費と壊れやすい手が壁に",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1VdWpuM2hDRDZ3SUNnUGJObWlZS3ROQ1pOQ2ZEa3E3VUtHWm9rTDBrelMtZ255aGJJY1lKN0twemNvNlZLaTNKYjJrU0hKblJmd29HUHRpMUJpdEhuSWUtZU1DVjQ5M3Nn?oc=5",
+   "source": "MSN",
+   "published": "2026-11-30T02:57:29+00:00",
+   "topics": [
+    "humanoid_ja"
+   ]
+  },
+  "3f67b1d1af247b30": {
+   "id": "3f67b1d1af247b30",
+   "title": "「手や関節でAI学習＆推論」ロームが狙うヒューマノイド市場：electronica 2026（1/2 ページ）",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5QVmo2M3h5Zjk5MWZWS0x4MlJzQnM4VGRyczNXdy0ydEYzQWNWSjg3bXpPOFlnSnF3Q0NaczJGemtlWHZSS1VQNkEzSVJKNTRFYVlZN2ZqSlYxbEc0UV9qUnMzWGZTSVptMkcwNlk1cw?oc=5",
+   "source": "EE Times Japan",
+   "published": "2026-12-01T02:00:00+00:00",
+   "topics": [
+    "humanoid_ja"
+   ]
+  },
+  "160239c762f1ff8e": {
+   "id": "160239c762f1ff8e",
+   "title": "人間同様「１０本指」のサムスンのヒューマノイド…「手の技術」がカギに（ハンギョレ新聞）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9leHZIb3l4MGZtMEMyVmdkTjlMaVd6SjdpRFg4N2ZuOXVDRlltd1ZNdWpTWU82YklOaGttZlR6YXhSTVJPSHR6RkI0Uk5yQTI2V2lpeXRQMEpfRTFBbWhCWXJua3VfbTluRWhLOVVoNnpSMnBvX29rMENBbXpLQ3c?oc=5",
+   "source": "Yahoo!ニュース",
+   "published": "2026-11-30T02:09:33+00:00",
+   "topics": [
+    "humanoid_ja"
+   ]
+  },
+  "3f079b27a39c0f79": {
+   "id": "3f079b27a39c0f79",
+   "title": "UBTECH、新世代ヒューマノイド「Walker S3」の紹介動画を公開 軽さや保守性が明らかに",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1hUC16LUxNelBxcmtQZ3hQUm40QU81OTlndTlueEROa0laV1ZqeEVQWXVrWHVCeV9FdzBhY2t3cWJNT1c4TVhCdUFYY0U2Y1lRTXo0R1hQXzhoa19idUtObmh6LUQ?oc=5",
+   "source": "ロボスタ",
+   "published": "2026-12-01T03:00:03+00:00",
+   "topics": [
+    "humanoid_ja"
+   ]
+  },
+  "5fa9e6541f4cc872": {
+   "id": "5fa9e6541f4cc872",
+   "title": "「一人なら速く進める、仲間となら遠くまで行ける」（One Person Goes Fast, a Group Goes Far）：EngineAI、世界開発者会議（Worldwide Developer Conference）でグローバルなエコシステムの構築を目指す",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBJbFQtLXFYeFhnSDlramhJV1RSd3BBeWVUeGtuSlNrU3AtdFpkMDAxcUV1c2Zuc2JWQV9hOEhxVjMzcUhmMDlFVE9ZTUxqWUxnYUdMZVBSQmFFX3ct?oc=5",
+   "source": "時事ドットコム",
+   "published": "2026-11-30T14:07:00+00:00",
+   "topics": [
+    "humanoid_ja"
+   ]
+  },
+  "a265559665b10eee": {
+   "id": "a265559665b10eee",
+   "title": "ミネベアミツミ、ヒューマノイド向けロボットハンド出展へ…RoboNext2026",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5iNTU3ZFQ3ZGpZdGMwcXRvUGtnZUtLdlpxbHM0VGpDSXowY2dseXA5VV9WZnRUNGpwTzJ0bWJhR2ZRSlliaWN3LUJGd3hLWk81YVNsemF3NDZ4bjhHQUNz?oc=5",
+   "source": "レスポンス（Response.jp）",
+   "published": "2026-12-01T04:15:02+00:00",
+   "topics": [
+    "humanoid_ja"
+   ]
+  },
+  "cbb8e16044157d33": {
+   "id": "cbb8e16044157d33",
+   "title": "アラヤ、「第6回 建設DX展 東京」に出展 ヒューマノイドロボットや施工シミュレーター、風速アラートシステムなどを展示",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0yUDRaM1QxeTY3eWZJSFRscDlBLU9Xa2FLTENKOEY3YUI0QU5Pc2tOTDdpTTJ5WVN5NVVZZFd2d21QSUhKOWhkdUJ5MlpXcUhKRzJJM0gxajNmUHFwTTg5QndFVmh1X2tRTkplaXJXNVVLdw?oc=5",
+   "source": "Infoseek",
+   "published": "2026-11-30T20:10:02+00:00",
+   "topics": [
+    "humanoid_ja"
+   ]
+  },
+  "6c10a91ce16a5f57": {
+   "id": "6c10a91ce16a5f57",
+   "title": "ヒューマノイドロボット用ベアリングの世界市場（2026年～2032年）、市場規模（深溝玉軸受、4点接触軸受、アンギュラ玉軸受、クロスローラーベアリング、フレキシブルベアリング、その他）・分析レポートを発表",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBKLTJHZGR2M1pQNzVBX2RIZjktbGxNMzdzZ2R0REdzRElmUXc4Q205YU8tRGhBbUw2clEzOVoxdVUxTkpTX01HUHF3T2l4bUU?oc=5",
+   "source": "アットプレス",
+   "published": "2026-12-01T08:00:00+00:00",
+   "topics": [
+    "humanoid_ja"
+   ]
+  },
+  "fbaef992c2e20101": {
+   "id": "fbaef992c2e20101",
+   "title": "中国の何小鵬氏、ヒューマノイドロボットに賭ける：IRONは販売価格30万元超、利益は3～5年で自動車事業を逆転へ",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAycEVIYXY2clVNWEluS0N4ZlJEWUc4cEFkd3lJRmE2RWdqUmF3ZnBMT1JYM241ZkZVejYydXVBR0tKRUNrand2eXdhR0FVbTZXQl9rNi1YTWlOMHQzeVF4c05sNDhWcGNfM3R2R29oYWlwc0xF?oc=5",
+   "source": "BigGo ファイナンス",
+   "published": "2026-12-01T03:56:00+00:00",
+   "topics": [
+    "humanoid_ja"
+   ]
+  },
+  "3b0f2ec1159d55d8": {
+   "id": "3b0f2ec1159d55d8",
+   "title": "AIショベルロボットをZoomlionがbauma CHINA 2026で披露 ヒューマノイド「Z01」「Z03」も出展",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE94YUtOUmlKSGRxX2l2cDFZNkVMWWI1YnVvbzRNMmM4c0V5cU52dnJuTHhiNnhDZ3dzS1VKSTFUYXlacUFNTjdmVmNkZklYLW9GbDlRMVMzUzdYX2oyWUdwd25ibWI?oc=5",
+   "source": "ロボスタ",
+   "published": "2026-12-01T01:40:02+00:00",
+   "topics": [
+    "humanoid_ja"
+   ]
+  },
+  "722d571e4c64dd3d": {
+   "id": "722d571e4c64dd3d",
+   "title": "中国がヒューマノイドロボットの輸出を制限、その理由と新規則とは",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONGNKaVh1WkFNZ2x6ZVJfbTVLMFZRMDdFaU1jOW1QOUZGbXFwb1BPeGsyRGRxUXRkeVBoQmdGcXZtd0hiNk90d2FkeURGVHNsc3ZlVExiVk12eXFMMEFESFEzZlBBdEx5SG0xV2hMcElBUkNEWVlUQVNFMnhEcWFva2RVN1g5NjZXUjc5cW05MGNzQ2ljRXNxLVFxS2w3ZGd0YjFoazV0SGV5SEkw?oc=5",
+   "source": "IDNFinancials",
+   "published": "2026-12-01T08:40:00+00:00",
+   "topics": [
+    "humanoid_ja"
+   ]
+  },
+  "2ebd8441ae67119b": {
+   "id": "2ebd8441ae67119b",
+   "title": "LGはCES 2027に先立ち、二足歩行ヒューマノイドロボット「CLOiD」を発表した。",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPOGxDeWZXd2VaaXY3ZUstYjJHT2dkT1JjRWkyRTBFbWdMTVhSR2lNdjlFa0dXUVdnUnoyNVdIOEQ5WldTcU5uVHdTYkhRazVzQVJoUWN1LVBYRWR6MElIZGpTM05ScUtCVTZFYTMtRUNBSEZVaEV5N2diN25BZ0tlZGRielZMRTN2WDBDcVNDQQ?oc=5",
+   "source": "Vietnam.vn",
+   "published": "2026-12-01T07:59:45+00:00",
+   "topics": [
+    "humanoid_ja"
+   ]
+  },
+  "b88def65c4a8f9c3": {
+   "id": "b88def65c4a8f9c3",
+   "title": "世界モデルでヒューマノイドの「脳」を開発するEmbo、a16zリードのシードで1.1億ドルを調達",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBMalZyOGM0YmtvelVkXzFvRUplTk05OG5UZ0NQVmVLcWs5bVB1S3Z0VDdLWTRLQ3JSRVVWVlpHWTJLUFFLZU8xZlU1NGwxNHE2S3M0Ukx4dzlKUkFlc2Jr?oc=5",
+   "source": "BRIDGE（ブリッジ）",
+   "published": "2026-11-30T06:40:39+00:00",
+   "topics": [
+    "humanoid_ja"
+   ]
+  },
+  "7a53efbd689ca03e": {
+   "id": "7a53efbd689ca03e",
+   "title": "WIRobotics、重さ1.7kgの歩行支援ロボット「WIM EX」を発表 時速10kmの移動に対応",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1sYU5JR2VkVUwxZUUxNGlhYjNpMzVlNWduajVFaXVXWXE2dGhkRHFlWUY3V3RWbGRuOG8zT0I4a1hKY2t6TnExMjVqWGFyUFU?oc=5",
+   "source": "Newscast.jp",
+   "published": "2026-12-01T08:38:00+00:00",
+   "topics": [
+    "humanoid_ja"
+   ]
+  },
+  "31c1b23964da9d92": {
+   "id": "31c1b23964da9d92",
+   "title": "サムスン電子、2027年CESでヒューマノイド公開へ…ロボット向けメモリまで「ツートラック」の勝負手",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE40Y0RsajF6d1VrWFZHUllBWmpTdkk5NDZ0WUFWTnM3aFl4UjBqTHNXUzRwVS12cU5hb1Z0cmZKZFUyU1JpLUxPZ01OWmVtVTRzdmU0Nk5vZWFKOV9qY0ZDYUk4aE1lM1plSXkxVnpYdEVDZlhq?oc=5",
+   "source": "BigGo ファイナンス",
+   "published": "2026-11-30T22:35:00+00:00",
+   "topics": [
+    "humanoid_ja"
+   ]
+  },
+  "679d47361b957710": {
+   "id": "679d47361b957710",
+   "title": "UBTECH、新世代ヒューマノイド「Walker S3」の紹介動画を公開 軽さや保守性が明らかに 1枚目の写真・画像",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBWOU1FMjQyZHhqN0pZUHZSY2lXb0xsY0hISHlmVmtPLW9kYllnUHJvR0ZsV3lxOUtSRmxfRDh2dmozZjB6YkhmNUxvQjJuSjk4VjFNQk9oSy1Yb0hxUVNmQmFwdEs1WEVQSG40eERHcFJUaHc?oc=5",
+   "source": "ロボスタ",
+   "published": "2026-12-01T03:00:03+00:00",
+   "topics": [
+    "humanoid_ja"
+   ]
+  },
+  "dc65f52242548451": {
+   "id": "dc65f52242548451",
+   "title": "中国、歩行ロボットの輸出許可制を導入…12月29日から施行",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4xcF9OWDA1RVh5RjRiVTA3Y05LTHpTRFhBczJCdzJPREpmcnpDMVVNZGxoOVB2NUl1VHRaSlYtVV8zcWJPLThNZUNta09oYzZweG82WXUzTnlDU0tvajJuSUUzUkg3ZjdBRG0wTDdsbXB1Ympy?oc=5",
+   "source": "BigGo ファイナンス",
+   "published": "2026-11-30T16:05:00+00:00",
+   "topics": [
+    "humanoid_ja"
+   ]
+  },
+  "6be50efd2861001f": {
+   "id": "6be50efd2861001f",
+   "title": "EngineAI、2つのロボット基盤モデルを発表 エコシステム構築に1.5億ドル規模の産業支援を表明",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE16N1AzSDE1bnhhWFB6Tkh6cFZyaGNVRVFXdG80WHA5MFU5b0NzUXNBLTJpWGZyS2RLM2VWME04TlpTOHFrRDlZUFVPQXhXRWpRSlMtRFlpRU9qbWg1ZXFkUWVIVjE?oc=5",
+   "source": "ロボスタ",
+   "published": "2026-11-30T08:35:02+00:00",
+   "topics": [
+    "humanoid_ja"
+   ]
+  },
+  "8b849c94a412ccb2": {
+   "id": "8b849c94a412ccb2",
+   "title": "テスラ「Optimus」第3世代が今週初披露へ、中国A株ヒューマノイドロボット関連46銘柄がストップ高",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE93MHUwREJsOV96MldyVWpkNkFTRmZMUkhDZEF5ZjhJM3FIYkVyR3NiX3gzRVo1N0tNTXJ0Njg5ODZzekI5VVJyUDRiZGRPZml1S1ZhRVFQTjhfNUVWZGljZUpMYVZjSnFaOFQtNEdvRjJvVFdf?oc=5",
+   "source": "BigGo ファイナンス",
+   "published": "2026-11-30T11:06:00+00:00",
+   "topics": [
+    "humanoid_ja"
+   ]
+  },
+  "069a151ac1dae755": {
+   "id": "069a151ac1dae755",
+   "title": "中国政府は、軍事利用される可能性のある歩行ロボットやロボットアームなどの主要技術の輸出を管理する。先端ロボット分野での技術的優位を背景に、世界のサプライチェーンへの管理を強化する動きとみられる。1日",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5hRVJDeG5JbUFpVmNEeURwa0JZdzFqRUNJU0VTdEZLX1ExNzF4QkFsb3hvTEV3ZFUxSUZUZ3hHYk9Ha3FrLVloLTlHbFlyUW8?oc=5",
+   "source": "매일경제",
+   "published": "2026-12-01T01:06:19+00:00",
+   "topics": [
+    "humanoid_ja"
+   ]
+  },
+  "b58aa62ff02d3a39": {
+   "id": "b58aa62ff02d3a39",
+   "title": "中国、歩行ロボットまで輸出規制…軍事転用の懸念から許可制導入",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRnRoTlozaHZ2NUl6Z0RIWl91RUN2b2xad01EMktBMFdPVV8yZUVUZzZzZElzRWtxVlhTeXNwV1ZXUHVDYWVLTkxJY3MxSFBZQ19ka01xR29BT2d0TUNZblVpYW5NaDYyY2dYMXNaZkNTSE5qMF9sZTFRMGFIeEd0eFBwbEVEbzjSAYwBQVVfeXFMUGNicnM4ank0WnVkenhYcmp4VDJGZVBtRktPWnlZNk1CS2xFa1JzY3ZnQmZ5TDRjR2JPNWxxcVpnX0JMU0V5RjM0d2hJSmFxbU5iMkw4RzVpemhEcWJ0RUU4dFBDaXlKTXZFaXRUN2llQ0lJaGZNcWFPUUhXWHdYZ21iNFc5aFVHZGFMV1o?oc=5",
+   "source": "ｄメニューニュース",
+   "published": "2026-12-01T03:01:00+00:00",
+   "topics": [
+    "humanoid_ja"
+   ]
+  },
+  "3bdf5e816a72b0d2": {
+   "id": "3bdf5e816a72b0d2",
+   "title": "Unitreeが全身の動きでヒューマノイドを遠隔操作する「Embodied Avatar V3.0 Guardian」を公開 動画視聴者の意見も紹介",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8zZkx2Sk44eUFMbjh1RnlCMVF1TG5pVWY5NnpRaUphdnI2X0xMMG9JeG01Z1hTSVJIQmJHN0lqTVNZeDdaaE5zcHZGeVl5cTBYaE4waU56Z2xZMV91NWdGYTRWTEw?oc=5",
+   "source": "ロボスタ",
+   "published": "2026-11-30T05:30:03+00:00",
+   "topics": [
+    "humanoid_ja"
+   ]
+  },
+  "48a24f562eb898de": {
+   "id": "48a24f562eb898de",
+   "title": "Samsungのヒューマノイドロボット、CESに登場か",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVEhvZmlIVThRU2M2WVRwUWlVRl96RVJ6Z21OMWJocmkwWExzY3B2eFhDZEVVNTdpdzFrV0d2TWEwSmd2UmUxTnNpU1k2SHk5NWM3T0VReFM5NjBFOTRIVmF0MVdyOVJlXzFXT1ZGTk15Mk5QTFZNMkJWVTByNUtSbjQ3NFQ?oc=5",
+   "source": "remio",
+   "published": "2026-11-29T22:52:16+00:00",
+   "topics": [
+    "humanoid_ja"
+   ]
+  },
+  "95089c340b3cc51c": {
+   "id": "95089c340b3cc51c",
+   "title": "近日登場する人型ロボットは、毎日2時間分の家事を省いてくれるだろうか？",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOLTI4ZlZUckxJY3EtbWdaS0dBd0NBN2dvRkdqSG9rWEFfMTNpdG1HaXFtRzQyZWpzYTVWQUYxXzdIdHU3OERoM3VuNmZFUVhIR0ZXNFN2bHpuMHBOOVhibkFjTkdfUmlqendFazBqbDdhNURxOWp1RWswUnNlQW1FZFFTblFMTFdzNjNIQVdSRnBEZ3oxOHc?oc=5",
+   "source": "Vietnam.vn",
+   "published": "2026-12-01T05:07:00+00:00",
+   "topics": [
+    "humanoid_ja"
+   ]
+  },
+  "107f6cb0d75bab0c": {
+   "id": "107f6cb0d75bab0c",
+   "title": "「昨年は車輪、今年は二本の足で」…LGエレクトロニクスのヒューマノイド「CLOiD」に期待",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8zX1Y2djUyR1lkZllNQ1dSQktwOFV6d1g2bmNMWjN5U255bll4VkozZ3Z0Rk9zQzYzeVpuanVKTnFHUkxRanlEMlREb0owTDQ4Mjlr?oc=5",
+   "source": "매일경제",
+   "published": "2026-12-01T01:00:00+00:00",
+   "topics": [
+    "humanoid_ja"
+   ]
+  },
+  "ddac2ca7e6dacf20": {
+   "id": "ddac2ca7e6dacf20",
+   "title": "UBTECHのWalker S3が登場、エッジ側演算能力は5倍に急増、ノーコード展開効率は50%向上",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9HWGhNWTBNcXVmNU1tOU5JZHJpVjRDVHhaaXhyczZUbmhjZ0Nvd1VUTXZDcmpESGVORzMtckkzLWJTbmRxRFYzckpPOW1ZYkF6YkJsNWUwVW9JWjFFTHVJTW9qOG8xMlF4dS14dExRUUFtYXRi?oc=5",
+   "source": "BigGo ファイナンス",
+   "published": "2026-11-30T04:05:00+00:00",
+   "topics": [
+    "humanoid_ja"
+   ]
+  },
+  "04504d753a8c7430": {
+   "id": "04504d753a8c7430",
+   "title": "日本精工が小型・大型サイズを開発 ロボット向けアクチュエータ",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9QRWhXMGQxS0hLZ08tekI4UkFFb2FfU2VzNS1mbkh2azlzT2NOUmN5ZGpBVXlYTWJKOE9ia0o5aVFuMW1sSlhyY2JMVnI3Zw?oc=5",
+   "source": "ゴムタイムス",
+   "published": "2026-11-30T02:35:33+00:00",
+   "topics": [
+    "humanoid_ja"
+   ]
+  },
+  "9ff9cf6cb3ba8315": {
+   "id": "9ff9cf6cb3ba8315",
+   "title": "サムスンの人型ロボットがCESで発表される見込みだ。このロボットは、毎日約2時間かかる家事の問題を解決するだろう。",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTnhiaXpVUHlVcmEyZHVPUmh0VlJkV2VyYnQtbGotQk1MZHFRY0NGcGp1RktaQWdTRnFsM253M0NVUlFWTjJYZEdoc28tVENzT21NUTJ6SllXT1o2RkV0al93TkExSzd2SEswZVRNcDJsUnltUTVlaG11Y1M4N1ZDM3ZZUmJIREsxYjVDQlZfMjhVSjhDZzdWNW9wZXB5YklycmNhSUdBNURwU2VHN25TVk84S21yMFhH?oc=5",
+   "source": "Vietnam.vn",
+   "published": "2026-12-01T07:32:02+00:00",
+   "topics": [
+    "humanoid_ja"
+   ]
+  },
+  "2d30c773a8351856": {
+   "id": "2d30c773a8351856",
+   "title": "中国は特定の種類のロボットの輸出を規制している。",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9mclcwS19OZERneFFiVFUzWllpTG9XRXdWQTJrWWo4VVpXcG9sdEpFUzI5TzRTam5pODI1U2haR0FBUzQ1QlY5NXY4T3VEZEhmcHZyN2FibjZFcmhvYk5iR25CRjRTejVaMVdfRklIVy1nb0RpSVZmcWxoa3BzOVU?oc=5",
+   "source": "Vietnam.vn",
+   "published": "2026-12-01T07:59:45+00:00",
+   "topics": [
+    "humanoid_ja"
+   ]
+  },
+  "56b5e4eff2f11bd9": {
+   "id": "56b5e4eff2f11bd9",
+   "title": "スマホ組立・車部品選別・洗濯機部品の運搬…サムスン・現代自・LG、ロボットの初の職場は工場",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNX2lrUWt1aTFiOHpPbWRJZXRvSjNjM2NtSE12dTZNRy1tbHZOS3BNTi1IZXlXbEtKUHN5SnplM200Qkg3YXBpd2EySTYzM1BlSUdPbWh0eHJQQUp2YURLamh4YnJTc1RuTTRMMFBBY2loVWY0RWpIVWN3RFNCdEtOdGR5Y9IBfEFVX3lxTE5VbmVTai15My1hU0RWdklnTG5lVnlDMmhmLXlDaEtwQTZtdkRFczlIYk53ZDkxbHJQOG43S1BnMTZyc2lpZ1Z0cGx3WWN2Q3l2bmhEWV9BQThpdEJNWkpDS1E2c21GSXlhM2VMcFZGbk1wN3JOZ3R3Z0lZVHQ?oc=5",
+   "source": "朝鮮日報",
+   "published": "2026-11-30T08:50:00+00:00",
+   "topics": [
+    "humanoid_ja"
+   ]
+  },
+  "4d4ccfcef7017273": {
+   "id": "4d4ccfcef7017273",
+   "title": "Samsungが初の人型ロボットをCES 2027でお披露目へ",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNajg2M3IxVVV6XzNzUU1vckxsTXhyQW5pT3ZUenBjWWZGcjlCc3doVkQ2bzNaNDFfcnpCRDA1OFNmMVlqdGdxZHhyZV8xamFBTzZ2alBsMGxQVHNrNW5QdDJJMjhaTXR6aGFfblpsQzhIejJfX3FnbUgxbUcycVdVOXVHQVpfcGVzaTlj?oc=5",
+   "source": "GIGAZINE",
+   "published": "2026-11-30T02:48:00+00:00",
+   "topics": [
+    "humanoid_ja"
+   ]
+  },
+  "25749ffc347e07ff": {
+   "id": "25749ffc347e07ff",
+   "title": "サムスンが人型ロボットを発表、2027年のCESでの発表を目指す。",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPYzdsZGdzcHV5M1ZHVW5ONTNpUGpyNmY5R3JGbEM3OVppaFFrUjVlYmV6Z3JaeUM2MDhicW5PY3dvS0lkSHhxQ1hKaFNTN0JnSEJ1Z3gtblVFWjBMMjFUR0QxTlRlTTlLVlVRYmF2UjI4UHdhUW91RVFPZTdfU0NaUEtn?oc=5",
+   "source": "Vietnam.vn",
+   "published": "2026-11-30T05:33:25+00:00",
+   "topics": [
+    "humanoid_ja"
+   ]
+  },
+  "600acba187cc105c": {
+   "id": "600acba187cc105c",
+   "title": "日本精工、人型ロボット用アクチュエーターを3サイズに拡充しQDD方式も開発",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcmZhMlRmbGthQ2JYdHVkWGJyQkpjMVlvelpVSFFQNHNCV2cxZExMTEY5akw0WjkycEl2cW8xQ2tUbU5sSk9tMEgzaFlHMTZEcmxpVHdDNlFWVDdlMWlYd0duNjBTeFU2Uk9JUTlVYXdlbHk1Q2VmUVVHSGh2bklWeS1tR1I2QVBKQk01WjdWQUUxRkZlTEJYZtIBngFBVV95cUxOMGdHdG1aUDN0LVFxWGlwMm9YaDB3MXUyLUVCQlZaZFd4YzlyVUdac0M0UnNmczZnYThWRlhfSW80Uk9SWEdtWEt2M0dCSHRvWTZvS2xjTU1zc2tzbzhtUldOWWhFTzFjYWVNajJUSkhOdy1MNW9Jc1JHenBEdXEtRTdOV0w3ZUZ5Y3ZZUWFQY0JOTEE1bXRCcllwZXZvdw?oc=5",
+   "source": "FabScene",
+   "published": "2026-11-30T00:10:44+00:00",
+   "topics": [
+    "humanoid_ja"
+   ]
+  },
+  "1154152b6cf46655": {
+   "id": "1154152b6cf46655",
+   "title": "｢二足歩行を作るのが早すぎた｣ 急速に進化する人型ロボット 米･中に遅れをとる日本の勝算は？",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBYbHdERUNaZVpJd2VlVEt2cmV0R1Z0Y3laeDE0NGRPZVdrM2RjY3RxdXFsNVpsZUZweWd1U2U4SnFPQlFubVQtWEFobzNBcEJmTS1tVjhuVmVRVEo5RGhuYQ?oc=5",
+   "source": "TBS NEWS DIG",
+   "published": "2026-11-29T04:00:00+00:00",
+   "topics": [
+    "humanoid_ja"
+   ]
+  },
+  "d0800ca95f8727e1": {
+   "id": "d0800ca95f8727e1",
+   "title": "ヒューマノイドロボット用関節アクチュエータモジュールの世界市場2026年、グローバル市場規模（波動歯車駆動型、遊星歯車駆動型、サイクロイド駆動型）・分析レポートを発表",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE51aGZtUGx0TFBQeTFTeGdYdDhSWVItZFJiUE1zTlZQRTdnVzFEVy1LWXg3elMyVmZPbFBmdFZiZGg2alNTWENUQkNsTUxkbTVGZWo0?oc=5",
+   "source": "ドリームニュース",
+   "published": "2026-11-30T04:00:00+00:00",
+   "topics": [
+    "humanoid_ja"
+   ]
+  },
+  "9323a1d54571ffd1": {
+   "id": "9323a1d54571ffd1",
+   "title": "サムスンは、テスラや中国企業と並んで、人型ロボット開発競争に参入した。",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaGNkOTBOeTJqcGdCWmxxSlAzakFmOHo2M2ZfLUJVRVlZbDhHQVJTZmtjSkI1Qlh5TWt5SGlwcl9LS2dKMk5TOEpvN1pyVlI2Q2RxYk5pcWNWdll5b29uaUIxRzlGT3F0UkhxR3lacWZVRDNfZGVhRjc3TXRfRmtXakRwQ21YUS03Z0dNUHU3dGo2VVktVi1RanQtRHdoZw?oc=5",
+   "source": "Vietnam.vn",
+   "published": "2026-11-30T05:23:43+00:00",
+   "topics": [
+    "humanoid_ja"
+   ]
+  },
+  "e11c065e2cfdd8e1": {
+   "id": "e11c065e2cfdd8e1",
+   "title": "サムスンは、2027年のCESで人型ロボットを発表する準備を進めている。",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSU5OZFFYLXh2WGw2Ym1QT0hwem05WlZjVTZDdEY2dDVLbGxWd0QzMlM4T1hJcUVnQ0IzMkNnc3JOODN3WGNjQ2NPZnhnUGpIUGt3dndGUFJrWFdPN2M0bDZMdEwxQ1lKNnVvVXFVS0lCZnlnOUtJcjluemVCdXNxZEV6enhNb3dLeE1r?oc=5",
+   "source": "Vietnam.vn",
+   "published": "2026-11-30T10:10:16+00:00",
+   "topics": [
+    "humanoid_ja"
+   ]
+  },
+  "f8687b93ec24d4f9": {
+   "id": "f8687b93ec24d4f9",
+   "title": "多様なロボットを、ひとつの開発環境へ。Forcesteed Robotics、次世代ロボット開発環境「Forcesteed-LEIVOR」の製品版提供を開始",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8wZUgxZnJ0X0JvVXRkWUFDVm1JMGtYelh5X1VFRnhpVHd4U2xQbHZZc2lCXzBMcFJpN3FoQnVzZ1dVVnpJdjlJS0FvSjZfSUZHN0o1a2dKSVdKX09nTm9HZ1NGUDN6OEFFZGc?oc=5",
+   "source": "PR TIMES",
+   "published": "2026-11-29T23:50:02+00:00",
+   "topics": [
+    "humanoid_ja"
+   ]
+  },
+  "f7bcc9a3db19fe5d": {
+   "id": "f7bcc9a3db19fe5d",
+   "title": "サムスンは初の人型ロボットを開発しており、2027年にラスベガスで開催されるCES 2027で一般公開する予定です",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVTBsRnd2Sl9MMlVxN3Z4cjkyb1lHQ0U4QjZaamc4ODZsdUY0VnRXdXY3U01uYWlIZVNUTjdlLUJFSUxnTTUtcmxNOTFxYWNCWXU3d0VpWmFGNTFIZGwxNnNwRFBYN3NVRkttRzBTeUlONHZNcTJTOTE2WnVMTUFBMnhudV9MamdsTkNnMVJEcVpURWloU1pjX3ozY1hoc0RqbEFtV052YWE?oc=5",
+   "source": "Informat.ro",
+   "published": "2026-11-30T08:00:02+00:00",
+   "topics": [
+    "humanoid_ja"
+   ]
+  },
+  "569e84ddb87992cb": {
+   "id": "569e84ddb87992cb",
+   "title": "サムスンのロボット公開への期待でレインボーロボティクスがコスダック2位に浮上 : 金融 : 財経日報",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1lRFFQcWNCVnNHdW1mbnVjZGtRUlhmNklocmJMdWJ3a1RCQXQ5U0JMbkhGRzJuOFpSdVhZb3IxajMtWWRMZ21GOHNvTGRjeWRYQWNieTc3dGs3S1NZN0ZTbW9CZw?oc=5",
+   "source": "재경일보",
+   "published": "2026-11-30T15:35:00+00:00",
+   "topics": [
+    "humanoid_ja"
+   ]
   }
  },
- "updated_at": "2026-11-30T02:24:56.240515+00:00"
+ "updated_at": "2026-12-01T09:42:28.819435+00:00"
 }
