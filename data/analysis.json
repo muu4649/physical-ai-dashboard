@@ -1,25 +1,25 @@
 {
- "updated_at": "2026-12-04T10:30:21.872261+00:00",
+ "updated_at": "2026-12-05T02:45:11.527623+00:00",
  "kpi": {
-  "articles_7d": 897,
-  "articles_prev_7d": 731,
-  "sources_7d": 430,
-  "articles_30d": 3437,
-  "total_articles": 16740,
+  "articles_7d": 913,
+  "articles_prev_7d": 746,
+  "sources_7d": 437,
+  "articles_30d": 3425,
+  "total_articles": 16808,
   "oldest_news": "1970-01-01"
  },
  "wordcloud": [
   [
    "ces",
-   104
+   105
   ],
   [
    "samsung",
-   91
+   90
   ],
   [
    "china",
-   71
+   82
   ],
   [
    "開発",
@@ -30,27 +30,19 @@
    35
   ],
   [
-   "xpeng",
+   "中国",
    33
   ],
   [
    "日本",
-   33
-  ],
-  [
-   "中国",
    32
-  ],
-  [
-   "debut",
-   29
   ],
   [
    "公開",
    28
   ],
   [
-   "nvidia",
+   "xpeng",
    27
   ],
   [
@@ -58,8 +50,20 @@
    27
   ],
   [
+   "debut",
+   27
+  ],
+  [
    "electronics",
    26
+  ],
+  [
+   "nvidia",
+   26
+  ],
+  [
+   "三菱地所",
+   23
   ],
   [
    "実装",
@@ -70,11 +74,7 @@
    22
   ],
   [
-   "三菱地所",
-   22
-  ],
-  [
-   "unveils",
+   "data",
    20
   ],
   [
@@ -86,24 +86,24 @@
    20
   ],
   [
+   "unveils",
+   20
+  ],
+  [
    "作業",
    19
-  ],
-  [
-   "工場",
-   18
-  ],
-  [
-   "data",
-   18
   ],
   [
    "技術",
    18
   ],
   [
-   "january",
-   18
+   "工場",
+   17
+  ],
+  [
+   "market",
+   17
   ],
   [
    "plans",
@@ -114,12 +114,12 @@
    17
   ],
   [
-   "荷役",
+   "january",
    17
   ],
   [
-   "iron",
-   16
+   "荷役",
+   17
   ],
   [
    "現場",
@@ -134,11 +134,11 @@
    16
   ],
   [
-   "社会",
-   15
+   "air",
+   16
   ],
   [
-   "market",
+   "実証",
    15
   ],
   [
@@ -146,16 +146,16 @@
    15
   ],
   [
-   "実証",
-   14
-  ],
-  [
    "物流",
+   15
+  ],
+  [
+   "時代",
    14
   ],
   [
-   "tesla",
-   13
+   "社会",
+   14
   ],
   [
    "bipedal",
@@ -166,7 +166,7 @@
    13
   ],
   [
-   "walker",
+   "launches",
    13
   ],
   [
@@ -174,7 +174,11 @@
    13
   ],
   [
-   "再生",
+   "walker",
+   13
+  ],
+  [
+   "raises",
    13
   ],
   [
@@ -182,7 +186,7 @@
    13
   ],
   [
-   "時代",
+   "再生",
    13
   ],
   [
@@ -198,8 +202,8 @@
    13
   ],
   [
-   "raises",
-   12
+   "force",
+   13
   ],
   [
    "輸出",
@@ -210,7 +214,19 @@
    12
   ],
   [
-   "launches",
+   "factory",
+   12
+  ],
+  [
+   "tesla",
+   12
+  ],
+  [
+   "race",
+   12
+  ],
+  [
+   "platform",
    12
   ],
   [
@@ -218,104 +234,85 @@
    12
   ],
   [
+   "proposes",
+   12
+  ],
+  [
    "ai-ran",
    12
   ],
   [
-   "air",
+   "soldier",
    12
   ],
   [
-   "edge",
-   11
-  ],
-  [
-   "reportedly",
-   11
-  ],
-  [
    "活用",
-   11
-  ],
-  [
-   "factory",
-   11
-  ],
-  [
-   "競争",
-   11
-  ],
-  [
-   "real-world",
    11
   ]
  ],
  "today_top5": [
   {
-   "title": "65-pound-deadlifting humanoid robot heads to US Air Force aircraft inspections",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWkl3RkJ3Y05icDVGTG9RcGZlOHlMN191VnZmTlV1WEMtYlNxaEI1YkpGcnd2V1c3T0RpdVdMMm82Q0hQWVRHOXNMVU1GNmdtRnowYXRBMDBzbEhmNTZmbVlVOFpXOS1pQU8zc0x3ZGhuZ0tHTUtOU2hrdXVqZC1xSS1QY1UxUmtiaV9ZcFM3djd3Rk0yUTlpakpJMG5XcE1UYU00?oc=5",
-   "source": "Interesting Engineering",
-   "published": "2026-12-04T01:12:00+00:00",
-   "count": 6,
-   "sources": [
-    "AI Insider",
-    "Interesting Engineering",
-    "Morningstar",
-    "Robotics & Automation News",
-    "The Robot Report",
-    "marketscreener.com"
-   ],
-   "score": 5.27
-  },
-  {
-   "title": "China Unveils Humanoid Robot Soldier Ahead Of Airshow Exhibition",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRDFJUTFiRnE4cVByU0J2XzM2X3JxU0FCRkZLdFhOaVBRamh6TWNWOVo2VzlaRU11UURMLXVPNEl0Rnhrd3hhSjYwSTBFYkE1MERRN245MlVPRE9IclJJODZPOVM2OWhEZGxYYXdlM0dmSmlCWTk0V2hqZFJSaVdIYUZOd2NMVkV1cTJDYUZIUXBOQQ?oc=5",
-   "source": "TVC News",
-   "published": "2026-12-04T06:53:00+00:00",
+   "title": "China drafts humanoid robot rules to curb emotional bonds",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeXhrYjZwQTA3a2VrMVNtVDBWSzF0Z1lHeDNpTl9yOG9LbThDN3ExUmhxdXZEdzk4Zlk5OXpXYkRqWWZ4ZmJCZFdILWVIREYwUm9SZ2NMUnRFTEdnc0k5T29WN0Rkdno0N3U2ZUZFTHZxcGxrSEJUY1JBNGhLaWZYak55a3F1dzlzR0IyUVZjX2g?oc=5",
+   "source": "bdglobaltimes.com",
+   "published": "2026-12-04T21:32:45+00:00",
    "count": 3,
    "sources": [
+    "Around Prague",
+    "Audacy",
+    "bdglobaltimes.com"
+   ],
+   "score": 2.79
+  },
+  {
+   "title": "US Air Force to deploy humanoid robot for aircraft inspections",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNGhUeWswSGtkTnBfc3BieEUzQURDdnBESFNzZW9aV09Nd21pNkJQa0swV1ZhaC0yYzFETHZfSTNZTnpnZUJraFI1Wl9vSU9FZjdqMXJBcTNCT3BhSkdHWUpvMVBEcl80Y0doTGQ4TUctck8zUmdXRmtldG1OVnl2aTF3WnVMajFIUDRr0gGQAUFVX3lxTE1IOW13ckVBckhYYTIwSWt3QUlHWmFPU2tObGhfNng0MmJLMURUSl9pSWNJdS13LUJWRVhXSF9GRWtWb1pNRTNZS3UwY3FkbzFhT0JOaWVNdjUtN1ExMlpsQXBIWDRVN0gyMlJvbzZiakhIZEpLTWYybDM1NjlCWkdlV1BWX0ZVM2lFOHZJWXdFaw?oc=5",
+   "source": "AeroTime",
+   "published": "2026-12-04T14:29:27+00:00",
+   "count": 3,
+   "sources": [
+    "AeroTime",
+    "MiGFlug",
+    "The Defense Post"
+   ],
+   "score": 2.53
+  },
+  {
+   "title": "China Unveils Military Humanoid Robot for First Time, Demonstrating Coordination with \"Robot Wolves\" at Zhuhai Airshow",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8zRlRRR2o0ak54X0pQekFSRmdDcXZDQ1RMNXNJT0tlQ0RVYlNKb2JMTlRoWVNBSm5uV0VZenAtV3dETHN1NzdseF9TMG1jQkNhRGNhaEdCX0lrUUp6ekp0elh5UEVwS3lxWkpoYTYtT0YwZFJFSXc?oc=5",
+   "source": "BigGo Finance",
+   "published": "2026-12-04T10:55:00+00:00",
+   "count": 3,
+   "sources": [
+    "BigGo Finance",
     "Moneycontrol.com",
-    "TVC News",
-    "The Korea Times"
+    "news.sbs.co.kr"
    ],
-   "score": 2.85
+   "score": 2.41
   },
   {
-   "title": "e-con Systems' Edge AI Platform Darsi Ultra Launch At CES 2027",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPaGlQR1M5X2hTT3VzajgzSE9zWmZSbXNTNTQ1MlhmMUw1MzlDR3h2NENGX2toVDZ3S2lWbjVVS2otcy1rSG5oUm4yUmJZMERWSmRhLUsyYUdKbC15cXJRbVFvNk5tYWUyYm44djdHY19LNmFkbEp6OTdjbHpKXzBKRC04OGl0cUNKTVVRVmw4SkFxMWgyTU9BUExDN2hIV3Exdk8zUkVLQjlCUk5OMHFZMGZSNXFmWkE3Zk1icHA5MmhtZ2hDcU85SjZwZ1I?oc=5",
-   "source": "Bisinfotech",
-   "published": "2026-12-04T05:37:42+00:00",
-   "count": 3,
-   "sources": [
-    "Bisinfotech",
-    "Electronics Media",
-    "The Robot Report"
-   ],
-   "score": 2.8
-  },
-  {
-   "title": "芙蓉総合リース---三菱地所・TMIPのヒューマノイドロボットによる荷役作業の検証に参画",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE94NlFuaTVIZTR0aGFBODBYZE54WE5ZcWlLY09oVXcwNWlKd3E2LVY5OEtXRjNCSkpoYkFUM0d4LWxQU282UU1aejNlOGhSbktsRHc?oc=5",
-   "source": "株探",
-   "published": "2026-12-04T09:31:47+00:00",
+   "title": "China announces new humanoid robot soldier as arms race with U.S. expands",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5tM1FOemtwSnJSRHhqWnU5YW9zR2hXYlFmWFVXYnJkTUNjb25EYVlMUWVfdGZramFBUkhPcFA2Z1JlNXdUOWlsNWFxclY5bWxKaG9uV0R1a3FKeVpoWW5z0gFcQVVfeXFMTk1NMGRSS2pOdHRZeUE2YVhwZEwxb3JKdGZaOWVHeGpHUnNwOXhzTmFWTVQtdWxUWUE3V2oybXB1bTB5YkVzLU1BeVRTOTZqaXNJRk1kM1FYR1ZjT0s?oc=5",
+   "source": "Modern Ghana",
+   "published": "2026-12-05T01:40:00+00:00",
    "count": 2,
    "sources": [
-    "DRONE.jp",
-    "株探"
+    "Modern Ghana",
+    "NBC News"
    ],
    "score": 1.97
   },
   {
-   "title": "Indian startups must capitalise on India's advantage in physical AI and develop indigenous robotics techno",
-   "link": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPeldLdklHY19KdnU5NFEtQS1XRnc1WFkzZ0ktaXRnS216Qm9SQ0ZzbEdVSDYzRG9QUHpnQjRCUWNhVWtuQ3lvTTV0VWhYXzIzZjQ1Smg3SUhUV19uMjJUOENweXdrQ0hVbWZ6VkRoRWktM2FseVpsaGRDT1lrNjEtcXlUUTA1RjdQOG5xWW5PTkliOU9maFpjUnFQWlpOczdtNHozYURERmRFS0dUZnFLck1fMm9oVW82aHdmTndmZDJXZHpiZzZpVDZOZ2JQTVBnakE0M3FVeFRHNkM1S1E2VjNNMnVhS2lIYVZQaVhQeEVPZ2tRVEprdjNYN1E0QWpRdk02d2NxT05xSktaM2NYVTE0NEtPaHFiUU5pZlNETGZLMEZTVXNYMmt6WUpKaEcwbHlkSlZ2VGxhQ21wbFZmZmNuUEIwRWpQRWlNb9IB0gJBVV95cUxQdXdkdXZEVFB1YnpsSFM5dkh1TGZCS1g3cjdNTUc4dkdGanphNmhLeHZXMHlDUlhwalc3ZXZSRWVnSWdVak1yekhFZnVnaTdJZmFpZF9hMlFaN0VKUTl2ZVMxU3E5TlBkMzh1c241aHFwMTZmSE0tamNiNHp3cGxVTW9XSGRTTWdqVWJQOWFucURsTEpsLW1NWFZmN3RtcTg0eGI1cWFDMEQxYkJnd0dHVTRReDhtSDF0RzNrdGFhcDZaSlozY0dqVXFNczUycWxuemhCczlkTU1kRWlSaEt6WUpmVUFjMWdQc0lqbk9ZdzZPQWFIeFBPbVlxU0g0ZDFWem9vUFVFSFN6Z3haWU8wLXFINXF4ZVNNSmJIaGVQcnk0OWRPbXZQWlNjZGREWURHa29hM1dad3dORGNfUW5XOFMwdXJOVEYtUUN4Q1NjRXhTdw?oc=5",
-   "source": "The Economic Times",
-   "published": "2026-12-04T09:04:51+00:00",
+   "title": "人型ロボットに「感情停止スイッチ」義務付けか 中国で過度な依存や接触防ぐ規制案が話題",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1tSzg2dmtMSUNYT2NZdDFQc182Z1JzUHloZGdQNFhZd0hYcjFMbThPVnBGMFpWejlJd1FUaWV1V2c4NGNYZHA5bHJoYUtpc3BrLU4xSEU0WFRsQkpQVG9PS1gyN2dISDRTZmVGSHZBMG1fTWhER2c?oc=5",
+   "source": "ニコニコニュース",
+   "published": "2026-12-04T23:18:10+00:00",
    "count": 2,
    "sources": [
-    "CXOToday.com",
-    "The Economic Times"
+    "Gadget Gate",
+    "ニコニコニュース"
    ],
-   "score": 1.96
+   "score": 1.91
   }
  ],
  "hot_news": [
@@ -333,7 +330,7 @@
     "Korea JoongAng Daily",
     "TechRepublic"
    ],
-   "score": 7.09
+   "score": 5.66
   },
   {
    "title": "Samsung set to debut its first humanoid robot in January 2027",
@@ -349,7 +346,23 @@
     "MLQ.ai",
     "Mezha.net"
    ],
-   "score": 6.65
+   "score": 5.31
+  },
+  {
+   "title": "US Air Force to deploy humanoid robot for aircraft inspections",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNGhUeWswSGtkTnBfc3BieEUzQURDdnBESFNzZW9aV09Nd21pNkJQa0swV1ZhaC0yYzFETHZfSTNZTnpnZUJraFI1Wl9vSU9FZjdqMXJBcTNCT3BhSkdHWUpvMVBEcl80Y0doTGQ4TUctck8zUmdXRmtldG1OVnl2aTF3WnVMajFIUDRr0gGQAUFVX3lxTE1IOW13ckVBckhYYTIwSWt3QUlHWmFPU2tObGhfNng0MmJLMURUSl9pSWNJdS13LUJWRVhXSF9GRWtWb1pNRTNZS3UwY3FkbzFhT0JOaWVNdjUtN1ExMlpsQXBIWDRVN0gyMlJvbzZiakhIZEpLTWYybDM1NjlCWkdlV1BWX0ZVM2lFOHZJWXdFaw?oc=5",
+   "source": "AeroTime",
+   "published": "2026-12-04T14:29:27+00:00",
+   "count": 6,
+   "sources": [
+    "AeroTime",
+    "Forbes",
+    "Interesting Engineering",
+    "MiGFlug",
+    "The Defense Post",
+    "The Robot Report"
+   ],
+   "score": 5.06
   },
   {
    "title": "LG to unveil bipedal humanoid robot CLOiD at CES 2027",
@@ -365,7 +378,7 @@
     "The Korea Daily",
     "Unite.AI"
    ],
-   "score": 6.32
+   "score": 5.04
   },
   {
    "title": "芙蓉総合リース---三菱地所・TMIPのヒューマノイドロボットによる荷役作業の検証に参画",
@@ -381,23 +394,7 @@
     "株式会社インプレス",
     "株探"
    ],
-   "score": 5.92
-  },
-  {
-   "title": "65-pound-deadlifting humanoid robot heads to US Air Force aircraft inspections",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWkl3RkJ3Y05icDVGTG9RcGZlOHlMN191VnZmTlV1WEMtYlNxaEI1YkpGcnd2V1c3T0RpdVdMMm82Q0hQWVRHOXNMVU1GNmdtRnowYXRBMDBzbEhmNTZmbVlVOFpXOS1pQU8zc0x3ZGhuZ0tHTUtOU2hrdXVqZC1xSS1QY1UxUmtiaV9ZcFM3djd3Rk0yUTlpakpJMG5XcE1UYU00?oc=5",
-   "source": "Interesting Engineering",
-   "published": "2026-12-04T01:12:00+00:00",
-   "count": 6,
-   "sources": [
-    "AI Insider",
-    "Interesting Engineering",
-    "Morningstar",
-    "Robotics & Automation News",
-    "The Robot Report",
-    "marketscreener.com"
-   ],
-   "score": 5.27
+   "score": 4.72
   },
   {
    "title": "造船再生にフィジカルAI 日米連携、川重やJMUも ロボットが熟練工に、中韓を追撃へ",
@@ -413,7 +410,7 @@
     "山陰中央新報デジタル",
     "新潟日報"
    ],
-   "score": 4.44
+   "score": 3.54
   },
   {
    "title": "Chemistry Raises $500 Mn Second Fund to Back Physical AI, Robotics and Drug Discovery",
@@ -429,7 +426,34 @@
     "MLQ.ai",
     "MarketScale"
    ],
-   "score": 4.23
+   "score": 3.37
+  },
+  {
+   "title": "Asylon Wins Multi-Million Dollar Air Force Contract to Bring Agility's Humanoid Robot to Aircraft Inspections",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZVJ4MVlGc3NvbkFsY19DdC1OcUlwRlVJTkN0MEM4OHFwLTVsa21LazFuQmRqOGc5VmNuWm5hbkZWdGI0d21LQnVVNXlPQkZqcEpYbEhxeVREWXhxNXBtMU1BU2VYN1VMY1NxbUtUVUFibk5vdldTNHlHZnMxSmkxZmUybVhPZnE5TllNc3M0UXlORk1NNl9pMHNQWHE1OENsc01CTmhrclk4N2lrem1zSF9ZYnQ3RXdFU0stR01OR1F2bXF6Y3dVMDRWNE1jcy00enlWajE5M0hocHZVMkQ0?oc=5",
+   "source": "AI Insider",
+   "published": "2026-12-04T01:03:53+00:00",
+   "count": 4,
+   "sources": [
+    "AI Insider",
+    "Morningstar",
+    "Robotics & Automation News",
+    "marketscreener.com"
+   ],
+   "score": 2.8
+  },
+  {
+   "title": "China drafts humanoid robot rules to curb emotional bonds",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeXhrYjZwQTA3a2VrMVNtVDBWSzF0Z1lHeDNpTl9yOG9LbThDN3ExUmhxdXZEdzk4Zlk5OXpXYkRqWWZ4ZmJCZFdILWVIREYwUm9SZ2NMUnRFTEdnc0k5T29WN0Rkdno0N3U2ZUZFTHZxcGxrSEJUY1JBNGhLaWZYak55a3F1dzlzR0IyUVZjX2g?oc=5",
+   "source": "bdglobaltimes.com",
+   "published": "2026-12-04T21:32:45+00:00",
+   "count": 3,
+   "sources": [
+    "Around Prague",
+    "Audacy",
+    "bdglobaltimes.com"
+   ],
+   "score": 2.79
   },
   {
    "title": "PIA Automation and Siemens test humanoid robot on live production line",
@@ -443,37 +467,11 @@
     "Yahoo Finance Singapore",
     "citybiz"
    ],
-   "score": 3.38
-  },
-  {
-   "title": "UBTECHを訪問 産業用ヒューマノイドWalker Sシリーズや家庭用の悟空など実機を見学【ロボスタ深圳視察ツアー】",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBOQUxNSGg2S1VXdGhhYVR3Ql93cTNEQnQ3Q19xbW5rTEtSRzBhQUNCQjJRY0ZBc2w2cUozTGZJYTdLRmV2M2p4MHhTblFRY2FmZlZKaVlXa2pZeXgyakJvZ1JMMEs?oc=5",
-   "source": "ロボスタ",
-   "published": "2026-12-04T08:00:03+00:00",
-   "count": 3,
-   "sources": [
-    "Unite.AI",
-    "ロボスタ"
-   ],
-   "score": 2.9
-  },
-  {
-   "title": "進化する中国のロボット実用化 炎に負けない“犬型ロボ” “格闘”や“警察官”も 「軍事転用の懸念」で一部を輸出規制へ",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB1RUUtSW9HdWN5N3ZMbTV3ZU1iT2tYYTlaR29KQ0drTnRzWERCdE1nR05hOW4waS15MGFCQy11OTZoZGVZT2VXWWNmS21kMG9yQ2hfMm15b1dIRjhlQjBUdmVTWDJQcWVYTTd0T2FB?oc=5",
-   "source": "au Webポータル",
-   "published": "2026-12-04T07:03:25+00:00",
-   "count": 3,
-   "sources": [
-    "FNNプライムオンライン",
-    "au Webポータル",
-    "ｄメニューニュース"
-   ],
-   "score": 2.86
+   "score": 2.7
   }
  ],
  "trend": {
   "dates": [
-   "2026-11-05",
    "2026-11-06",
    "2026-11-07",
    "2026-11-08",
@@ -502,14 +500,14 @@
    "2026-12-01",
    "2026-12-02",
    "2026-12-03",
-   "2026-12-04"
+   "2026-12-04",
+   "2026-12-05"
   ],
   "series": [
    {
     "id": "physical_ai_en",
     "label": "Physical AI (EN)",
     "values": [
-     49,
      34,
      7,
      13,
@@ -526,7 +524,7 @@
      52,
      34,
      11,
-     9,
+     10,
      45,
      62,
      63,
@@ -535,17 +533,17 @@
      5,
      11,
      31,
-     54,
+     55,
      42,
-     53,
-     22
+     55,
+     39,
+     2
     ]
    },
    {
     "id": "physical_ai_ja",
     "label": "フィジカルAI",
     "values": [
-     44,
      30,
      3,
      13,
@@ -574,14 +572,14 @@
      41,
      44,
      30,
-     17
+     20,
+     0
     ]
    },
    {
     "id": "embodied_ai",
     "label": "Embodied AI (EN)",
     "values": [
-     7,
      20,
      2,
      6,
@@ -610,14 +608,14 @@
      16,
      10,
      8,
-     1
+     7,
+     0
     ]
    },
    {
     "id": "humanoid_en",
     "label": "Humanoid robot (EN)",
     "values": [
-     43,
      30,
      21,
      15,
@@ -632,7 +630,7 @@
      22,
      45,
      37,
-     17,
+     18,
      7,
      11,
      23,
@@ -643,17 +641,17 @@
      8,
      50,
      60,
-     42,
+     43,
      35,
-     41,
-     28
+     42,
+     57,
+     3
     ]
    },
    {
     "id": "humanoid_ja",
     "label": "ヒューマノイド (JA)",
     "values": [
-     10,
      10,
      4,
      15,
@@ -681,8 +679,9 @@
      31,
      31,
      28,
+     19,
      18,
-     14
+     0
     ]
    }
   ]
@@ -704,7 +703,7 @@
    "name": "GOOGLE LLC",
    "core": "GOOGLE",
    "patents": 275,
-   "news": 17
+   "news": 16
   },
   {
    "name": "HONDA MOTOR CO LTD",
@@ -728,7 +727,7 @@
    "name": "NVIDIA CORP",
    "core": "NVIDIA",
    "patents": 213,
-   "news": 108
+   "news": 106
   },
   {
    "name": "QUALCOMM INC",
