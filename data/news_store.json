@@ -169116,7 +169116,770 @@
    "topics": [
     "humanoid_ja"
    ]
+  },
+  "9b086317c8cf0dba": {
+   "id": "9b086317c8cf0dba",
+   "title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9wVjdTN211V3lYOW5ZRHA5M2NLNXhqRXVleVNtNzB1M1ViRGZ4eVJWQ25RX1cwQkJiaURWRzEzSllFUUJRdkhYTVpoTWpvWHBO?oc=5",
+   "source": "alphaXiv",
+   "published": "2026-12-02T08:00:00+00:00",
+   "topics": [
+    "physical_ai_en"
+   ]
+  },
+  "94a9b258cae85e95": {
+   "id": "94a9b258cae85e95",
+   "title": "Jensen Huang Says ‘Physical AI Has Arrived.’ These Are the Top 10 Robotics and Physical AI Stocks Already Making Money From It.",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPNURtWEFjaUY2dF81LU9KQVpOYVdXRURZQlZpZ0FMbC13eE5DNmZiUVIwN1l3T0ZvaTVwNnV4NExNTTl5S1dUdzZmWjFfUnQtNTlleE5hM2xGdlpOeFZoVHZzbm9weV9oVTVDNmxYTXhSR21MUmsyc3BaTmg0NDV6YUNJWmxkbkpKYmI1cU1PdXAxSFh6YzlyLUlVR3RIc3FJX2kwRVhwNklQS2NsN2RfdVFhN0JwOWY2WElIT0NlS3VsemxyVVhjSjVNZzA4Zm5VU2VOTF93cTVONFlaUUNWSVlMQ09iM0Rla2ROcVc5ZkpRM0dRZlZoZVZ2bw?oc=5",
+   "source": "Barchart.com",
+   "published": "2026-12-06T16:48:16+00:00",
+   "topics": [
+    "physical_ai_en"
+   ]
+  },
+  "c197d3cb126accae": {
+   "id": "c197d3cb126accae",
+   "title": "Robots Need Touch: New Insights On Physical AI",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeFc2a1dSMXp2ZXc3WU10MTlVRW1sZGYxSS14dHNTaGtXdjBqLV9tV1kyY05DWFgza0hZdmVoNERzNEMtX19jd21RcGxZNDkxT0JPSnVNYW9Db2lDYk55NVFFdnFPYllZcC1ZWmZ3NjRzSDRGa1FWUWpjRm41UW82aThrMjJmS0xQMnZST2NCeDhmSFhHdmFkUXNOM1B1dw?oc=5",
+   "source": "Forbes",
+   "published": "2026-12-06T14:38:52+00:00",
+   "topics": [
+    "physical_ai_en"
+   ]
+  },
+  "6707cc869d85085b": {
+   "id": "6707cc869d85085b",
+   "title": "Webcast: Robot Brains: Physical AI and the Next Phase of Robotics",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaVNmckdOSFRkenhqbjljdE11R3lzSVpqc1piWHZhR2d2YXVzdTBDa05ldk94VEN4QWpIMnVRRHNicEQydUpJR1d5RldVcUluNUYwM3RURjAzQXF4bVhSS1ROTFplczhtdWRTT285SXM1Ul9zVTJxT1B5THN3R2ZkQVduY1BwUE9CTDQwRWlXOWZEdkhkaWVWR3RLSmFUUjZQSWpKQk9JMDNGWDh3ZVQ4ZS1NeU5FczhjbUNjLTNYekU?oc=5",
+   "source": "ETF Trends",
+   "published": "2026-12-06T20:00:48+00:00",
+   "topics": [
+    "physical_ai_en"
+   ]
+  },
+  "36e714694bbfa096": {
+   "id": "36e714694bbfa096",
+   "title": "Bridging the Digital and Physical: How Avnet is Supporting the Era of Physical AI",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUUcwRzRZT0phOUtWclN0eW5zNW83T25odm5BNnlOYldTOGZ2ZkhKTTBKbzgxQWtwSmpWQk9lM2p6RkRBbU1leWQ5cGdKNWhQX0hkNmF0ai0yZUxKX18ydndaQTNGc2ZsUXAtYUlocWdrOHNZbnlmTjNTaWtKcXVNMWxDZmQtY3VzSEhJaGt2dHFxTmxCRE12aTVMR1dOQ2dTV05ITTQ4WEU?oc=5",
+   "source": "EE Times Asia",
+   "published": "2026-12-06T23:03:02+00:00",
+   "topics": [
+    "physical_ai_en"
+   ]
+  },
+  "cf696d769f6adf38": {
+   "id": "cf696d769f6adf38",
+   "title": "Fight Against AI in Oakland Goes Beyond Data Centers",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdWdPX0pRMDJQNjBlNld4U0E4dGkyZVEzOC0xLXhlQzFOQUpPYngzWTM3TzRuc2xQbVVrNzRJQzZNamp5VXZsUWpEa1p1d3VkX0VEOE1MR3J0Uy1tQzlncnJwSy1qeWpSbFoxa0toc2wyM0NJUml4TGZSMVdiUGlvVEpBOTRlVXFuTW5RTWRGOEU?oc=5",
+   "source": "KQED",
+   "published": "2026-12-06T15:00:00+00:00",
+   "topics": [
+    "physical_ai_en"
+   ]
+  },
+  "dfb917bc71694a66": {
+   "id": "dfb917bc71694a66",
+   "title": "The new jobs AI is creating: From agent orchestrators to token economists",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1GcnItR1dTM3A0U0RFeFJHUGtFWXNhbGVraExtelpRV0x6V05relUxRGw0Y2FqY0dwSmtPbXlaVWtBTG9IcXRLWDRCOWo4My1vRWZrdEVJelJRb3JkeTR4WHBabm9tODg?oc=5",
+   "source": "CTech",
+   "published": "2026-12-06T16:18:00+00:00",
+   "topics": [
+    "physical_ai_en"
+   ]
+  },
+  "6bcf3c4523a517c5": {
+   "id": "6bcf3c4523a517c5",
+   "title": "AWS re:Invent 2026 Opens: Physical AI Moves Beyond Chatbots into Factories, Delivery and Broadcasting",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9SeFYyanJLQm9sWC0tR2Q1N056WXF3aWdTa2ZKRGRVclpUbWoteEdFRnc2M1p3THNnQjVfT1daTDVqM0g3UzllWnJRQ0dWT1kxYl9CYmpabHVTcHFuMFFvMWxPSXJEMEdYRGw4eThQSDZ5QlpvQnc?oc=5",
+   "source": "BigGo Finance",
+   "published": "2026-12-05T23:55:00+00:00",
+   "topics": [
+    "physical_ai_en"
+   ]
+  },
+  "804ae22a539f1f2a": {
+   "id": "804ae22a539f1f2a",
+   "title": "INTERVIEW Taiwan has opportunity to lead in physical AI: Researcher",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1KQ2drXzk3WHMwbFNSekNtT2U2NXNaTnlGT3gxSUtRd29QUFFDSzEwZGNaMXotZGRHYk50cXhKcFpicTZxQUFCZFVhSnZ6TW1hUE1IdTg5Yw?oc=5",
+   "source": "Focus Taiwan",
+   "published": "2026-12-05T06:52:00+00:00",
+   "topics": [
+    "physical_ai_en"
+   ]
+  },
+  "d60effb9816dcc19": {
+   "id": "d60effb9816dcc19",
+   "title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbFFWUGtjeUl0OThWRDdIQm4zZUpKTkZTQWZwOVJreGFJenlWWEhObnlaQ09HWmxGSC1NaWZVYzU2QnY4bnVQeGJmSXNENWlzQ2taNThzSXl1RC15RVZDTjdpeHRqVWh3Tk5kRnBPZzFHYnA5OUxlY3gya3ktU3FyOVNSX2EyZDVQOW4tQmZOQWhWQ3pRTDNaY1NMQzhoVV9Za3RGVlQzdm9hUGZxcEd4TDFnRzZESTM3?oc=5",
+   "source": "TechCrunch",
+   "published": "2026-12-06T17:05:00+00:00",
+   "topics": [
+    "physical_ai_en"
+   ]
+  },
+  "674022690c4e7909": {
+   "id": "674022690c4e7909",
+   "title": "SKAI Joins Deloitte's Physical AI Ecosystem, Uses Synthetic Data to Overcome Industrialization Bottleneck",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9pbENJQ0k1dmtFZEw0U3JBOF8tanZ3eHY5QjIwem01NUFKSlNWQ3otRXJQemdSODd5Sm9fRnRfU29mVWhmS2NqYXJpYlNRdnVrNy1sRUNnX0lWRURSdGktQk4yWHg?oc=5",
+   "source": "아시아경제",
+   "published": "2026-12-06T23:54:40+00:00",
+   "topics": [
+    "physical_ai_en"
+   ]
+  },
+  "b3786b8fef11106c": {
+   "id": "b3786b8fef11106c",
+   "title": "PathinAI Announces US Expansion for AI Silicon Platform",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdWRaejJMMnBoQnljUFBfUkRyMlhuWU5wdnJmRzNndVUwSUJ5V3ZJNVkxNk9tNWRndFA0YXg5Y1VfT3BoT1ZybkZlUUlzbjFEdGRHV3NhN3YxamVwTG9vTTIzZ1BuVEQ4cC1jRjZSZlNDRkRXdkRMV1dsdXYxV0x4c0VZQ2tkeVhNUWpwWkxLdXZtLWpYbmwxN2FxaU00MjFuMU9GeUtuMmZrWGtkUWNXRlVHSXo?oc=5",
+   "source": "StreetInsider",
+   "published": "2026-12-06T21:00:13+00:00",
+   "topics": [
+    "physical_ai_en"
+   ]
+  },
+  "488d1ab9183bc74d": {
+   "id": "488d1ab9183bc74d",
+   "title": "Jungwon Ensys Adds Co-CEO Kim Tae-kwon to Expand Into Physical AI",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1qWnNpYWNfUnpyNlM2MHB2ZzktcEJ3OXJVYm9OeHFQMjdYZ19VXzJndXVvVWVNdlhjVDFuSnhvakd2eFpsakFxMHdJYWVXa21wVTdEeUVobzU?oc=5",
+   "source": "파이낸셜뉴스",
+   "published": "2026-12-06T23:33:01+00:00",
+   "topics": [
+    "physical_ai_en"
+   ]
+  },
+  "9fe2ddf939f6c7db": {
+   "id": "9fe2ddf939f6c7db",
+   "title": "Industry Insights: This Y Combinator Startup is Bringing Physical AI to Manufacturing",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPemdWVWExOHEtUzdCZjhuTzRrWUhIVS04d091cEt3Q3YtQnVvUXRUbmJsR0RzWnhXeTlXc2pmQzItVE5qMDAtYVdYN2lRZlR4YVdZQThmUlVITUJfbHFUTFloS0czUEZ4UXcyOFRkRHN1Ulg4M0g5dkhsdy1MZHBhT2l0VTJ2QllPSzRyZ3FQZHA?oc=5",
+   "source": "A3 Association for Advancing Automation",
+   "published": "2026-11-20T14:43:12+00:00",
+   "topics": [
+    "physical_ai_en"
+   ]
+  },
+  "9f8be3db92e4af73": {
+   "id": "9f8be3db92e4af73",
+   "title": "SafeWorld and Nvidia Collaborate on Robot Safety Testing and Benchmarking",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQT08tTkN4dF9KbkpMekJSVTl6VHEzZmZUaVM0ZTFlNXM5dW82Y1UweDhiMlJPZXZ5YUhCc2Z1VUZYWXlxb0JNV0pOZ3RpRW80bExfMzBva2pHazRXZ2EyZ2FUZXBWZFVPRlEyVkdwdWl3TnhCYzF2NE82WHhHcnZlZlNPSm51WkwtbnY0ZDl6UXVQLXN6UW53ZkhaVFNEcFZkcm92MGk5TkNTTmJkRk9jRQ?oc=5",
+   "source": "AI Insider",
+   "published": "2026-12-05T15:57:45+00:00",
+   "topics": [
+    "physical_ai_en"
+   ]
+  },
+  "3838074b1a15930e": {
+   "id": "3838074b1a15930e",
+   "title": "How to Tap Tacit Knowledge in the Physical AI Era",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWFl3OXBmdkMxNWM0YXBhQjIxX3JmSXNMemVOVVBXM2tBekRfTmhUSlVrQ1EtYXFid19VZ1paU3dBTHc0T0ZDWUUwUXhPNVBPMHRwbElBbUZfaXpFRS11NTVHck1vQ0lsUFllS0RwdGgwVVNyRXllMnEtQnZiYmNMcTRCeDFHN2x4SGhWZWlPSm5uNGs?oc=5",
+   "source": "Seoul Economic Daily",
+   "published": "2026-12-06T09:01:31+00:00",
+   "topics": [
+    "physical_ai_en"
+   ]
+  },
+  "0bdf90cc08184dd0": {
+   "id": "0bdf90cc08184dd0",
+   "title": "Physical AI Safety: Manufacturing Risks for CIOs",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5pQS1leXVJazZqQUttaVpLVWFLNV9Eb3dHOWJ2OUFyclBsTjBYS3ZVYzFUVkhMOGhtLWVhN3BYQ043a09JdlIycDFwNXVEb0VBRG1EelgxNEViQnNBSGNOeWxRRVNSYl8tOXl1UVhtMzNWb3c?oc=5",
+   "source": "Gartner",
+   "published": "2026-12-02T12:31:16+00:00",
+   "topics": [
+    "physical_ai_en"
+   ]
+  },
+  "a61d76a2aa8fa1c6": {
+   "id": "a61d76a2aa8fa1c6",
+   "title": "Accelerating Physical AI Innovation and Adoption across the UK: techUK's new industry brief - Wired-Gov",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQUURvUFVic002ek1rb1FVdWVVN2ExVzU3eDZjVEVwOG91ZUpUcG1Sb1ZCZXRGRTN5N0VKdkp1QUJHc0lrQS1lMzZ2RFVmX0M1TlROczh6emJlMlVPYlgtbGgtVUJOalFSUTJoNlZ6MHdrRTBWZ2VnS1Ytb0c0QkwzRGFncDZOMG9QcGkzVDBBTURUZ0I1MFdxaDdma0xXcjJVMlJCT2J3cUN5WlJHXzk1LXNGTnU2aG8wT0hyRFZCX2hWTUZfX0VzeXpBUXV0LUJpU2htVTdzVlE1Y2FHRzdWUlU4c2Z6QVBUNS10Wg?oc=5",
+   "source": "Wired-Gov",
+   "published": "2026-12-03T15:29:45+00:00",
+   "topics": [
+    "physical_ai_en"
+   ]
+  },
+  "a39cdade6626328b": {
+   "id": "a39cdade6626328b",
+   "title": "Seoul Mayor Oh Se-hoon Inspects UAM and Robotics Sites in Shenzhen, Unveils Plan for Suseo Physical AI Complex",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9XVUJVQXBYTnFva3NpM2dqREp0VkxGc1JKNE5HcWVKeXpQXzlpeG45WTBTLVBfWUZGRnhfNzFNRjJJRzJkb1Z1TlhuNnFfSHR5V1NQTFNWSjROYWx6SXg3clM3UVA4V1NrWG92Q2dCYkdfQWNkOFE?oc=5",
+   "source": "BigGo Finance",
+   "published": "2026-12-06T03:35:00+00:00",
+   "topics": [
+    "physical_ai_en"
+   ]
+  },
+  "9b48da09e95ec169": {
+   "id": "9b48da09e95ec169",
+   "title": "Tired of AI whiplash? Buy these 4 ‘chokepoint’ stocks instead, according to one fund manager.",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQanZ3NTJFSFJwMnA1UkxTVWF3ckV4MVd0LVhhU3VpWF9xQ0xZcmlULXgzMDU0dXN2S29qVm5IS0JUZWY0b1BKUEl3S29qTVEydHNRLVdWUGpCaGQ0WTMxZWd5Um9HYXUzQU4wT08tRE1lb0JPNWt4WkgwRnoyV2JNamx5Y2JBRzM1MExHN05MUHRERzdEMUJ3V1hlX2ZySnlWNkJidEY1dGNsZW8xc3ZOdDJiMUZSaWw3RDlEZ1hDNmhoSHk4XzRsQVlFcw?oc=5",
+   "source": "MarketWatch",
+   "published": "2026-12-05T13:31:00+00:00",
+   "topics": [
+    "physical_ai_en"
+   ]
+  },
+  "54c982d80bd0c7f4": {
+   "id": "54c982d80bd0c7f4",
+   "title": "ロボティクス開発の3要件とは、AMDはフィジカルAIにオープンな開発基盤で対応（MONOist）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE43dDVJMjdVeXMyV01qUVhic2FqMXFYblBsLVBvZVFaSVI2Y3BHRkd0c1VtSnBhNXFGY0RkWlRiTG1rTlBQZkdKcF9YLXJnNTJ2NVVqUU0taThVZkZIcWY3YkVZTzJjS1BMLW5aRi1wOUQxWlhnREFDSkZsdFY0VTQ?oc=5",
+   "source": "Yahoo!ニュース",
+   "published": "2026-12-06T22:09:53+00:00",
+   "topics": [
+    "physical_ai_ja"
+   ]
+  },
+  "3d043e6fb636aa1c": {
+   "id": "3d043e6fb636aa1c",
+   "title": "STAMP適用の先にあるフィジカルAI／AIスマホの発熱問題を解決",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBEV3RYX3RnNGhEM1l6WEdhUnJYamlELTdsZ2FRS005QnpVYm54TDRUQkxTQ3lzWDNnTjNxZVpvcldYd25iNlZNeTNiTlB0S1ZEc2lyV3RURHFpQ1FJekVzRDFQLUlhYU80a21Tb1Vraw?oc=5",
+   "source": "MONOist",
+   "published": "2026-12-07T01:30:00+00:00",
+   "topics": [
+    "physical_ai_ja"
+   ]
+  },
+  "806e23b574b3dc51": {
+   "id": "806e23b574b3dc51",
+   "title": "フィジカルAI元年！ おとにち月曜 IT・DXサラリ・ハット課（7）",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBHdk1NU0x3YVhfNU0xUFcteEZXOVNIQWVWNk43dUsya1dfS2JPVnJmMlIzZHF2U19KSjU0NmtsbkEzek8wWU55bg?oc=5",
+   "source": "日刊薬業",
+   "published": "2026-12-06T19:59:00+00:00",
+   "topics": [
+    "physical_ai_ja"
+   ]
+  },
+  "4cb679fed46dac6a": {
+   "id": "4cb679fed46dac6a",
+   "title": "富士フ、フィジカルＡＩ向けセンシング材料開拓",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE85M1dpVTU5Z3F2N2pvMUVUYTlVc1pobjV5UTRvcW15WS1md2NTbUk4TmRvUGxBeXJlUldhNlUxUkV2YmZITVd1OHUtOVEzbDMzMDZZ?oc=5",
+   "source": "化学工業日報 電子版",
+   "published": "2026-12-06T20:02:22+00:00",
+   "topics": [
+    "physical_ai_ja"
+   ]
+  },
+  "de9300af99e37580": {
+   "id": "de9300af99e37580",
+   "title": "インタビュー／ブラックベリーCEOのジョン・ジアマッテオ氏 フィジカルAIに狙い",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5UQ1A3STdPX3F3TkhLLVEtNWtyQ3FJZnFNblpORGdWNjhXY1dVZVM0V1hxdjROMWhkWHB3SmVSeGFUM2c0Nm40NU1SejhSS0Z3YUxSbnJfME4?oc=5",
+   "source": "日刊工業新聞",
+   "published": "2026-12-06T20:00:00+00:00",
+   "topics": [
+    "physical_ai_ja"
+   ]
+  },
+  "f109ed802e0ed99d": {
+   "id": "f109ed802e0ed99d",
+   "title": "現場を知る三菱電機が描く、フィジカルAI“実装”最前線",
+   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE12THJrUDY3M1ZiZWY4NGFHbnhZNTZ3QUVlZHppczN0bEIxbEpKa19OOTdYRHdBNGpraHNINFBWNXdjVGhm?oc=5",
+   "source": "NewsTV",
+   "published": "2026-12-07T01:26:48+00:00",
+   "topics": [
+    "physical_ai_ja"
+   ]
+  },
+  "6c2867c0da3711da": {
+   "id": "6c2867c0da3711da",
+   "title": "｢深夜の山手線｣にドローン､JR東の線路保守最前線 西武は｢変電所にフィジカルAI｣の実証実験 3ページ目 | ビジネス",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ERFUzRXhpbXhQNXo1Y3dpTVQ5dlEycWN4OVpaRHBFVGllZzcxV0N2dVVvUWE1dVNCd3R1MHpKUzRSR2ZOM3R2OXFlUkxSUGpEbXNBczRMaFRqTTQ?oc=5",
+   "source": "東洋経済オンライン",
+   "published": "2026-12-06T19:30:00+00:00",
+   "topics": [
+    "physical_ai_ja"
+   ]
+  },
+  "1b87c2c320fe91e7": {
+   "id": "1b87c2c320fe91e7",
+   "title": "一関高専が「AI教育研究センター」立ち上げへ 2027年度 「フィジカルAI」など研究や教育活動を強化",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE82MHlhalJtOE1yY3Q4MERMV2JUcUNtYlJJM1Vhb0tfLThJYjFsWlV2R1BsaWR0dl9Bc2xGNnRMQlBmLW5TYVdCT0FwS1g4bnlVY01vWEp2bWQ2MkZXS3BSdg?oc=5",
+   "source": "岩手日報",
+   "published": "2026-12-07T00:40:00+00:00",
+   "topics": [
+    "physical_ai_ja"
+   ]
+  },
+  "a26ae0c6efdfb70a": {
+   "id": "a26ae0c6efdfb70a",
+   "title": "インタビュー「フィジカルAIに防衛テックは日本企業のチャンス」アニス・ウッザマン ペガサス・テック・ベンチャーズ創業者兼CEO",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBObEx1MWcxNnJrVmJyQkxUU1kwNWRoMHBqMjAzN2JVcDFpV1JvUWpQYlhCdEFqQ1I5NG1tM1lMX0VMLVZXQ2pvS1EwRFgxUGZqNmhTXzRZNFI1bEVuTVF5cmRXblNhSFlmcVVtR3dTeGl4U1dWbXRHMUhYM0RfREk?oc=5",
+   "source": "週刊エコノミスト Online",
+   "published": "2026-12-06T20:59:51+00:00",
+   "topics": [
+    "physical_ai_ja"
+   ]
+  },
+  "6b7d8ec56142ba1a": {
+   "id": "6b7d8ec56142ba1a",
+   "title": "「1家に1台ロボット」は3年後に来るか？ファッション界に進出したフィジカルAI（中山智） - エキスパート",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMHQtdG9zc3NVRUx1SE9pQTJ6YjdRd1V0dXVVTVR6ajVDbXR0NThhU2hFVU82Y3lwcjJfYnloZnJmcU42N3ZyN0ZKMUJ3X0wxODA1Njhzdy1Ic2RQbzlUZFV0WDFsektmTFVTTkxOWl9lQVRhX2VEX0REWTNPeElPWDNraEZsX1ha?oc=5",
+   "source": "Yahoo!ニュース",
+   "published": "2026-12-07T01:53:23+00:00",
+   "topics": [
+    "humanoid_ja",
+    "physical_ai_ja"
+   ]
+  },
+  "6a45dcf1fe58b8b1": {
+   "id": "6a45dcf1fe58b8b1",
+   "title": "｢深夜の山手線｣にドローン､JR東の線路保守最前線 西武は｢変電所にフィジカルAI｣の実証実験 5ページ目 | ビジネス",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBPZklnNHJHTDRqcVU1WjNVRjJ6b3g3NUJCSTJpbGsyRkI3SmJNbjZ6ZGdselo3Z04tZGwzT1NCeVN6RFR1aGgxc0dtdVlfMkdUdFo4dzBKWm92Qlk?oc=5",
+   "source": "東洋経済オンライン",
+   "published": "2026-12-06T19:30:00+00:00",
+   "topics": [
+    "physical_ai_ja"
+   ]
+  },
+  "c04c10d6438499bb": {
+   "id": "c04c10d6438499bb",
+   "title": "「深夜の山手線」にドローン、JR東の線路保守最前線 西武は「変電所にフィジカルAI」の実証実験（東洋経済オンライン）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA4RXVwNFJfa2NJNVdKOFJaSTNrSkxHdl9jaTI5eWlsY25YVVJ0QklRN2VRUEN6UTNNTFI3X05pTzVWNGRxSVFTYlVoTEFCc25CSmVOVUhoeHIyaExJMTJQVm1BUzZCZHVmVHNGX0FwX0lRX2lwRTZ4STVYQWt4cDA?oc=5",
+   "source": "Yahoo!ニュース",
+   "published": "2026-12-06T19:34:27+00:00",
+   "topics": [
+    "physical_ai_ja"
+   ]
+  },
+  "8da9bc6bcacccc69": {
+   "id": "8da9bc6bcacccc69",
+   "title": "｢深夜の山手線｣にドローン､JR東の線路保守最前線 西武は｢変電所にフィジカルAI｣の実証実験 4ページ目 | ビジネス",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TbFEzbjh2Mno0OGhsMVpHY0g5eW1kMHhndUV4VGVpSkthdGZCbmVGUmppNXdqejFER3F4dGVKZXhsQ2NaMG9CQlNoT2VacTdyMmh6SDNodjU5cTA?oc=5",
+   "source": "東洋経済オンライン",
+   "published": "2026-12-06T19:30:00+00:00",
+   "topics": [
+    "physical_ai_ja"
+   ]
+  },
+  "cde73313cd251e75": {
+   "id": "cde73313cd251e75",
+   "title": "｢深夜の山手線｣にドローン､JR東の線路保守最前線 西武は｢変電所にフィジカルAI｣の実証実験 2ページ目 | ビジネス",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9iY0lVRmxrdDFtTkFiZjV6MTlWMW9PNlNldGpaZC1RNENpYVhWbGV6MHR6RmNBYzBOOWphNGFBZFlrMnlJNFlsRkFUSXluNjR6SS0zSGVVTm9vVmM?oc=5",
+   "source": "東洋経済オンライン",
+   "published": "2026-12-06T19:30:00+00:00",
+   "topics": [
+    "physical_ai_ja"
+   ]
+  },
+  "9bab4cf8078faf72": {
+   "id": "9bab4cf8078faf72",
+   "title": "フィジカルAI企業の前提が崩れ始めた｜Trans-N",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1xckR0Z0VVcC0zWW1EQkt6N3JkQW9BbHZHWWZSdnBGMnhxQ2czMnh6SDBZVTBHUDFvSWxhVjFUWkVUSHYtdFlvbHZ4N0dSZi03RjAwZFR3?oc=5",
+   "source": "note",
+   "published": "2026-12-06T04:11:42+00:00",
+   "topics": [
+    "physical_ai_ja"
+   ]
+  },
+  "e5b42c9575d5b4e9": {
+   "id": "e5b42c9575d5b4e9",
+   "title": "AWS re:Invent 2026 におけるフィジカル AI | Amazon Web Services ブログ",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9RWndjQ0hIYXJxcFY5eDJyelpScmpqS0lGNW5WaC14bTBtR0lhVXVYS2pvZzdRY1NvcEdBdmxrbHp1bWVJMjAyRkhHLWM1M3ZuQkFiaDhaYW5YbS1QdVhZTGN1bU43NDIwb2I5WVRSTVMwbE0tR0NKTXBn?oc=5",
+   "source": "Amazon Web Services (AWS)",
+   "published": "2026-12-01T05:31:07+00:00",
+   "topics": [
+    "physical_ai_ja"
+   ]
+  },
+  "3c1da28f22748a27": {
+   "id": "3c1da28f22748a27",
+   "title": "「トング仮説」は本当か、フィジカルAIに最適なロボットハンド考察",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZXduZjZjSXNxcUtkYlNkb1JEaEgxUDBOZzB4R24xUmI1cEM4b2liQzNPNGxPNWE1VGlKNk8xY0gxRGNrOFhKdUpOVFB5eU9oMVk5RHdaSFgxMXZVNXNIaVA2MWdTbG0wY1pFN2l4b3VVYUNYOTlVQ1d1cXBmRm5JWGVGWm8?oc=5",
+   "source": "日経クロステック",
+   "published": "2026-12-05T20:03:32+00:00",
+   "topics": [
+    "physical_ai_ja"
+   ]
+  },
+  "1dca5b19afaa446e": {
+   "id": "1dca5b19afaa446e",
+   "title": "身体と脳から、未来社会をデザインする 慶應SDM公開講座で新任2教授が語った フィジカルAIとウェルビーイングの現在地",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE00bFdMSEZudW81SjY1ZWNmMU96ZXJnVXZ4T3BuZzBqcGpWNEt2b2ZWUUFaZHNGZmNKYmFncWFxaWE0LXJXaF81SllVbHdyUQ?oc=5",
+   "source": "finders.me",
+   "published": "2026-12-06T23:15:27+00:00",
+   "topics": [
+    "physical_ai_ja"
+   ]
+  },
+  "312f941835c37208": {
+   "id": "312f941835c37208",
+   "title": "ソウル市長、深圳でUAM・ロボット現場視察…水西のフィジカルAI団地構想を公開",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBQTmpBWXpaT0NZam1DbEdRdXpPd2xlZ1l0dEtZMFBRZ3lQOHJXdkNkNFdHSDVScHVJV0NjTzV6YWV0SlRad1M4TmsyclNlVk1LRDF2LTVMWUM0eEZESnAwXzlJbjN3U0FSdWE0QWRVVWtERHZ4?oc=5",
+   "source": "BigGo ファイナンス",
+   "published": "2026-12-06T03:35:00+00:00",
+   "topics": [
+    "humanoid_ja",
+    "physical_ai_ja"
+   ]
+  },
+  "db7e7610f3ca6de0": {
+   "id": "db7e7610f3ca6de0",
+   "title": "売上2倍なのに株価は最高値から4割急落？ NVIDIAの激動の1年を日本のビジネスパーソン向けにわかりやすく解説：さっつーのビジネス解説｜【第二ブログ】経営者が読むNVIDIAのフィジカルAI / ADAS業界日報 by 今泉大輔",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1pZEhEd1pQeHFMcHM3eHdqeEFvVG93d1ZpbDRUQm1VckpGRWdtY005LXQ5ZExqdWN0eGo0SERvYkV3MElXcGtrdWN3WVQta2NZNmRzWWhZVlFDU1FqYWc?oc=5",
+   "source": "note",
+   "published": "2026-12-06T20:51:00+00:00",
+   "topics": [
+    "physical_ai_ja"
+   ]
+  },
+  "57c9b41afc8b2e33": {
+   "id": "57c9b41afc8b2e33",
+   "title": "「日本はフィジカルAIで世界に勝てる」 - ドーナッツロボティクスが示した、現場導入とAIチップの両輪 | TECH+（テックプラス）",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9vb2RWQnNxZXJzenZNZnktcUJiRlNtZXRtdnBObFJ1MFFiYi04TU9YMmxHU0RTR2E3cFYweWtWVnFKZlROODdFR015WW9VSF9tbEcxR2xrdUs5cmRNRlRiSW80MF9xVGQt?oc=5",
+   "source": "マイナビニュース",
+   "published": "2026-12-04T00:00:00+00:00",
+   "topics": [
+    "physical_ai_ja"
+   ]
+  },
+  "6e949f8a0fd58097": {
+   "id": "6e949f8a0fd58097",
+   "title": "【最前線】人手不足の救世主になるか？フィジカルAIとロボット社会の未来を体感 西日本最大のロボット展（読売テレビ）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBJLVMyaFF6RFdtcjFCT2Z3ZGkySWx1TkQ5aEJXaHVmdGFleDRSYm1rUGhveG5PNUhpWTV0TjYwbUN3TVkzMnlKcXFLY0ktRGkyYVlobkJGTWRVXzZjaVNJOGtwVlliNG9yQTlvbjU3cUFGcWg0VjBiZnYzLVBSc00?oc=5",
+   "source": "Yahoo!ニュース",
+   "published": "2026-12-02T09:39:00+00:00",
+   "topics": [
+    "physical_ai_ja"
+   ]
+  },
+  "5f6a0ca6d6273b51": {
+   "id": "5f6a0ca6d6273b51",
+   "title": "ドローンを人手不足の解消に、インフラ点検から宅配まで KDDIスマートドローンが描く「空のフィジカルAI」（ケータイ Watch）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9DUHZlRGotOVVhZjV1a0t0bm5xTHE0UVUwRk1PYVY5ZUpEZDNkdkpfRVNHUXpIYUhTSnotcXVfR2d1aGdoeTlSeVp2bzVjV1o0RXEyQnJHaDlNRkkzcHE1aGZwdnpQb2RES1FrTjJDakhzYkRjOUU2UW12c0VJYms?oc=5",
+   "source": "Yahoo!ニュース",
+   "published": "2026-12-03T15:30:00+00:00",
+   "topics": [
+    "physical_ai_ja"
+   ]
+  },
+  "e01883fe5ab38702": {
+   "id": "e01883fe5ab38702",
+   "title": "ロボットに天文学的な投資が殺到する「ゴールドラッシュ」…VC、ビッグテック、AI企業も続々参戦",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVTc4RGl5TzZvU2RvRWNjMG5sQ1dVenFLdVdmME11MjVERWRVaGtLMUJHSTBaRzllc1ZhUXIzQXlpMlNPWHF3cVA4R193bTBKS1NJOUkwS0VqQWFTanVXcmVKUVd1VzZhdldrZ2RRWFdfcEhHQjMzUHJ2bkUzMnk4QkpqMm95QlBEdVNzU2QxYw?oc=5",
+   "source": "Business Insider Japan",
+   "published": "2026-12-05T23:30:00+00:00",
+   "topics": [
+    "physical_ai_ja"
+   ]
+  },
+  "04a62b793cb1cd7f": {
+   "id": "04a62b793cb1cd7f",
+   "title": "来年のコンシューマー・エレクトロニクス・ショー（CES）、最大の焦点は…フィジカルAIと完全自動運転の競争",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE00VzdMbUhXN05NbVQwQXRjTkZoYkJPWTZabWc4NEtScFdpMHZtdWU4QThRVi1sT0poMG0xUk5hbnJLOWdzQlYzeHo1TGlDS091b0xB?oc=5",
+   "source": "매일경제",
+   "published": "2026-12-04T08:44:42+00:00",
+   "topics": [
+    "humanoid_ja",
+    "physical_ai_ja"
+   ]
+  },
+  "4bb8c9c0089ab976": {
+   "id": "4bb8c9c0089ab976",
+   "title": "Automotive industry sees embodied AI as growth opportunity",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYlZVV2pVVnJNd3B0UXQ3SkVlaC16UlV3WE1zbldrQzZubDNpUVh5a1QzM1NSM1dJaGdYS0tUSTc5Y05yZDJNem5XVUpkcVV2bmhsbGdLaVpMaENwMEZHRmxUNHVabTFLeGRsYXlxSmRFVkE5ek44NUNERGFobS1xNkVn?oc=5",
+   "source": "China Daily Global Edition",
+   "published": "2026-12-07T01:39:03+00:00",
+   "topics": [
+    "embodied_ai"
+   ]
+  },
+  "f79ace676982effd": {
+   "id": "f79ace676982effd",
+   "title": "Giving AI models bodies: Chinese firms recruit talent for embodied intelligence",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE95cWZ3SjRPNHd6SEk4Y3BHMXZNWmU4NVBDSGprdXVfTktWYWFsZ1ZicFBTbTlKVVhrdWpwYnJKWjFhbUxDLVVBa211NS1uMTMxSVNMWHNVb0tRSXJnVHJJRFh3?oc=5",
+   "source": "Global Times",
+   "published": "2026-12-06T12:39:00+00:00",
+   "topics": [
+    "embodied_ai"
+   ]
+  },
+  "d90104194aadac38": {
+   "id": "d90104194aadac38",
+   "title": "Galbot becomes first embodied-AI firm in exclusive ITTF partnership",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5Td1h3Wk1fV1l6MzhQVzQ1blE0akdXSUg0VVpoMVNGMzVQZGdHTWx0eGpab0I2T0ZEaXFCVjM5YVZRR3QxbXRJZjdheU10NWs?oc=5",
+   "source": "懂球帝",
+   "published": "2026-12-03T11:37:00+00:00",
+   "topics": [
+    "embodied_ai"
+   ]
+  },
+  "eb5a34a2d64066f7": {
+   "id": "eb5a34a2d64066f7",
+   "title": "Elon Musk’s robot army would be his most ambitious plan yet. And maybe his biggest mistake",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9rbURtNE1fQVNjWFl6YV9jYlo2eUljMnJlcXM0QlVyTGt6bW51dENva3ZFWHpfSlUzQzkxWGpubkVBalFvQ2doanlvdFdwdlZmMmkzb2FYNi10YTh5YW5pNnZZa3RkZTBiR0FFRlJ1anZYRC0wQ21QTXpJMzY?oc=5",
+   "source": "CNN",
+   "published": "2026-12-06T11:00:16+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "c2af47dfe547f8f3": {
+   "id": "c2af47dfe547f8f3",
+   "title": "Xpeng’s Iron Humanoid Robot Will Cost More Than $44,000",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ldmUzQTVfcy1IRDQ4aE1iY21mMGQ5UHZyYnZsRTlTQzVVc1Z0cmxzWkxXMUttX2pGN0w4T0Fqb2d0aDJjaU9ZUHRSUExGaVl1MXl2LXZkMnZfTXFTajkyeG9rUQ?oc=5",
+   "source": "www.trendingtopics.eu",
+   "published": "2026-12-06T11:55:02+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "c74ff0097ca2f187": {
+   "id": "c74ff0097ca2f187",
+   "title": "Humanoid Robot Hands — Samsung’s CES 2027 Breakthrough Revealed",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZlluQXJSQzJyTVl5aHE3VG9HeUxNckl0UFRxOWtXa2N6a1g1RXVkVTlQNW8zUlRWaWkzYnJzVUlNckNMaWFSMGZFMnJTUVBOcmVieWo0RGJGQlE5anpYZlpXNDRYR3VQaHh6RjRVN2RhNW82UVkzNjZQa0tqQlFZYVZjeXM?oc=5",
+   "source": "The Korea Daily",
+   "published": "2026-12-06T20:09:13+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "61ed4293d350464d": {
+   "id": "61ed4293d350464d",
+   "title": "China’s Robot Romance Rulebook: 3 Limits, Dec. 9 Deadline",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUVczNGRuaE0wWWFlMFVTZExUa1JpZExsT0MtYks4TnptbWN2c1FhUWUyRnk5eURRdWUtQlh3QmcxRXJzUGZ1VVdFN0ozMkwxQ0xZMk5GT1FPTS10cVZYMWR0NVFFa0x5SVMyemZQS19xVC1MNWtEV2RsSFdveFJoNk5ndk8teW83Mi1fbGhveGhvaVFr?oc=5",
+   "source": "shattered.io",
+   "published": "2026-12-06T10:35:16+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "6859e8eef8d9f2ee": {
+   "id": "6859e8eef8d9f2ee",
+   "title": "China unveils Humanoid 'robot soldiers' working alongside four-legged robotic wolves",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ldEQ3dHRFWG93bEJxWUdmaGZhRXNWd29aMjVreDFCd2lsRWpfSGFSdGtxdDJzcnVMMTRQQUxPbVJ0am1oMjNwWkN6QTItT2lxMjVOLQ?oc=5",
+   "source": "AzerNews",
+   "published": "2026-12-06T04:00:00+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "8cc53a7a1e428fac": {
+   "id": "8cc53a7a1e428fac",
+   "title": "Across Silicon Valley, U.S. Robot Hub 'Robot Row' Emerges",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNM25JZk1rRUlmcFdhQURPeVRoZUFkdUVCNW9OdC1xRzRVZTFTNGV4QmNvajNIb3ZaZ0JwN0cwOFVzSGZSeW1KZWtfaXhOdFpDcnBZU3dHamhNdG9rdmJmZjMxa1VFSHl2bnluQm90TkdqTVdhM3ZaMVBVODlKRDN1SndUWnpOcWU1?oc=5",
+   "source": "조선일보",
+   "published": "2026-12-06T22:10:14+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "5bcdaf7fa78dfc3f": {
+   "id": "5bcdaf7fa78dfc3f",
+   "title": "Musk’s Optimus Bet: 1 Robot Per US Home, 0 Prices",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeDhNSldwX0VoeWpVeEpLM2hDay1VTk9oRWEtRk56OE92Vk90bHNWVmtzck5GRmpucFRobnFQdG9ZcDRCUjJIZldteWd2bWxhUUFxZ215MlFLZVkySnlqV3pjVWRYS1lMcGtIYU1xZDloTHFVcTV2MlRLZ0h6aUtqa2wxU0Zldw?oc=5",
+   "source": "shattered.io",
+   "published": "2026-12-06T15:24:17+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "8d69e5245b05f50b": {
+   "id": "8d69e5245b05f50b",
+   "title": "Musk Declares Optimus Mass Production for 2027, but Robotics Industry Says 'No Need to Look Human'",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9kdGhtSFJYVWQ3eEhaWkxMdVI5NzBMbmNwRmlLYnhtZVJsTzlKZDM4Z1FYMURYS2pSdERHSUI3TzZJM01wdjM1eTFHUElva3FOQy04dXZNM2EwT25BbUxsZW16VktJNUxaNC1uMHFHcVNyYUVqMnc?oc=5",
+   "source": "BigGo Finance",
+   "published": "2026-12-07T00:35:00+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "addf2582f7421c72": {
+   "id": "addf2582f7421c72",
+   "title": "Enflow Speeds Plant Construction Ahead of Humanoid Robot Battery Materials Market Entry",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE80enFIY0x3cHZyd3JKZEZVa0JkM2JWM2xBdVc1OGJtMGdwdFIyNVRDd1dsMV9iQm5WdEUxUmdsVGY5WUVqWDVHZFFCSWV3SHc5NVFj?oc=5",
+   "source": "매일경제",
+   "published": "2026-12-06T12:19:42+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "851319d2385d1445": {
+   "id": "851319d2385d1445",
+   "title": "Interview with Generative Bionics CEO: ‘A machine that is clever on average is not the same as a machine that is safe in the worst case’",
+   "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOWXFUTVN0Nm02bzQ2WTk0NEVVbXVCRTAxd0pQQWVyUkQtVF9COFNIRHlJZ2tua3V6S0NxUkc1RzlUVmVnWjROR0M5OTU1NHd1cmZtR1h0ck1HNXpGSjFZSkFDZTR0VGozQnlibU42ZTFtQzZUQXJJd1h3RFdtSWVGZzRCcnVRekM2VUZxTk51YnYxUDUwVHBVTWJEN3p3SE5XZW9BTG8wb2lUMHpmQjQ4Qnc2Y2luMGhEM3g4OUM5eGYtWXQ0Y1k5VkV6TkdjczhrQ19VWko2SkFRcE5SVGJNSklNaTVRbUZyR25CUmhkYWNBdEs0OFJkZGRhc2d0OWJlU0hETmJQZHY2MTBWQkxrNzVWU3lucTJHWUE?oc=5",
+   "source": "Robotics & Automation News",
+   "published": "2026-12-06T02:50:07+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "c12175dfd33ed6e0": {
+   "id": "c12175dfd33ed6e0",
+   "title": "China's AgiBot leads global humanoid robot shipments in 3Q26",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMnRkY2RIcl9Fb0hQSXdJWGo4ZXpScHJEeXBWc3oyUXRlZW9kN1ZnQUNkSFFqU0ZXbDlWejhSdnV4ZThzYURWWm5nUDVueDJKZUNxc2hQUFViV2JlUDA1OEFGRGQzbzZFMDc2YVhDYXF2RzZUMS1iN3l6bW10NmhtMVpxRFVvNXlRaEd0aURXRnJoU3JZOVFsNw?oc=5",
+   "source": "digitimes",
+   "published": "2026-12-04T08:00:00+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "2423a156a82e34b9": {
+   "id": "2423a156a82e34b9",
+   "title": "China unveils military humanoid robot that crawls like a soldier, handles dummy explosives and coordinate",
+   "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxQVUpkcEVZWHZHdXYwSk5hOG52WU55bkpsUDhVVVpfb3JpcmxuMjhWSGhIS2hvR1VXWWhwZTFCOWFmT0pqLUt2eGgycjdGOWxPTm1IaTQ1VHVpckl1X3lRWDhrQnRkdVU4MzhtbkVjcVJJVGM0am85amx4akE3OHhWWHlrNjZPenB6OTA5T09fUjZqZUJvQnc1YlF1cm9hVl9PemVub2xOQXBwNmZ3VUJzdnVRU0FTUlJGSU9kZzdpb1dEbDQwWnpfR2h6c0REc2I2Y1BtQkhJLXE3TTJBaGttVDVDWDhPd0FnLU9TVnkwUnpBbjFkSGpNdkxBX0tjTEJGdkVMclNSUXR5Z3hjZXNkMGZ6c0JvdTh5aGtIMm5NM1pNZWtVS2lCNHlXNElSRVRUNXlBWjNSZlZySUo1Sk5ZSzZmTl91cEnSAcwCQVVfeXFMT3BIZUt5cDN2REJjUHI1QWk3U21OcXc4VEl6aUVycTFPcTZHdjllZTZPVjBPdUNFam9qT29KQVZzQVlZMTRydFpqcEdCZlNhWFpfeEJYTC13OENscTJlZTRSakdpTTJVaTdfalVVbWRvQ05ZUDMzakF2aVlOS1QtZTBPbmZrd29kdUJsb2N2bld2ZzlqTElsbHYwOURSNnFXel9JamIzZHlpYU9xMEF2dFZJU1RPYXUtMHg5S29nN0xRc3NDZ1AzOHc3MVY1S3NCTnRjRUc0bXUxZW4wOElSYTBMTDRna3pVZ1JacFlYb2ZyRmNWTm9JdGFpM0pzdWxJeUlQbHRmUHkxZV9pSDhHRzBMQ3N6ZF90MTMxalhMYzVFQjE3c1p4ZEpvNExTb3BudUdsckhnSWJUcTRJNFZ5YU81TDhEbUZHRkQ0Um0?oc=5",
+   "source": "The Times of India",
+   "published": "2026-12-04T09:23:00+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "3e6f3e4aa851361e": {
+   "id": "3e6f3e4aa851361e",
+   "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVENkYk5ybU5SdXg2bWFkX0lZaFlwWkJjUkU4VVI3Wno4ak1OZHl3OTlncWVmUTFLdi0wRVpVczdLRFdKT0hhQ3UtNWdyZVNNbGctakpibHhqWENhQllVS2dzcVU1ZjBhZTZLY2t3Zlk2eVJsbzFURXpWVTJYRVZSdkdyNkdueWhxcUdrMGlHX3gxNkN2ZUx1SURycE82ZjlFdDBUV0lsTzFqUQ?oc=5",
+   "source": "Ars Technica",
+   "published": "2026-12-04T20:37:49+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "56f109d43c676a70": {
+   "id": "56f109d43c676a70",
+   "title": "The 23-year-old Vietnamese researcher training 'brains' of humanoid robots in Silicon Valley",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQQWFsdkI2TXpnaDJ1MjU3Z2NpUUZHMlNja0lRUGYzM2U4dlRtZmVGZnd5R2Z2Qmh1ZWJDYVVtRkI5dmJTeUtHZEVxNVRzUDZsMmZkTlJZT3JqbTlyQzRQTEJCb3EtTmh4U1ExR1gzZ0tweHNhM1JsVW9tTE5Xd0lJTHhJNlB0TjJVNmEwZGRTcEoycGd5Um9naXZrSElla0lvcGd4U3BaeHozWTZJZ3M4ZUpwSWp5dXVyY3NUTXZkV2Z0bFRzSGdhUTNNUFpaS3NaUzFqdnZ3bjlneklzS3djc2RiMGhzQQ?oc=5",
+   "source": "VnExpress International",
+   "published": "2026-12-06T05:48:12+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "3e6f3929e7e8ebc1": {
+   "id": "3e6f3929e7e8ebc1",
+   "title": "【ヒューマノイドロボット】【グローバルシャッター】SENSING ヒューマノイドロボット向けステレオカメラ『Astra S56x』のご紹介",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5XTVBzVkU3S1RFUElvMTU2NjdIUzdpWHA2OWwzTF85TzdPWnBmQXhCMlFNYTRhY292a0dNeHFyZlljWmJUOFlSdFUxbEJ2TjRWTzZnRlVGb21uNlVsZWQxUm5yVUQ3YndRUXc?oc=5",
+   "source": "PR TIMES",
+   "published": "2026-12-06T23:50:02+00:00",
+   "topics": [
+    "humanoid_ja"
+   ]
+  },
+  "da519983f41106a4": {
+   "id": "da519983f41106a4",
+   "title": "GaNかSiか、STが示すヒューマノイドの関節設計（EE Times Japan）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ObFlEWGtpRkRXWU90YkE5V2tJNzlqZ3k2cTlDZTVDMTh6ZGQ4b2FXQXBEN2hvR0Y2OGVRRUExSDI2T0hNWWdiXzlWZjNVbXFxS2Vkc0pWbDY1MUM0T0FTMnZMY1V4dDV4a0dOU1BURFdsYUsyZDEtaG9OTDJuM2s?oc=5",
+   "source": "Yahoo!ニュース",
+   "published": "2026-12-04T06:00:16+00:00",
+   "topics": [
+    "humanoid_ja"
+   ]
+  },
+  "7c9438a49e8a4962": {
+   "id": "7c9438a49e8a4962",
+   "title": "マスク氏「Optimus」2027年量産宣言…ロボット業界「人間に似る必要ない」",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5IVndVSS1SeTIxU2dJMW4xam9vbkZ5cXdxcVFzN05JXzUzTGRFbzYwYWpsYmZHdDU2NFdXUnhjRTRXaDlrRzZhUUpBVXVQbVJnMDBRVURtTEtPczg1OGVZS0d0TnpPMjBCU3pRZHFBNVVBNldv?oc=5",
+   "source": "BigGo ファイナンス",
+   "published": "2026-12-07T00:35:00+00:00",
+   "topics": [
+    "humanoid_ja"
+   ]
+  },
+  "c9409e5c3f00d0c7": {
+   "id": "c9409e5c3f00d0c7",
+   "title": "エンフロー、ヒューマノイドロボット向け電池素材市場への参入を準備…生産工場の建設を加速",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBlUVNrREVib1NiRDlkemQ1Y0F4bm5KS2QwY1c4ZVA2b1p1bThJcjR6aTFMRGZxOVFIZ2tfWGhMWHVGT29zVDlSSk1sWVZEM0R4bkM0?oc=5",
+   "source": "매일경제",
+   "published": "2026-12-06T12:19:42+00:00",
+   "topics": [
+    "humanoid_ja"
+   ]
+  },
+  "55dc4be1259492ca": {
+   "id": "55dc4be1259492ca",
+   "title": "サムスン初のヒューマノイドロボットは、CES 2027で初披露される予定だ。",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSkEzb0pjRjJjS2RPTWR5a3hHWngwa3F6QzU1bGd6elJKclNNcXA1ai0wNFV1NjRBZVRVSnRick9ZaGNSX2RSbjEyQXpIUUhNdGNpOUJXWnkwd0ZldVJpSzhZWnhTRDVRT3I2VHlSQnhkRUZibk1LVU5iU2hhcGREcHpUOXhhM0Fxbk5VeXQyaw?oc=5",
+   "source": "Vietnam.vn",
+   "published": "2026-12-06T06:38:14+00:00",
+   "topics": [
+    "humanoid_ja"
+   ]
+  },
+  "fc708160b48b9d99": {
+   "id": "fc708160b48b9d99",
+   "title": "AI拠点シリコンバレーの対岸、米ロボット拠点「ロボット・ロウ」台頭",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVlV6Ynh5M2h3bHlUWEVTT1VoSVExMGZlWFBldHgtX0xwVWpfTjZKTFYyQmNjUmVfT3Jfck00aWJYYTlKLXFoQkt2QURBZjE5U1VvOUNKZGR4N3o1b1RLWGZITnNUbGQxWnRMTEstQ0R5MUtDeHpMNUZ5dHVCWnQ1YQ?oc=5",
+   "source": "조선일보",
+   "published": "2026-12-06T22:00:00+00:00",
+   "topics": [
+    "humanoid_ja"
+   ]
+  },
+  "5196a54723eb929e": {
+   "id": "5196a54723eb929e",
+   "title": "UBTech Walker S3ヒューマノイドロボットは、1シフトあたり最大8時間稼働できる。",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSmViRGJMelVWb1d5U2lGVkY4aVJCT2xuNDNDNEtkU3ZJU2NnZ1o4RFZ2RmlOSDRfMkNRajdZR0piR1hJQmxzNVU5UHFiR3A2LWhwd0o5Mjd5d3I0Q25Mb2ZCbEo3VXhieTFBb2xObHh5ZmlITVhMLUk3dV9TaHh5dTBZQ0MzN2ZVdllhZ0JwcHBLdw?oc=5",
+   "source": "Vietnam.vn",
+   "published": "2026-12-06T06:38:14+00:00",
+   "topics": [
+    "humanoid_ja"
+   ]
+  },
+  "7e38eda80fbcbadb": {
+   "id": "7e38eda80fbcbadb",
+   "title": "中国、ヒューマノイドロボットの感情的な関わりを「ワンクリック」で終了できる基準を提案",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeHZ3SHhvN0FCN1pWY1pFWDNnczQwRUxUcjBRVnJzSmVWLWdseGNOaG1QQ0NzeE0wQTRsTi1FMFI4UGR2c1NuM3NCUGV3Mk0tdjRMTVE1cXhaM1FoMnhYZDlWS0UtOTk0cmxWUHFfNG9QRWtiVmZISjRoYTF2ZnNaMG5FNFZIeGZkbkwyU2g1N2lVc1VLQnREXy03M2pYX203U3c?oc=5",
+   "source": "Mezha.net",
+   "published": "2026-12-03T18:04:00+00:00",
+   "topics": [
+    "humanoid_ja"
+   ]
+  },
+  "f79375c228b82c1a": {
+   "id": "f79375c228b82c1a",
+   "title": "人間とロボット間の「過剰な感情的つながり」に対する懸念。",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1KcENPRnR2c3VpYjVaMjV4cWZ1SERXbVJXLXlGWFVLWV9WVkg2NVRRTDhFZ3p3bndnNmN1c2NYY0w1Njg1Wi1vS09LbzFHY25XVkhwbFpnYjdoV1plek5kRnh0MkdLeFdxbmV1NU9uS2E4T3VRSXZDRA?oc=5",
+   "source": "Vietnam.vn",
+   "published": "2026-12-06T17:00:57+00:00",
+   "topics": [
+    "humanoid_ja"
+   ]
+  },
+  "f953b563c3288682": {
+   "id": "f953b563c3288682",
+   "title": "ロボット・自動運転・コンテンツが前面に…世界のテック勢力図が変わる",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB1LUdJb2psWjZqQ1R1QzVLR0hWRnpObHprTm9OZVBMUFhLM0prdUtBVWh4anBhU3BFRk45N1lIME41YVNNZ2ptTUpOaTNxaWZEcTI4?oc=5",
+   "source": "매일경제",
+   "published": "2026-12-04T06:44:14+00:00",
+   "topics": [
+    "humanoid_ja"
+   ]
+  },
+  "0a53d11f72ba6a9c": {
+   "id": "0a53d11f72ba6a9c",
+   "title": "画像 | 人型ロボットでは米中に後れを取ったが…なめらかな動作には欠かせない､日本が生み出す｢小さな円盤｣の正体",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdnBUX0ZGcU5aVEVqWWxWb0lrZndMN1dseUNHRnY0QzNTcks1bnFRX2ZRNElGMVVkWDY4TWxsdVlWRjg2RHBrWWdhbGlRNkV4WUR5SXVCSTd3N2w4SFNkekcwZlpxdFkxRHRkbF9jaFVmdnI1UDJZdXRaX0FoTzdPWXpjdzAzTnZwMHV0UU54OGk0dmNURDhKWEo4d2FJR3BnZXA4LUlZQ3JzS1V0?oc=5",
+   "source": "PRESIDENT Online（プレジデントオンライン）",
+   "published": "2026-12-06T21:00:00+00:00",
+   "topics": [
+    "humanoid_ja"
+   ]
+  },
+  "86373f1bc79fd4cc": {
+   "id": "86373f1bc79fd4cc",
+   "title": "AIロボットの「ついて来て」に5人中3人、火災でも非常口素通り",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQlpXWmhELWF4VEtoVmFxLTlMN0J1M0ZuRGpyVWQ4bEVTZkgwTzB1OFllVHV0Q1JZYlRoMVdha3VsUXl1bXhyNk9CdU1kalJ1QUtMaC1CRldhNWwxTVJkdWdZUjh4SkU2U3RjYnRvZGQ5RER6aXhLQm10cUtSRlZXRQ?oc=5",
+   "source": "조선일보",
+   "published": "2026-12-04T06:06:00+00:00",
+   "topics": [
+    "humanoid_ja"
+   ]
+  },
+  "b512be01c2afc4d8": {
+   "id": "b512be01c2afc4d8",
+   "title": "中国が人型軍事ロボットを発表。",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE56dFpibGpBMjE4MUFuNTFSNDNqcDluV1lQQmR2LWFlR3dpcVVvaHppQVBxQ091SC1NQVBjalNxQTVzLVpoc040RWZqa0czSFJvZFkyemtSX3lMMXdfMUxiVUNqZ09hdzhmSHZUYXhETlZVa1VzcHd0NS1Od04?oc=5",
+   "source": "Vietnam.vn",
+   "published": "2026-12-06T10:33:51+00:00",
+   "topics": [
+    "humanoid_ja"
+   ]
+  },
+  "a82eed2c7515d786": {
+   "id": "a82eed2c7515d786",
+   "title": "中国の人型ロボット、工場より先に観光地・コンビニへ 「まだ稼げない」のに導入が進む理由",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE56TmxTMkZ1bU9JdXlhSHcwb0pVNXB5YzFCOHVENEt0aGNlN0VsR0NqdlNxWnFpN0hqRkFtYzdnNU81RXlEVG5V?oc=5",
+   "source": "connec2.jp",
+   "published": "2026-12-07T02:00:56+00:00",
+   "topics": [
+    "humanoid_ja"
+   ]
   }
  },
- "updated_at": "2026-12-06T02:01:36.778774+00:00"
+ "updated_at": "2026-12-07T02:13:51.659497+00:00"
 }
