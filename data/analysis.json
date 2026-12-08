@@ -1,33 +1,21 @@
 {
- "updated_at": "2026-12-07T02:13:52.382128+00:00",
+ "updated_at": "2026-12-08T06:58:42.866893+00:00",
  "kpi": {
-  "articles_7d": 859,
-  "articles_prev_7d": 851,
-  "sources_7d": 422,
-  "articles_30d": 3289,
-  "total_articles": 16923,
+  "articles_7d": 787,
+  "articles_prev_7d": 905,
+  "sources_7d": 402,
+  "articles_30d": 3379,
+  "total_articles": 17059,
   "oldest_news": "1970-01-01"
  },
  "wordcloud": [
   [
    "china",
-   86
+   90
   ],
   [
    "ces",
-   74
-  ],
-  [
-   "samsung",
-   44
-  ],
-  [
-   "開発",
-   36
-  ],
-  [
-   "中国",
-   35
+   40
   ],
   [
    "日本",
@@ -35,110 +23,86 @@
   ],
   [
    "nvidia",
-   27
-  ],
-  [
-   "xpeng",
-   24
+   28
   ],
   [
    "三菱地所",
-   24
+   27
   ],
   [
-   "data",
-   21
+   "中国",
+   26
+  ],
+  [
+   "開発",
+   23
   ],
   [
    "unveils",
-   21
+   23
   ],
   [
-   "unveil",
-   20
+   "data",
+   22
+  ],
+  [
+   "soldier",
+   21
   ],
   [
    "実装",
    20
   ],
   [
-   "公開",
+   "荷役",
    20
   ],
   [
-   "world",
+   "samsung",
+   20
+  ],
+  [
+   "現場",
+   19
+  ],
+  [
+   "社会",
    19
   ],
   [
    "作業",
+   19
+  ],
+  [
+   "xpeng",
    18
-  ],
-  [
-   "荷役",
-   18
-  ],
-  [
-   "market",
-   17
-  ],
-  [
-   "CES",
-   17
-  ],
-  [
-   "実証",
-   17
-  ],
-  [
-   "cloid",
-   16
-  ],
-  [
-   "現場",
-   16
-  ],
-  [
-   "歩行",
-   16
-  ],
-  [
-   "soldier",
-   16
   ],
   [
    "air",
-   16
-  ],
-  [
-   "aws",
-   15
-  ],
-  [
-   "社会",
-   15
-  ],
-  [
-   "導入",
-   15
+   17
   ],
   [
    "物流",
-   15
+   16
   ],
   [
-   "世界",
+   "実証",
+   16
+  ],
+  [
+   "公開",
+   16
+  ],
+  [
+   "market",
    14
   ],
   [
-   "技術",
-   13
+   "検証",
+   14
   ],
   [
-   "産業",
-   13
-  ],
-  [
-   "出展",
+   "aws",
    13
   ],
   [
@@ -150,35 +114,7 @@
    13
   ],
   [
-   "raises",
-   12
-  ],
-  [
-   "platform",
-   12
-  ],
-  [
-   "real-world",
-   12
-  ],
-  [
-   "ahead",
-   12
-  ],
-  [
-   "bipedal",
-   12
-  ],
-  [
-   "tech",
-   12
-  ],
-  [
-   "工場",
-   12
-  ],
-  [
-   "検証",
+   "産業",
    12
   ],
   [
@@ -186,47 +122,59 @@
    12
   ],
   [
+   "CES",
+   12
+  ],
+  [
+   "raises",
+   12
+  ],
+  [
    "ai-ran",
    12
   ],
   [
-   "race",
-   11
+   "world",
+   12
   ],
   [
-   "electronics",
-   11
+   "off",
+   12
   ],
   [
-   "global",
-   11
+   "導入",
+   12
   ],
   [
-   "factory",
-   11
+   "自動",
+   12
   ],
   [
    "launches",
-   11
+   12
+  ],
+  [
+   "airshow",
+   12
+  ],
+  [
+   "wolves",
+   12
   ],
   [
    "時代",
    11
   ],
   [
-   "自動",
+   "push",
    11
   ],
   [
-   "支援",
+   "musk",
    11
   ],
   [
-   "LG",
-   11
-  ],
-  [
-   "export",
+   "startup",
    11
   ],
   [
@@ -234,82 +182,188 @@
    11
   ],
   [
-   "chinese",
+   "agility",
    11
   ],
   [
-   "輸出",
+   "ローン",
    11
   ],
   [
-   "summit",
+   "military",
+   11
+  ],
+  [
+   "platform",
    10
   ],
   [
-   "plans",
+   "tech",
+   10
+  ],
+  [
+   "技術",
+   10
+  ],
+  [
+   "世界",
+   10
+  ],
+  [
+   "t-mobile",
+   10
+  ],
+  [
+   "global",
+   10
+  ],
+  [
+   "amd",
+   10
+  ],
+  [
+   "企業",
+   10
+  ],
+  [
+   "活用",
+   10
+  ],
+  [
+   "race",
+   10
+  ],
+  [
+   "make",
+   10
+  ],
+  [
+   "edge",
+   10
+  ],
+  [
+   "ceo",
+   10
+  ],
+  [
+   "aircraft",
    10
   ]
  ],
  "today_top5": [
   {
-   "title": "「深夜の山手線」にドローン、JR東の線路保守最前線 西武は「変電所にフィジカルAI」の実証実験（東洋経済オンライン）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA4RXVwNFJfa2NJNVdKOFJaSTNrSkxHdl9jaTI5eWlsY25YVVJ0QklRN2VRUEN6UTNNTFI3X05pTzVWNGRxSVFTYlVoTEFCc25CSmVOVUhoeHIyaExJMTJQVm1BUzZCZHVmVHNGX0FwX0lRX2lwRTZ4STVYQWt4cDA?oc=5",
-   "source": "Yahoo!ニュース",
-   "published": "2026-12-06T19:34:27+00:00",
-   "count": 5,
+   "title": "First look: China's robot wolves and humanoid robot soldiers",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9LOTlRWHg3NDZ5TjNFXzg3UE1lend4ZEI5Yk93TzJQTnJyT01fTzBwR1NoM216b3ZIMnNRVTlYc0dkbEpfNkNKUDNsVkYyZlFVMDRNcDJMWDF2X1pqalQycdIBXEFVX3lxTE1WSzZ4eWtKRHJyZjNnbHlpMUJtcTctVE11SHZ5YnNNc3gyZGtZR1RYa1Y2TjBRdFk1Ynh0X2F2aGlyYzZRdGxkb1A2b01WeFNZWGc4NmtpWmN4R0p4?oc=5",
+   "source": "Modern Ghana",
+   "published": "2026-12-08T06:20:00+00:00",
+   "count": 4,
    "sources": [
-    "Yahoo!ニュース",
-    "東洋経済オンライン"
+    "CGTN",
+    "Modern Ghana",
+    "Xinhua",
+    "巴士的報"
    ],
-   "score": 4.56
+   "score": 3.96
   },
   {
-   "title": "中国の人型ロボット、工場より先に観光地・コンビニへ 「まだ稼げない」のに導入が進む理由",
-   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE56TmxTMkZ1bU9JdXlhSHcwb0pVNXB5YzFCOHVENEt0aGNlN0VsR0NqdlNxWnFpN0hqRkFtYzdnNU81RXlEVG5V?oc=5",
-   "source": "connec2.jp",
-   "published": "2026-12-07T02:00:56+00:00",
-   "count": 1,
+   "title": "China showcases humanoid robot soldier, robot wolves at Zhuhai airshow",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQT1d5WURvd0FMN19rU19idzhXbUJ2Ym54VVN0Ry1lSWU5X0E1WENxVEVBZ29yWDE5aWQxNU15N0txVGpyeGkxLTg5RUI2aDh0VVliVFdQNFA1YWZhZlZDbjZFR2REbWJSNFFlYUFpandhMlZTZGlsLTM3eXRxUTNMbkVwQ0EzTUJuVHc1a2NqdGJyeFN3V0ozaVdxSWpWZ2Ezcnh6cl8weXo3ODRpZDZxZkl3dw?oc=5",
+   "source": "CNA",
+   "published": "2026-12-08T06:16:56+00:00",
+   "count": 3,
    "sources": [
-    "connec2.jp"
+    "CNA",
+    "NewsCord",
+    "조선일보"
    ],
-   "score": 1.0
+   "score": 2.97
   },
   {
-   "title": "「1家に1台ロボット」は3年後に来るか？ファッション界に進出したフィジカルAI（中山智） - エキスパート",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMHQtdG9zc3NVRUx1SE9pQTJ6YjdRd1V0dXVVTVR6ajVDbXR0NThhU2hFVU82Y3lwcjJfYnloZnJmcU42N3ZyN0ZKMUJ3X0wxODA1Njhzdy1Ic2RQbzlUZFV0WDFsektmTFVTTkxOWl9lQVRhX2VEX0REWTNPeElPWDNraEZsX1ha?oc=5",
-   "source": "Yahoo!ニュース",
-   "published": "2026-12-07T01:53:23+00:00",
-   "count": 1,
+   "title": "ヒューマノイドの頭部・胴体に搭載できるSENSING社のカメラ「SHW5G」「SHF5G」をアスメックが取り扱い開始",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9iOWlsMlRHQmNaT0wyWjJtUlZDc28zclVIc0c0cEVMckE5cFpKNTMyVDFaQXBTcEUybl9KN1E1ZTJ4MVdCTVdLNmNTZXNaMFUtYUcwd3VHenBxREhvenNxQk1yNVM?oc=5",
+   "source": "ロボスタ",
+   "published": "2026-12-08T01:15:02+00:00",
+   "count": 3,
    "sources": [
-    "Yahoo!ニュース"
+    "PR TIMES",
+    "ライブドアニュース",
+    "ロボスタ"
    ],
-   "score": 1.0
+   "score": 2.77
   },
   {
-   "title": "Automotive industry sees embodied AI as growth opportunity",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYlZVV2pVVnJNd3B0UXQ3SkVlaC16UlV3WE1zbldrQzZubDNpUVh5a1QzM1NSM1dJaGdYS0tUSTc5Y05yZDJNem5XVUpkcVV2bmhsbGdLaVpMaENwMEZHRmxUNHVabTFLeGRsYXlxSmRFVkE5ek44NUNERGFobS1xNkVn?oc=5",
-   "source": "China Daily Global Edition",
-   "published": "2026-12-07T01:39:03+00:00",
-   "count": 1,
+   "title": "AMD Acquires Warsaw-Based Robotics Simulation Firm Robotec.ai to Expand Physical AI Stack",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaHFtQkEzdHdJdnZFT2h5UDRBcVR4OUpmNzJ1Nk1nMEpHdEVySGg1MFE4SGNDR21DbXBwcU5HZXhZOXFyS2Y3el90VTN2LXB3ajdDRllhT29kRkhSdnVzVGppcmNvS0RUT0NCWkNqQVJoMHQzdGwyanVSM1BUUlotcXhhM2syVWdrOVBReHhNS3ZPUS1YZ0hRWW12bHlsX05wNWRUNlZJeko5dw?oc=5",
+   "source": "AI Weekly",
+   "published": "2026-12-08T00:30:10+00:00",
+   "count": 3,
    "sources": [
-    "China Daily Global Edition"
+    "AI Weekly",
+    "AMD",
+    "explainx.ai"
    ],
-   "score": 0.99
+   "score": 2.74
   },
   {
-   "title": "STAMP適用の先にあるフィジカルAI／AIスマホの発熱問題を解決",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBEV3RYX3RnNGhEM1l6WEdhUnJYamlELTdsZ2FRS005QnpVYm54TDRUQkxTQ3lzWDNnTjNxZVpvcldYd25iNlZNeTNiTlB0S1ZEc2lyV3RURHFpQ1FJekVzRDFQLUlhYU80a21Tb1Vraw?oc=5",
-   "source": "MONOist",
-   "published": "2026-12-07T01:30:00+00:00",
-   "count": 1,
+   "title": "日立、CESに「未来の社会インフラ」展示 電力網にフィジカルAI",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBYUF85Z09Pb29fY1pyU2FYNldFUDBDWnZOZHhPbi1PSkRhbzhFZUNwaUVsTERXZzZ0MjdyWFBJNDJPSkZ5akZPOUJpLUYwQzFXUGRWaWRmYW03RFhYLUY4U2hwOVEwN0dibjMxWQ?oc=5",
+   "source": "日本経済新聞",
+   "published": "2026-12-08T05:29:08+00:00",
+   "count": 2,
    "sources": [
-    "MONOist"
+    "PR TIMES",
+    "日本経済新聞"
    ],
-   "score": 0.99
+   "score": 1.96
   }
  ],
  "hot_news": [
   {
+   "title": "First look: China's robot wolves and humanoid robot soldiers",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9LOTlRWHg3NDZ5TjNFXzg3UE1lend4ZEI5Yk93TzJQTnJyT01fTzBwR1NoM216b3ZIMnNRVTlYc0dkbEpfNkNKUDNsVkYyZlFVMDRNcDJMWDF2X1pqalQycdIBXEFVX3lxTE1WSzZ4eWtKRHJyZjNnbHlpMUJtcTctVE11SHZ5YnNNc3gyZGtZR1RYa1Y2TjBRdFk1Ynh0X2F2aGlyYzZRdGxkb1A2b01WeFNZWGc4NmtpWmN4R0p4?oc=5",
+   "source": "Modern Ghana",
+   "published": "2026-12-08T06:20:00+00:00",
+   "count": 6,
+   "sources": [
+    "CGTN",
+    "Global Times",
+    "Modern Ghana",
+    "Xinhua",
+    "巴士的報"
+   ],
+   "score": 5.95
+  },
+  {
+   "title": "ヒューマノイドロボットの荷役作業、初期検証を開始…三菱地所とTMIP",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAyWG5hdzdtUWs3MnZLdzZvVmM0c0pKLVdDQl9HaThOYjVTeWJ3VGs5Y2l4a2tIMVlhY09IcFdDMlpVRk1ZbXo4U3VfREs2eEh1aVlMYzBTSnh5VEY3YUtN?oc=5",
+   "source": "レスポンス（Response.jp）",
+   "published": "2026-12-07T06:45:03+00:00",
+   "count": 8,
+   "sources": [
+    "DRONE.jp",
+    "PR TIMES",
+    "Yahoo!ファイナンス",
+    "レスポンス（Response.jp）",
+    "日本経済新聞",
+    "株式会社インプレス"
+   ],
+   "score": 5.71
+  },
+  {
+   "title": "China showcases humanoid robot soldier, robot wolves at Zhuhai airshow",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQT1d5WURvd0FMN19rU19idzhXbUJ2Ym54VVN0Ry1lSWU5X0E1WENxVEVBZ29yWDE5aWQxNU15N0txVGpyeGkxLTg5RUI2aDh0VVliVFdQNFA1YWZhZlZDbjZFR2REbWJSNFFlYUFpandhMlZTZGlsLTM3eXRxUTNMbkVwQ0EzTUJuVHc1a2NqdGJyeFN3V0ozaVdxSWpWZ2Ezcnh6cl8weXo3ODRpZDZxZkl3dw?oc=5",
+   "source": "CNA",
+   "published": "2026-12-08T06:16:56+00:00",
+   "count": 4,
+   "sources": [
+    "CNA",
+    "Moneycontrol.com",
+    "NewsCord",
+    "조선일보"
+   ],
+   "score": 3.96
+  },
+  {
    "title": "「深夜の山手線」にドローン、JR東の線路保守最前線 西武は「変電所にフィジカルAI」の実証実験（東洋経済オンライン）",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA4RXVwNFJfa2NJNVdKOFJaSTNrSkxHdl9jaTI5eWlsY25YVVJ0QklRN2VRUEN6UTNNTFI3X05pTzVWNGRxSVFTYlVoTEFCc25CSmVOVUhoeHIyaExJMTJQVm1BUzZCZHVmVHNGX0FwX0lRX2lwRTZ4STVYQWt4cDA?oc=5",
    "source": "Yahoo!ニュース",
@@ -319,138 +373,86 @@
     "Yahoo!ニュース",
     "東洋経済オンライン"
    ],
-   "score": 4.56
+   "score": 3.06
   },
   {
-   "title": "Humanoid Robot Hands — Samsung’s CES 2027 Breakthrough Revealed",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZlluQXJSQzJyTVl5aHE3VG9HeUxNckl0UFRxOWtXa2N6a1g1RXVkVTlQNW8zUlRWaWkzYnJzVUlNckNMaWFSMGZFMnJTUVBOcmVieWo0RGJGQlE5anpYZlpXNDRYR3VQaHh6RjRVN2RhNW82UVkzNjZQa0tqQlFZYVZjeXM?oc=5",
-   "source": "The Korea Daily",
-   "published": "2026-12-06T20:09:13+00:00",
-   "count": 4,
+   "title": "ヒューマノイドの頭部・胴体に搭載できるSENSING社のカメラ「SHW5G」「SHF5G」をアスメックが取り扱い開始",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9iOWlsMlRHQmNaT0wyWjJtUlZDc28zclVIc0c0cEVMckE5cFpKNTMyVDFaQXBTcEUybl9KN1E1ZTJ4MVdCTVdLNmNTZXNaMFUtYUcwd3VHenBxREhvenNxQk1yNVM?oc=5",
+   "source": "ロボスタ",
+   "published": "2026-12-08T01:15:02+00:00",
+   "count": 3,
    "sources": [
-    "Korben",
-    "TechRepublic",
-    "The Korea Daily",
-    "Yahoo Tech"
+    "PR TIMES",
+    "ライブドアニュース",
+    "ロボスタ"
    ],
-   "score": 3.68
+   "score": 2.77
   },
   {
-   "title": "China’s Humanoid Robot Soldier Leads Robot Wolf Pack",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdWhQZkJLSEZBUGYtN0NvakZvYUN1Qko1SnJGaUZudnp2OTh0T1dUVWpNRldoMjBfMjNxR3h5b3VyeUZpU0l2NUljOWtZZjJTOG0teTlSQUJDZUU3b0V0T3RZbnN1ZExJTHNhdlJEX1l3bVBodEhhS3BxQmcyZUdoMHV2YW5ZUQ?oc=5",
-   "source": "NextGen Defense",
-   "published": "2026-12-05T18:10:28+00:00",
-   "count": 5,
+   "title": "Robot Row Emerges East of Silicon Valley",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVlBjUzVhMkVHVXZmRHItWDdmOEhSWmNhdC1qTmJveGRHMEZKUkVYWE82bFhFRXVkdEQ2Qm92S29IN2dyUERTOTA5b3pvM1VMR0d3eXA4XzhLYW9sbjJBVXRKX1NacWNOSmVuaHM4RzZKWGZsV0gwdzM1eEcwSDFCZkVhcWZKMTQt?oc=5",
+   "source": "조선일보",
+   "published": "2026-12-08T00:33:31+00:00",
+   "count": 3,
    "sources": [
-    "Moneycontrol.com",
+    "조선일보"
+   ],
+   "score": 2.74
+  },
+  {
+   "title": "AMD Acquires Warsaw-Based Robotics Simulation Firm Robotec.ai to Expand Physical AI Stack",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaHFtQkEzdHdJdnZFT2h5UDRBcVR4OUpmNzJ1Nk1nMEpHdEVySGg1MFE4SGNDR21DbXBwcU5HZXhZOXFyS2Y3el90VTN2LXB3ajdDRllhT29kRkhSdnVzVGppcmNvS0RUT0NCWkNqQVJoMHQzdGwyanVSM1BUUlotcXhhM2syVWdrOVBReHhNS3ZPUS1YZ0hRWW12bHlsX05wNWRUNlZJeko5dw?oc=5",
+   "source": "AI Weekly",
+   "published": "2026-12-08T00:30:10+00:00",
+   "count": 3,
+   "sources": [
+    "AI Weekly",
+    "AMD",
+    "explainx.ai"
+   ],
+   "score": 2.74
+  },
+  {
+   "title": "China unveils 2.05-meter Honghu II industrial humanoid robot",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVWNYeTFzdmQ3ZVY2Ym1WS0hvanNjcU9YeGtTWl9oWktGUjJEdmNfMjZPajJPaFkxMmlCcFlmUmtWanE5STV5WDV4TXZ0dXo3ZzBuM3o1cmx0bF9jTkxza2d6R242RHllczJaa2JpLVVOWkZvcnVJWlBxbDNqRkRoMTNEQ0dLT3RreFM3VDd6a2xQS0ZjWlJCVk1ZcmFiUQ?oc=5",
+   "source": "Report.az",
+   "published": "2026-12-07T19:19:30+00:00",
+   "count": 3,
+   "sources": [
     "NBC News",
-    "NextGen Defense",
-    "TVC News",
+    "Report.az",
+    "TVC News"
+   ],
+   "score": 2.55
+  },
+  {
+   "title": "Beyond humanoids: China’s military robotics ambitions",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOV0hjZVNDRk1iOWd2STVHb3VJSUZSbDZZTENYcldYTTR4WlQ0RFFRLTFIcFV2dnVOa01wMmhacUhzendTa19pbWlJM0RyaVJ3c1VNZWd6TEExdzYxaF9DZmFtQTJBUG9FVjNEZjh4VUFRSHYzalJLbUdIVG9hV0V2OGhQb2R5RDBIQ2FzS0tFWWVSZw?oc=5",
+   "source": "Breaking Defense",
+   "published": "2026-12-07T17:38:17+00:00",
+   "count": 3,
+   "sources": [
+    "Breaking Defense",
+    "Modern Diplomacy",
     "The Korea Times"
    ],
-   "score": 3.2
+   "score": 2.49
   },
   {
-   "title": "サムスン初のヒューマノイドロボットは、CES 2027で初披露される予定だ。",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSkEzb0pjRjJjS2RPTWR5a3hHWngwa3F6QzU1bGd6elJKclNNcXA1ai0wNFV1NjRBZVRVSnRick9ZaGNSX2RSbjEyQXpIUUhNdGNpOUJXWnkwd0ZldVJpSzhZWnhTRDVRT3I2VHlSQnhkRUZibk1LVU5iU2hhcGREcHpUOXhhM0Fxbk5VeXQyaw?oc=5",
-   "source": "Vietnam.vn",
-   "published": "2026-12-06T06:38:14+00:00",
-   "count": 4,
-   "sources": [
-    "Vietnam.vn"
-   ],
-   "score": 3.05
-  },
-  {
-   "title": "芙蓉総合リース---三菱地所・TMIPのヒューマノイドロボットによる荷役作業の検証に参画",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE94NlFuaTVIZTR0aGFBODBYZE54WE5ZcWlLY09oVXcwNWlKd3E2LVY5OEtXRjNCSkpoYkFUM0d4LWxQU282UU1aejNlOGhSbktsRHc?oc=5",
-   "source": "株探",
-   "published": "2026-12-04T09:31:47+00:00",
-   "count": 7,
+   "title": "米空軍、ドローン・四足歩行ロボット・ヒューマノイドによる航空機点検へ。AsylonとAgility Roboticsが協業",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82N1Zsa3NYTUkwcFhyN3dDTGNZcGxsRmp3UThWRWMtX1p4NXVLcFBlT1B5ek5OSUpGSzFwdVZvZ0pFeTdBcUxSdFp5MXYtRDBkWU5pTWU2dkl2R2s?oc=5",
+   "source": "DRONE.jp",
+   "published": "2026-12-07T05:47:05+00:00",
+   "count": 3,
    "sources": [
     "DRONE.jp",
-    "PR TIMES",
-    "Yahoo!ファイナンス",
-    "住宅新報",
-    "日本経済新聞",
-    "株式会社インプレス"
+    "ロボスタ"
    ],
-   "score": 2.85
-  },
-  {
-   "title": "US Air Force to deploy humanoid robot for aircraft inspections",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNGhUeWswSGtkTnBfc3BieEUzQURDdnBESFNzZW9aV09Nd21pNkJQa0swV1ZhaC0yYzFETHZfSTNZTnpnZUJraFI1Wl9vSU9FZjdqMXJBcTNCT3BhSkdHWUpvMVBEcl80Y0doTGQ4TUctck8zUmdXRmtldG1OVnl2aTF3WnVMajFIUDRr0gGQAUFVX3lxTE1IOW13ckVBckhYYTIwSWt3QUlHWmFPU2tObGhfNng0MmJLMURUSl9pSWNJdS13LUJWRVhXSF9GRWtWb1pNRTNZS3UwY3FkbzFhT0JOaWVNdjUtN1ExMlpsQXBIWDRVN0gyMlJvbzZiakhIZEpLTWYybDM1NjlCWkdlV1BWX0ZVM2lFOHZJWXdFaw?oc=5",
-   "source": "AeroTime",
-   "published": "2026-12-04T14:29:27+00:00",
-   "count": 6,
-   "sources": [
-    "AeroTime",
-    "Forbes",
-    "Interesting Engineering",
-    "MiGFlug",
-    "The Defense Post",
-    "The Robot Report"
-   ],
-   "score": 2.62
-  },
-  {
-   "title": "LG to unveil bipedal humanoid robot CLOiD at CES 2027",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPLURQYVBJcEt0LXJ1SFRGblR0RFFQR1FEVHZxUkxBclFoTlBibUhRTVBvQURVWnBtNV8tR3oycDQ1TE42Sml3bUt0VTMtanNTbXRjNktURUhzT2JDbGFZeUxjYVR3Nnd6YUp2d2g3SmQzd1hZQV9rTXhZS3lEc0hhTnN6TjdfaG9VdkJWVkp0VnJ5RF84dDNlU1QwV00xMGQ5YTBrV2pmbmRhWEJyYzlJ?oc=5",
-   "source": "Robotics & Automation News",
-   "published": "2026-12-03T17:29:09+00:00",
-   "count": 8,
-   "sources": [
-    "BigGo Finance",
-    "Chosunbiz",
-    "Gadget Pilipinas",
-    "Robotics & Automation News",
-    "The Korea Daily",
-    "Unite.AI"
-   ],
-   "score": 2.61
-  },
-  {
-   "title": "Xpeng’s Iron Humanoid Robot Will Cost More Than $44,000",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ldmUzQTVfcy1IRDQ4aE1iY21mMGQ5UHZyYnZsRTlTQzVVc1Z0cmxzWkxXMUttX2pGN0w4T0Fqb2d0aDJjaU9ZUHRSUExGaVl1MXl2LXZkMnZfTXFTajkyeG9rUQ?oc=5",
-   "source": "www.trendingtopics.eu",
-   "published": "2026-12-06T11:55:02+00:00",
-   "count": 3,
-   "sources": [
-    "TechNode",
-    "shattered.io",
-    "www.trendingtopics.eu"
-   ],
-   "score": 2.46
-  },
-  {
-   "title": "China wants humanoid robots to have boundaries—and an emotional-mode off switch",
-   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE96YmtEWHIxazc1UVgwR2VHMG5sMDg1aWM1NXZERWZUc25SZFNZdFhLeEVvUk05SU5ybTg3akgwS2kzMElM?oc=5",
-   "source": "Digg",
-   "published": "2026-12-05T19:47:21+00:00",
-   "count": 3,
-   "sources": [
-    "Digg",
-    "Digital Trends",
-    "The Next Web"
-   ],
-   "score": 1.97
-  },
-  {
-   "title": "ロボティクス開発の3要件とは、AMDはフィジカルAIにオープンな開発基盤で対応（MONOist）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE43dDVJMjdVeXMyV01qUVhic2FqMXFYblBsLVBvZVFaSVI2Y3BHRkd0c1VtSnBhNXFGY0RkWlRiTG1rTlBQZkdKcF9YLXJnNTJ2NVVqUU0taThVZkZIcWY3YkVZTzJjS1BMLW5aRi1wOUQxWlhnREFDSkZsdFY0VTQ?oc=5",
-   "source": "Yahoo!ニュース",
-   "published": "2026-12-06T22:09:53+00:00",
-   "count": 2,
-   "sources": [
-    "MONOist",
-    "Yahoo!ニュース"
-   ],
-   "score": 1.89
+   "score": 2.11
   }
  ],
  "trend": {
   "dates": [
-   "2026-11-08",
    "2026-11-09",
    "2026-11-10",
    "2026-11-11",
@@ -479,14 +481,14 @@
    "2026-12-04",
    "2026-12-05",
    "2026-12-06",
-   "2026-12-07"
+   "2026-12-07",
+   "2026-12-08"
   ],
   "series": [
    {
     "id": "physical_ai_en",
     "label": "Physical AI (EN)",
     "values": [
-     13,
      69,
      48,
      48,
@@ -503,7 +505,7 @@
      10,
      45,
      62,
-     63,
+     64,
      31,
      37,
      5,
@@ -513,16 +515,16 @@
      44,
      56,
      39,
-     6,
+     7,
      12,
-     0
+     26,
+     16
     ]
    },
    {
     "id": "physical_ai_ja",
     "label": "フィジカルAI",
     "values": [
-     13,
      34,
      57,
      45,
@@ -551,14 +553,14 @@
      23,
      7,
      14,
-     4
+     19,
+     16
     ]
    },
    {
     "id": "embodied_ai",
     "label": "Embodied AI (EN)",
     "values": [
-     6,
      13,
      7,
      11,
@@ -587,14 +589,14 @@
      8,
      1,
      2,
-     1
+     2,
+     5
     ]
    },
    {
     "id": "humanoid_en",
     "label": "Humanoid robot (EN)",
     "values": [
-     15,
      38,
      45,
      37,
@@ -622,15 +624,15 @@
      42,
      60,
      16,
-     12,
-     1
+     13,
+     25,
+     9
     ]
    },
    {
     "id": "humanoid_ja",
     "label": "ヒューマノイド (JA)",
     "values": [
-     15,
      11,
      14,
      16,
@@ -654,12 +656,13 @@
      24,
      31,
      31,
-     29,
+     30,
      22,
-     26,
+     27,
      3,
-     9,
-     3
+     10,
+     16,
+     8
     ]
    }
   ]
@@ -693,7 +696,7 @@
    "name": "SAMSUNG ELECTRONICS CO LTD",
    "core": "SAMSUNG ELECTRONICS",
    "patents": 260,
-   "news": 115
+   "news": 118
   },
   {
    "name": "X DEV LLC",
@@ -705,13 +708,13 @@
    "name": "NVIDIA CORP",
    "core": "NVIDIA",
    "patents": 213,
-   "news": 101
+   "news": 102
   },
   {
    "name": "QUALCOMM INC",
    "core": "QUALCOMM",
    "patents": 206,
-   "news": 7
+   "news": 9
   }
  ]
 }
