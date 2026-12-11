@@ -1,128 +1,140 @@
 {
- "updated_at": "2026-12-10T09:11:02.353921+00:00",
+ "updated_at": "2026-12-11T10:46:36.529386+00:00",
  "kpi": {
-  "articles_7d": 780,
-  "articles_prev_7d": 914,
-  "sources_7d": 381,
-  "articles_30d": 3428,
-  "total_articles": 17381,
+  "articles_7d": 728,
+  "articles_prev_7d": 941,
+  "sources_7d": 349,
+  "articles_30d": 3395,
+  "total_articles": 17523,
   "oldest_news": "1970-01-01"
  },
  "wordcloud": [
   [
    "china",
-   101
-  ],
-  [
-   "unveils",
-   34
-  ],
-  [
-   "soldier",
-   29
+   83
   ],
   [
    "開発",
-   29
+   35
   ],
   [
-   "日本",
-   27
-  ],
-  [
-   "導入",
-   25
-  ],
-  [
-   "中国",
-   24
-  ],
-  [
-   "ces",
-   23
-  ],
-  [
-   "air",
-   23
+   "soldier",
+   28
   ],
   [
    "基盤",
-   23
+   28
+  ],
+  [
+   "unveils",
+   27
   ],
   [
    "支援",
-   23
-  ],
-  [
-   "amd",
-   22
+   24
   ],
   [
    "富士通",
-   20
-  ],
-  [
-   "military",
-   19
-  ],
-  [
-   "data",
-   18
-  ],
-  [
-   "現場",
-   18
+   24
   ],
   [
    "raises",
-   17
+   22
   ],
   [
-   "world",
-   17
+   "data",
+   21
   ],
   [
-   "samsung",
-   17
+   "日本",
+   21
+  ],
+  [
+   "ces",
+   20
+  ],
+  [
+   "中国",
+   20
+  ],
+  [
+   "amd",
+   20
+  ],
+  [
+   "導入",
+   20
+  ],
+  [
+   "公開",
+   18
   ],
   [
    "robotec",
    17
   ],
   [
-   "launches",
-   15
+   "samsung",
+   16
+  ],
+  [
+   "社会",
+   16
   ],
   [
    "技術",
+   16
+  ],
+  [
+   "実装",
    15
   ],
   [
-   "公開",
+   "startup",
+   15
+  ],
+  [
+   "acquires",
    14
+  ],
+  [
+   "japan",
+   14
+  ],
+  [
+   "global",
+   14
+  ],
+  [
+   "world",
+   14
+  ],
+  [
+   "launches",
+   13
+  ],
+  [
+   "million",
+   13
+  ],
+  [
+   "air",
+   13
+  ],
+  [
+   "現場",
+   13
   ],
   [
    "ローン",
    13
   ],
   [
-   "show",
+   "fujitsu",
    13
   ],
   [
-   "startup",
-   13
-  ],
-  [
-   "global",
-   13
-  ],
-  [
-   "acquires",
-   13
-  ],
-  [
-   "force",
+   "expand",
    12
   ],
   [
@@ -130,103 +142,63 @@
    12
   ],
   [
-   "自動",
+   "実証",
    12
-  ],
-  [
-   "wolves",
-   12
-  ],
-  [
-   "airshow",
-   12
-  ],
-  [
-   "beyond",
-   11
-  ],
-  [
-   "fujitsu",
-   11
-  ],
-  [
-   "世界",
-   11
   ],
   [
    "企業",
+   12
+  ],
+  [
+   "show",
    11
   ],
   [
-   "zhuhai",
+   "airshow",
    11
   ],
   [
-   "tesla",
+   "military",
    11
-  ],
-  [
-   "million",
-   11
-  ],
-  [
-   "off",
-   11
-  ],
-  [
-   "実装",
-   11
-  ],
-  [
-   "soldiers",
-   11
-  ],
-  [
-   "musk",
-   11
-  ],
-  [
-   "expand",
-   11
-  ],
-  [
-   "社会",
-   11
-  ],
-  [
-   "growth",
-   10
-  ],
-  [
-   "market",
-   10
-  ],
-  [
-   "製造",
-   10
-  ],
-  [
-   "産業",
-   10
-  ],
-  [
-   "proposes",
-   10
-  ],
-  [
-   "aircraft",
-   10
-  ],
-  [
-   "expands",
-   10
-  ],
-  [
-   "実験",
-   10
   ],
   [
    "production",
+   11
+  ],
+  [
+   "実験",
+   11
+  ],
+  [
+   "CES",
+   11
+  ],
+  [
+   "OS",
+   11
+  ],
+  [
+   "funding",
+   10
+  ],
+  [
+   "musk",
+   10
+  ],
+  [
+   "zhuhai",
+   10
+  ],
+  [
+   "韓国",
+   10
+  ],
+  [
+   "xpeng",
+   10
+  ],
+  [
+   "最前線",
    10
   ],
   [
@@ -234,7 +206,11 @@
    10
   ],
   [
-   "japan",
+   "soldiers",
+   10
+  ],
+  [
+   "machines",
    10
   ],
   [
@@ -242,135 +218,206 @@
    10
   ],
   [
+   "製造",
+   10
+  ],
+  [
    "共同",
    10
   ],
   [
-   "push",
+   "戦略",
+   10
+  ],
+  [
+   "Kozuchi",
+   10
+  ],
+  [
+   "kozuchi",
+   10
+  ],
+  [
+   "mechanics",
+   10
+  ],
+  [
+   "deal",
+   9
+  ],
+  [
+   "expands",
    9
   ]
  ],
  "today_top5": [
   {
-   "title": "China shows a humanoid robot soldier, but combat use is years away",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZldUVFg3R1pqSl9lSl9CbkUtcFFRUjZoRkR1ZzBoUUJ4V1MtV2hRWTBGUTlhbldRTjhMbkp0U0UtZ3Z5eVBXYUMzWGZDR3ppNWhyR2N2NWlYZEVMdVgtaHBtdVoyTVhvZVFqamtScWcwb21BSVlHNm5ZaTlDRWk1Mm5ocVVrR3BBczV2SUNVbS1HLWIzV2dXeEdJeWJXUUFfNDBj?oc=5",
-   "source": "Daily Voice Of Asia",
-   "published": "2026-12-10T07:31:08+00:00",
-   "count": 7,
-   "sources": [
-    "Daily Voice Of Asia",
-    "Modern Diplomacy",
-    "Ratopati",
-    "Reuters",
-    "StratNews Global",
-    "شبكة تواصل الإخبارية"
-   ],
-   "score": 6.84
-  },
-  {
-   "title": "World Mechanics Launches With $30M Pre-Seed to Open the Black Box of Physical AI",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9lcXNTalRBQjhpRjM3SkZkVE9UNFBVTlNPVEp4azVjZ1I2Si1Nem04NEJkOXBOM1VXTGhRTzdDWW95LTNUVTE3M19PVjE1U2JUQWlB?oc=5",
-   "source": "Wowtale",
-   "published": "2026-12-10T08:14:15+00:00",
-   "count": 5,
+   "title": "XPENG Establishes Hong Kong Centre for Physical AI and University Research",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5LSXJQWXBBRXZ0X3huRm9NaTBmc2NNLS1HcHQ0ZFE3aGRZcGx2TExtNG1PNUhjMTlBMjZES0xzYUJFeEtOQWJpYjk0dXZWbHBhRENQNHpGZFRXRVQxY1FuM2dXM2hGZ0YxelNheDRvQTNGVFo3QnpDdXNLa2M?oc=5",
+   "source": "CASRAI",
+   "published": "2026-12-10T17:30:37+00:00",
+   "count": 4,
    "sources": [
     "CASRAI",
-    "Crypto Briefing",
-    "SiliconANGLE",
-    "TechCrunch",
-    "Wowtale"
+    "CnEVPost",
+    "The EV Report",
+    "Unite.AI"
    ],
-   "score": 4.93
+   "score": 3.15
   },
   {
-   "title": "富士通、フィジカルＡＩプラットフォームを開発",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1xV2xKZWJDUDR2RFpOaDV5ZkNiRzhKZG45UHBUSkUwaWdQNjdUTV9KTmMwOGNKM184ZlBLbnExTjR0ZXJCaVV6UElaQ21sU3U4aHVj?oc=5",
-   "source": "化学工業日報 電子版",
-   "published": "2026-12-09T20:01:10+00:00",
-   "count": 4,
-   "sources": [
-    "Unite.AI",
-    "Yahoo!ファイナンス",
-    "テレ東BIZ",
-    "化学工業日報 電子版"
-   ],
-   "score": 3.33
-  },
-  {
-   "title": "富士通、ロボットへのサイバー攻撃を97%検知 物理AI基盤を公開",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE14U2xhOV9wQ3JQYjJjQkQ0YXVHQnc1OEFmTS1ZQmVLR1NvYkliM3ljUUJ1aG1wMXhkSnBFa21KZ2xtVWx2bGpqc1pscF95a1M3UUlwMzZtUHhmQ1ptdGVBbmZMdXFSbXpITExmeGVXQklWUm92?oc=5",
-   "source": "BigGo ファイナンス",
-   "published": "2026-12-09T17:05:00+00:00",
-   "count": 4,
-   "sources": [
-    "BigGo ファイナンス",
-    "TVer",
-    "Yahoo!ニュース",
-    "日テレNEWS NNN"
-   ],
-   "score": 3.2
-  },
-  {
-   "title": "富士通、フィジカルAI基盤「Kozuchi Physical OS」を開発--人と複数のロボットが協働",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE80Nktoc0RFR3UxS0lEU25LR3RRdDB6amZrSUJHZXRJMVRtTlhHLVJCTjFmMHAxT1lEQjNTRUNDSlpta0F5azl1WTlTT180VENCU1YxMkVOVFFMWjBSakNaYTBSUXAteXRLaHVpdXMzVFZXWDVUMmtBNW9LR0wzTmc?oc=5",
-   "source": "Yahoo!ニュース",
-   "published": "2026-12-10T07:15:00+00:00",
+   "title": "LatentWorlds Raises $31 Million Seed Round for Physical A.I. Data",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5BQkVZZld6NUdaOGg2LU5Sb1NfOVBPalNDdFp1Vjg3RjdSQVF4N2tiREx0T0hYdWMycEdCUkQ2Vm11elZYazdLV3Flek55bmlsckhjTkF5WGlSSENCakR2TkQ3ZW9RWlQ5QVJUajhDS0NzbDN0ekFsRWV6VQ?oc=5",
+   "source": "www.trendingtopics.eu",
+   "published": "2026-12-11T08:38:45+00:00",
    "count": 3,
    "sources": [
-    "Mogura VR",
-    "Yahoo!ニュース",
-    "月刊「事業構想」オンライン"
+    "AI Insider",
+    "Ventureburn",
+    "www.trendingtopics.eu"
    ],
-   "score": 2.92
+   "score": 2.91
+  },
+  {
+   "title": "ZaiNar raises $190M at $3.5B to build the infrastructure physical AI lacks",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUUluTHVwcUVmTzlmeGpmVERDVHBNb3RUUU9XVVFZbE1ySTdLRUlvOXJhM1N6ZUU4cGxJaUUtbHRJZXVqUUpRQjk0R0QwdFVXbkZyVEFReU9TUV9oWEoyU0tkUnJ3dm9RMUV0SlNzNFZNdDR0VU9PRjBGLVh5aVNnN09B?oc=5",
+   "source": "The Next Web",
+   "published": "2026-12-10T19:18:43+00:00",
+   "count": 3,
+   "sources": [
+    "Dealroom",
+    "The Next Web",
+    "citybiz"
+   ],
+   "score": 2.42
+  },
+  {
+   "title": "リコー、汎用人型ロボット開発の米Noble Machinesに出資 フィジカルAIとヒューマノイドロボット活用で産業DX実現へ",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8tUzhXbGktc2FSTFpVVFd2Z0lfTDg1TDJNYW5zMmJrMldCd1Z4MTNnaUJtRXdlZ0xDUWhiMTRLZHdKT2syRGpYS3pydTMwRVl4ZHZpNkxjdms0TThDZ3JWRi1nTQ?oc=5",
+   "source": "株式会社インプレス",
+   "published": "2026-12-11T10:27:29+00:00",
+   "count": 2,
+   "sources": [
+    "BRIDGE（ブリッジ）",
+    "株式会社インプレス"
+   ],
+   "score": 1.99
+  },
+  {
+   "title": "Play Robotics、法人向け「フィジカルAI基礎研修」第1期の募集を開始 1人に実機一式が届く全7回のオンライン研修",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Mc09oYnRJRFZtcGJtbTU0UExsV2V1Nnk2cDhnV280NDBIdmdiSktnSWRVaVV0Sl8tb1JOc2xjTkJLM19TOVJtT3pPZ1A3el9Uc2hkSVpjcUdiR0dTakZHNTVpWjRiMkFKQzVwUjhNYUVTSVE?oc=5",
+   "source": "Excite エキサイト",
+   "published": "2026-12-11T08:45:00+00:00",
+   "count": 2,
+   "sources": [
+    "Excite エキサイト",
+    "ロボスタ"
+   ],
+   "score": 1.94
   }
  ],
  "hot_news": [
   {
-   "title": "China shows a humanoid robot soldier, but combat use is years away",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZldUVFg3R1pqSl9lSl9CbkUtcFFRUjZoRkR1ZzBoUUJ4V1MtV2hRWTBGUTlhbldRTjhMbkp0U0UtZ3Z5eVBXYUMzWGZDR3ppNWhyR2N2NWlYZEVMdVgtaHBtdVoyTVhvZVFqamtScWcwb21BSVlHNm5ZaTlDRWk1Mm5ocVVrR3BBczV2SUNVbS1HLWIzV2dXeEdJeWJXUUFfNDBj?oc=5",
-   "source": "Daily Voice Of Asia",
-   "published": "2026-12-10T07:31:08+00:00",
+   "title": "富士通、人とマルチロボットの協働を支援する「Fujitsu Kozuchi Physical OS」V1.0を開発",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAzMTI5Vk9NbFRGbjJjaV9qc3g5ZlhXYXFSRkdkY1JFcm84UEZLZ1dxaEJaV1VGS3NrVFYyTGI2dWJzM2Z4UU1oSU1nQklxMkNzVUdtTF9n?oc=5",
+   "source": "LIGARE（リガーレ）",
+   "published": "2026-12-11T05:22:56+00:00",
+   "count": 9,
+   "sources": [
+    "IT Leaders",
+    "LIGARE（リガーレ）",
+    "Mogura VR",
+    "Yahoo!ニュース",
+    "デジコン",
+    "マイナビニュース"
+   ],
+   "score": 8.35
+  },
+  {
+   "title": "World Mechanics Raises $30M in Pre-Seed Funding for Physical AI Interpretability",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZE9CdG54WjhIT2ZBcmxqVlRvNmxCQWh5SFp6cGttMEpfaWNGWmUwWEdHbURMb1NZc1hjVk9nNVl5VDNjRU1DeTdfa2lBNWVHd20xWUVwa3JFSFRRR3RkeXlvMVJoajJUV2pQSTJwTUQyM3hMSkEzRlNSUE9iWFRWQ1ZOVUtBUlMzVDhsQy0xeTF4Ym9CWFQ3NC1nQUVNdHdGWkg2cndRdnFMb2Y1VVF4Nkd5OUg0M3ZjZEY4dWNUYw?oc=5",
+   "source": "HPCwire",
+   "published": "2026-12-11T02:57:30+00:00",
+   "count": 7,
+   "sources": [
+    "CASRAI",
+    "Crypto Briefing",
+    "HPCwire",
+    "PYMNTS.com",
+    "SiliconANGLE",
+    "Unite.AI"
+   ],
+   "score": 6.28
+  },
+  {
+   "title": "China’s Humanoid Robot Soldier Draws Crowds at Zhuhai, but Combat Use May Be Years Away",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcXFqajliLUJrcXhSQi0xSTZGeExZYWo5cW9lZXJrNzlwNDhHLUxQTS1DcGZMU011VFJFS1R5d3hPbC1GdFM4RjduZDBmTVU2M2gtZnVnbXlNbjA5c09Nb0h6dUFLNXloUlUzdmx4Q29WWU1SdW13YjJTLUhtUS1tQktIcWdCQlpYa0xmdWZCaDdpeVJwZXJRWDJQTmQ3YzROalE?oc=5",
+   "source": "Technology Org",
+   "published": "2026-12-10T14:43:00+00:00",
    "count": 8,
    "sources": [
     "Daily Voice Of Asia",
     "Modern Diplomacy",
-    "Ratopati",
     "Reuters",
     "StratNews Global",
-    "The Korea Times"
+    "Technology Org",
+    "Telegraph India"
    ],
-   "score": 7.82
+   "score": 6.05
   },
   {
-   "title": "富士通、フィジカルAI基盤「Kozuchi Physical OS」を開発--人と複数のロボットが協働",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE80Nktoc0RFR3UxS0lEU25LR3RRdDB6amZrSUJHZXRJMVRtTlhHLVJCTjFmMHAxT1lEQjNTRUNDSlpta0F5azl1WTlTT180VENCU1YxMkVOVFFMWjBSakNaYTBSUXAteXRLaHVpdXMzVFZXWDVUMmtBNW9LR0wzTmc?oc=5",
-   "source": "Yahoo!ニュース",
-   "published": "2026-12-10T07:15:00+00:00",
-   "count": 7,
+   "title": "リコー、汎用人型ロボット開発の米Noble Machinesに出資 フィジカルAIとヒューマノイドロボット活用で産業DX実現へ",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8tUzhXbGktc2FSTFpVVFd2Z0lfTDg1TDJNYW5zMmJrMldCd1Z4MTNnaUJtRXdlZ0xDUWhiMTRLZHdKT2syRGpYS3pydTMwRVl4ZHZpNkxjdms0TThDZ3JWRi1nTQ?oc=5",
+   "source": "株式会社インプレス",
+   "published": "2026-12-11T10:27:29+00:00",
+   "count": 4,
    "sources": [
-    "IT Leaders",
-    "Mogura VR",
-    "Yahoo!ニュース",
-    "マイナビニュース",
-    "日本経済新聞",
-    "月刊「事業構想」オンライン"
+    "BRIDGE（ブリッジ）",
+    "北海道新聞デジタル",
+    "株式会社インプレス",
+    "財経新聞"
    ],
-   "score": 6.81
+   "score": 3.98
   },
   {
-   "title": "World Mechanics Launches With $30M Pre-Seed to Open the Black Box of Physical AI",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9lcXNTalRBQjhpRjM3SkZkVE9UNFBVTlNPVEp4azVjZ1I2Si1Nem04NEJkOXBOM1VXTGhRTzdDWW95LTNUVTE3M19PVjE1U2JUQWlB?oc=5",
-   "source": "Wowtale",
-   "published": "2026-12-10T08:14:15+00:00",
-   "count": 5,
+   "title": "LatentWorlds Raises $31 Million Seed Round for Physical A.I. Data",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5BQkVZZld6NUdaOGg2LU5Sb1NfOVBPalNDdFp1Vjg3RjdSQVF4N2tiREx0T0hYdWMycEdCUkQ2Vm11elZYazdLV3Flek55bmlsckhjTkF5WGlSSENCakR2TkQ3ZW9RWlQ5QVJUajhDS0NzbDN0ekFsRWV6VQ?oc=5",
+   "source": "www.trendingtopics.eu",
+   "published": "2026-12-11T08:38:45+00:00",
+   "count": 4,
    "sources": [
-    "CASRAI",
-    "Crypto Briefing",
-    "SiliconANGLE",
-    "TechCrunch",
-    "Wowtale"
+    "AI Insider",
+    "Ventureburn",
+    "Yahoo Finance",
+    "www.trendingtopics.eu"
    ],
-   "score": 4.93
+   "score": 3.88
+  },
+  {
+   "title": "三菱地所とTMIP、ヒューマノイドロボットによる荷役作業の初期検証を開始。物流全体の効率化と持続性向上を目指す",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1UcFFoMEdqQWwzZmRMZjJRSHYtN29ZSWRUeks1eGRjLVNCRVFrbUkzVS1FT1ZmM2tuSlNXaEw4QjI4Q19fN1Z5aXNIZzlCeEJWZGlpdmNkaEQ3bXV3Z050TExERHNScnB2anRCZUJaYzNtTHMx?oc=5",
+   "source": "AIsmiley",
+   "published": "2026-12-11T07:07:18+00:00",
+   "count": 4,
+   "sources": [
+    "AIsmiley",
+    "レスポンス（Response.jp）"
+   ],
+   "score": 3.8
+  },
+  {
+   "title": "京セラが「CES 2027」に出展",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE53RG4wTGlLbEtWMzN0ZzJmYzdfOXpra2xkWXJueDdnRGpuWnNjRTloX3A1V25ZQjYxSTFkRGJDSlBlcTM0SDdoaDA5THEtaktI?oc=5",
+   "source": "AGARA 紀伊民報",
+   "published": "2026-12-11T05:25:00+00:00",
+   "count": 4,
+   "sources": [
+    "AGARA 紀伊民報",
+    "LIGARE（リガーレ）",
+    "PR TIMES",
+    "日本経済新聞"
+   ],
+   "score": 3.71
   },
   {
    "title": "CTC・INTLOOP Strategy／フィジカルAIの導入判断を標準3カ月で支援 - LOGI-BIZ online",
@@ -385,7 +432,7 @@
     "マイナビニュース",
     "物流ニュースのLNEWS"
    ],
-   "score": 4.86
+   "score": 3.41
   },
   {
    "title": "ＩＮＴＬＰが３日続伸、伊藤忠テクノソリューションズと「フィジカルＡＩ業務変革構想策定支援」提供(ウエルスアドバイザー)",
@@ -399,7 +446,7 @@
     "ニコニコニュース",
     "日本経済新聞"
    ],
-   "score": 4.86
+   "score": 3.4
   },
   {
    "title": "AMD makes second physical AI deal, acquires Robotec.ai",
@@ -414,68 +461,11 @@
     "StorageReview.com",
     "The Fast Mode"
    ],
-   "score": 4.7
-  },
-  {
-   "title": "China shows a humanoid robot soldier at Zhuhai, still steered by a human",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUjZWVVRiNmhacHMtZGlnX0ZJVTJZTzR0d20yQ2xxT2xnN0ZtOHdSNVVyV3NQS3Z3RXhueHU4ZmhXZTc5dzNNbmR0V0pNSjMtSHZqeW0yTUUxT3FWcmxySFRCb1A5T05WdTRRczZsZUYtUGFMcnZMRjNXb1NIVHdfM0E5WVBtNGJjb01IaHdFSm5kQ0VqS3Z3?oc=5",
-   "source": "MLQ.ai",
-   "published": "2026-12-10T05:26:15+00:00",
-   "count": 4,
-   "sources": [
-    "CNA",
-    "MLQ.ai",
-    "Moneycontrol.com",
-    "NewsCord"
-   ],
-   "score": 3.8
-  },
-  {
-   "title": "富士ソフト、シュマルツとフィジカルAI分野で協業 製造／物流現場の自動化を支援：製造マネジメントニュース",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5nTkhzUFp4QjNtQzZlWXJUYXgteXA5TWg3ejM2eGdkWktxMUxpcXkzamdIOGM3VFNDYm1maWJpTjFLQ0pLbW5TM1d6VmVMeWhmeGthYjY3TkpiOTFydENDcnVSdU5rR2txVU5IcTlGSQ?oc=5",
-   "source": "MONOist",
-   "published": "2026-12-09T05:00:00+00:00",
-   "count": 5,
-   "sources": [
-    "LOGISTICS TODAY",
-    "MONOist",
-    "PR TIMES",
-    "株式会社インプレス"
-   ],
-   "score": 3.38
-  },
-  {
-   "title": "富士通、フィジカルＡＩプラットフォームを開発",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1xV2xKZWJDUDR2RFpOaDV5ZkNiRzhKZG45UHBUSkUwaWdQNjdUTV9KTmMwOGNKM184ZlBLbnExTjR0ZXJCaVV6UElaQ21sU3U4aHVj?oc=5",
-   "source": "化学工業日報 電子版",
-   "published": "2026-12-09T20:01:10+00:00",
-   "count": 4,
-   "sources": [
-    "Unite.AI",
-    "Yahoo!ファイナンス",
-    "テレ東BIZ",
-    "化学工業日報 電子版"
-   ],
-   "score": 3.33
-  },
-  {
-   "title": "富士通、ロボットへのサイバー攻撃を97%検知 物理AI基盤を公開",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE14U2xhOV9wQ3JQYjJjQkQ0YXVHQnc1OEFmTS1ZQmVLR1NvYkliM3ljUUJ1aG1wMXhkSnBFa21KZ2xtVWx2bGpqc1pscF95a1M3UUlwMzZtUHhmQ1ptdGVBbmZMdXFSbXpITExmeGVXQklWUm92?oc=5",
-   "source": "BigGo ファイナンス",
-   "published": "2026-12-09T17:05:00+00:00",
-   "count": 4,
-   "sources": [
-    "BigGo ファイナンス",
-    "TVer",
-    "Yahoo!ニュース",
-    "日テレNEWS NNN"
-   ],
-   "score": 3.2
+   "score": 3.29
   }
  ],
  "trend": {
   "dates": [
-   "2026-11-11",
    "2026-11-12",
    "2026-11-13",
    "2026-11-14",
@@ -504,14 +494,14 @@
    "2026-12-07",
    "2026-12-08",
    "2026-12-09",
-   "2026-12-10"
+   "2026-12-10",
+   "2026-12-11"
   ],
   "series": [
    {
     "id": "physical_ai_en",
     "label": "Physical AI (EN)",
     "values": [
-     48,
      52,
      50,
      12,
@@ -537,17 +527,17 @@
      39,
      7,
      12,
-     26,
+     27,
      60,
      38,
-     14
+     40,
+     17
     ]
    },
    {
     "id": "physical_ai_ja",
     "label": "フィジカルAI",
     "values": [
-     45,
      59,
      36,
      3,
@@ -573,17 +563,17 @@
      23,
      7,
      14,
-     20,
-     32,
-     59,
-     25
+     21,
+     35,
+     60,
+     37,
+     22
     ]
    },
    {
     "id": "embodied_ai",
     "label": "Embodied AI (EN)",
     "values": [
-     11,
      4,
      8,
      3,
@@ -595,7 +585,7 @@
      6,
      2,
      1,
-     6,
+     7,
      10,
      7,
      11,
@@ -612,14 +602,14 @@
      2,
      11,
      8,
-     3
+     9,
+     0
     ]
    },
    {
     "id": "humanoid_en",
     "label": "Humanoid robot (EN)",
     "values": [
-     37,
      37,
      31,
      11,
@@ -647,15 +637,15 @@
      13,
      28,
      31,
-     27,
-     21
+     28,
+     43,
+     12
     ]
    },
    {
     "id": "humanoid_ja",
     "label": "ヒューマノイド (JA)",
     "values": [
-     16,
      24,
      17,
      7,
@@ -673,7 +663,7 @@
      21,
      27,
      9,
-     24,
+     25,
      31,
      33,
      31,
@@ -684,7 +674,8 @@
      20,
      14,
      16,
-     10
+     17,
+     13
     ]
    }
   ]
@@ -694,7 +685,7 @@
    "name": "INTEL CORP",
    "core": "INTEL",
    "patents": 1051,
-   "news": 15
+   "news": 8
   },
   {
    "name": "BOSCH GMBH ROBERT",
@@ -706,7 +697,7 @@
    "name": "GOOGLE LLC",
    "core": "GOOGLE",
    "patents": 275,
-   "news": 16
+   "news": 12
   },
   {
    "name": "HONDA MOTOR CO LTD",
@@ -718,7 +709,7 @@
    "name": "SAMSUNG ELECTRONICS CO LTD",
    "core": "SAMSUNG ELECTRONICS",
    "patents": 260,
-   "news": 113
+   "news": 114
   },
   {
    "name": "X DEV LLC",
@@ -730,13 +721,13 @@
    "name": "NVIDIA CORP",
    "core": "NVIDIA",
    "patents": 213,
-   "news": 78
+   "news": 76
   },
   {
    "name": "QUALCOMM INC",
    "core": "QUALCOMM",
    "patents": 206,
-   "news": 8
+   "news": 9
   }
  ]
 }
