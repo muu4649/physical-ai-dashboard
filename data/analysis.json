@@ -1,148 +1,148 @@
 {
- "updated_at": "2026-12-14T09:19:11.241055+00:00",
+ "updated_at": "2026-12-15T15:14:33.880618+00:00",
  "kpi": {
-  "articles_7d": 805,
-  "articles_prev_7d": 855,
-  "sources_7d": 361,
-  "articles_30d": 3263,
-  "total_articles": 17773,
+  "articles_7d": 788,
+  "articles_prev_7d": 807,
+  "sources_7d": 346,
+  "articles_30d": 3377,
+  "total_articles": 17936,
   "oldest_news": "1970-01-01"
  },
  "wordcloud": [
   [
-   "china",
-   70
+   "開発",
+   61
   ],
   [
-   "開発",
+   "china",
    55
   ],
   [
    "ces",
-   37
-  ],
-  [
-   "基盤",
-   31
-  ],
-  [
-   "raises",
-   28
+   42
   ],
   [
    "実装",
-   26
+   32
+  ],
+  [
+   "data",
+   27
+  ],
+  [
+   "基盤",
+   27
   ],
   [
    "富士通",
    26
   ],
   [
-   "data",
-   25
-  ],
-  [
-   "unveils",
-   25
+   "公開",
+   26
   ],
   [
    "支援",
-   25
+   24
   ],
   [
-   "社会",
-   23
+   "技術",
+   24
   ],
   [
    "日本",
    23
   ],
   [
-   "導入",
-   22
-  ],
-  [
-   "技術",
-   22
-  ],
-  [
-   "公開",
-   22
-  ],
-  [
-   "global",
-   21
-  ],
-  [
-   "world",
-   21
-  ],
-  [
-   "中国",
-   20
+   "社会",
+   23
   ],
   [
    "国産",
+   23
+  ],
+  [
+   "raises",
+   23
+  ],
+  [
+   "world",
    20
   ],
   [
-   "amd",
-   19
-  ],
-  [
    "launches",
-   19
-  ],
-  [
-   "現場",
-   19
-  ],
-  [
-   "robotec",
-   18
-  ],
-  [
-   "soldier",
-   18
-  ],
-  [
-   "japan",
-   17
-  ],
-  [
-   "million",
-   17
-  ],
-  [
-   "samsung",
-   16
-  ],
-  [
-   "CES",
-   16
-  ],
-  [
-   "産業",
-   16
+   20
   ],
   [
    "アトム",
+   20
+  ],
+  [
+   "unveils",
+   19
+  ],
+  [
+   "中国",
+   19
+  ],
+  [
+   "global",
+   18
+  ],
+  [
+   "導入",
+   18
+  ],
+  [
+   "データ",
+   18
+  ],
+  [
+   "産業",
+   17
+  ],
+  [
+   "戦略",
    16
   ],
   [
-   "世界",
+   "infrastructure",
+   16
+  ],
+  [
+   "現場",
    15
   ],
   [
-   "acquires",
+   "fujitsu",
+   15
+  ],
+  [
+   "soldier",
+   15
+  ],
+  [
+   "million",
+   15
+  ],
+  [
+   "build",
+   15
+  ],
+  [
+   "CES",
+   15
+  ],
+  [
+   "japan",
+   15
+  ],
+  [
+   "future",
    14
   ],
   [
-   "startup",
-   14
-  ],
-  [
-   "machines",
+   "市場",
    14
   ],
   [
@@ -150,51 +150,55 @@
    14
   ],
   [
-   "加速",
+   "世界",
    14
   ],
   [
-   "future",
+   "企業",
    14
-  ],
-  [
-   "infrastructure",
-   14
-  ],
-  [
-   "戦略",
-   14
-  ],
-  [
-   "fujitsu",
-   14
-  ],
-  [
-   "build",
-   14
-  ],
-  [
-   "協業",
-   13
   ],
   [
    "共同",
    13
   ],
   [
-   "soldiers",
+   "kong",
    13
+  ],
+  [
+   "hong",
+   13
+  ],
+  [
+   "基本",
+   13
+  ],
+  [
+   "machines",
+   13
+  ],
+  [
+   "加速",
+   13
+  ],
+  [
+   "industrial",
+   12
   ],
   [
    "strategy",
    12
   ],
   [
-   "出展",
+   "半導体",
    12
   ],
   [
-   "市場",
+   "OS",
+   12
+  ],
+  [
+   "韓国",
    12
   ],
   [
@@ -202,35 +206,35 @@
    12
   ],
   [
-   "hong",
-   12
-  ],
-  [
-   "kong",
-   12
-  ],
-  [
    "noble",
    12
   ],
   [
-   "industrial",
+   "display",
+   12
+  ],
+  [
+   "拠点",
+   12
+  ],
+  [
+   "合意",
+   12
+  ],
+  [
+   "electronics",
    11
   ],
   [
-   "韓国",
+   "korea",
    11
   ],
   [
-   "show",
+   "成長",
    11
   ],
   [
-   "OS",
-   11
-  ],
-  [
-   "企業",
+   "業務",
    11
   ],
   [
@@ -238,104 +242,92 @@
    11
   ],
   [
-   "基本",
+   "deployment",
    11
   ],
   [
-   "出資",
+   "実証",
    11
-  ],
-  [
-   "deal",
-   10
   ]
  ],
  "today_top5": [
   {
-   "title": "大日本印刷とアトム、国産人型ロボットの開発・実用化で基本合意",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE16MlZMLUpEbUotMmpqZUVzeEtBLXBMSzZtb0loYVlvT2RjbUdZaEtibUlMdDFvYWdUMWE4MmRHZ1RxbEk3b045OFdXdkp4SDUzdGJNalpnRmlZWDN2Ymhr0gFkQVVfeXFMTTUwZ3d2bExPNGRMNjd5UDdTcFJDZjVjaVl3aXNJWWkwTTQwVTUwNVVhV0ZlMTVkX0h0WVJaYm9nUFA2cHdhRVdZUmJhRXlPQkZTa0NFdUtBXzFrOVhMNVpJZkppQg?oc=5",
-   "source": "Infoseek",
-   "published": "2026-12-14T07:34:26+00:00",
-   "count": 9,
-   "sources": [
-    "Infoseek",
-    "PR TIMES",
-    "Yahoo!ニュース",
-    "Yahoo!ファイナンス",
-    "ニコニコニュース",
-    "ロボスタ"
-   ],
-   "score": 8.78
-  },
-  {
-   "title": "LG Electronics Wins World's First AI Safety Certification for Humanoid Robot Technology",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5SdVk2VDg1Qm44Zk1oV25obWZndVc1bHFnVDRpRjBjZmNmR2g0aGFURHhOQ3M2bE5YbXRyVWZDaUl6RVRyUjdja2cydzRSek5FLWtB?oc=5",
-   "source": "매일경제",
-   "published": "2026-12-14T06:05:49+00:00",
-   "count": 5,
-   "sources": [
-    "Businesskorea",
-    "The Korea Times",
-    "Unite.AI",
-    "매일경제",
-    "조선일보"
-   ],
-   "score": 4.78
-  },
-  {
-   "title": "国産人型ロボットで協業",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ZSDlRRmk5MjJvZk5FNDdhdUlVaTE3a3B4dmRyVEJpQ3M5SFN6QlppWXFHVnJjMnRkclMwM3plRGZoRjZweS1IRG82RU1MZzhSZnUxQU1kbXFzSHYtZm8tWVN0N1djemhvZ1B2TNIBckFVX3lxTE5yNnZDOGtsUHNnOE1QaTM0Tzl4YmZrRm9oUk1qLTVHMDE0bk1wSUw3Yzh5aS1Ic054UXNHaDdoSEtVb2d0R04tdnl4Q1hZdnJfLWlpOWI5RmVaOTgwaEJNRkZrenhST0d0T3dIUGZBOHR4UQ?oc=5",
-   "source": "Infoseek",
-   "published": "2026-12-14T07:31:45+00:00",
+   "title": "フィジカルAI開発に向けたデータ収集施設がオープン 人がロボットを操作しデータを蓄積 「製造業の底上げができたら」 名古屋のSTATION Ai（CBCテレビ）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0weWNDVWZ6bUVNV24wNnBlQlhyWVhVSDgyaGJqV2dpeHBWM1NvbzhGSzlCbENNalRoY0t6cDF5Y0k2QThoYmlib0I0MFZKaDFrV05EVmxJUlBxVHAwMjhvODNLVmxEdlA1bzZENm5pRE1uLVFoN05xX2JnX2ZjNWc?oc=5",
+   "source": "Yahoo!ニュース",
+   "published": "2026-12-15T09:52:14+00:00",
    "count": 3,
    "sources": [
-    "Infoseek",
-    "時事ドットコム"
+    "TBS NEWS DIG",
+    "Yahoo!ニュース"
    ],
-   "score": 2.93
+   "score": 2.78
   },
   {
-   "title": "LG Electronics、産業用ロボットAIでUL安全認証を取得",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNeTZCWGFQYjN6SmNvZEM4SUxwOGd2VWNFT25xRExkaDVwZC10ZjdxdENoWFJkR05mTDJaazFQMHJTMU9FYW1GR2E1LUF4aWdSNUdER1lKZHRLeE45MGRHMmJVTGp6aVdFZ1Z4VzBoTlRadVplM0NBZzdENnFxeGJqY0s1aGJTRWdYQmgyd09WQ29qSHh2LXNsOA?oc=5",
-   "source": "Unite.AI",
-   "published": "2026-12-14T01:35:03+00:00",
-   "count": 3,
-   "sources": [
-    "Unite.AI",
-    "디지털투데이",
-    "조선일보"
-   ],
-   "score": 2.69
-  },
-  {
-   "title": "South Korea's Hanjin, GS E&C Launch Demonstration of Humanoid Robot Deliveries to Apartment Doorsteps",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBid3hvNHNvRnhONGhHdkhrMTBRWVYyaUZvb19jeHZqOENVMkl2cEpwSU1MdFgyVDhLZlZZU0JRSHFDaUR6VzZzQlF2SzY5ZFp3TVpEM2hHVFY0SWlVQUJaanMtYUR0MFU1RzNscUpKdHIyTzhqTkE?oc=5",
-   "source": "finance.biggo.com",
-   "published": "2026-12-14T08:35:00+00:00",
+   "title": "Zighra Secures Federal Contract To Advance Physical AI For Electromagnetic Intelligence",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOQ2piWUg0ZktPbmlNc0xmRjhlZUp2dkZkblZ1OEZ1b25JM1RmakRhYlEyUk5jSlFyV3ZiVll1MF9HSmNGMkZVZWJpQy1FWFdGUWNkVjgzejhCQ2JsTDJlbXdWbzFmNDAxbFo0VHRmQVFuQ3dUaTJHaGhLbWZTeVpBUFlBTWlUT3dPQjJtbkd0aWhFYnJIaWMyeFp4VkFLRnZRVHdrNVZoMTVWZi16U1RHODNyZVZDYUxjcTBmYU1SQXBJcVh4WTV0cEVqV2pRcEx6X3N2eDFveFpIenRZZFhmeQ?oc=5",
+   "source": "Canadian Manufacturing",
+   "published": "2026-12-15T14:59:58+00:00",
    "count": 2,
    "sources": [
-    "The Korea Herald",
-    "finance.biggo.com"
+    "Canadian Manufacturing",
+    "Mena FN"
+   ],
+   "score": 1.99
+  },
+  {
+   "title": "Manycore Tech Inc. Unveils Real-To-Sim-To-Real Infrastructure for Physical Ai",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNT1ZHVVQwTVMydldjbXo1aWN3Q29YRzdPLWxlWU1aLWFRM2d4NlZ4ZFR0QlF5dFA1dGxkVEgyNi1RYlNfNU0teGNtSHRCTTZkMjBHVUdQV0RzTUlHNDJtSHpQa0tteDh4RjRjMExkWDRvVkNpU1NlRUlNcmlGMXpodjViLU9fcDRyUXNqR0pPV1FfR1gyWG9qUi1KNnZEbTcxaVJYYUN2RUZfVkNsaXNxMlZTVm05M3JyNDBrWElRalM3VDYwbERocw?oc=5",
+   "source": "www.marketscreener.com",
+   "published": "2026-12-15T14:35:51+00:00",
+   "count": 2,
+   "sources": [
+    "The Manila Times",
+    "www.marketscreener.com"
    ],
    "score": 1.98
+  },
+  {
+   "title": "「幸せの丘ありあんす」跡地を3億円で落札 “フィジカルAI”拠点に活用へ 山梨・甲府市",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1icndKeG1GUTVvZWdVeWhGZk1nc1J4WHVfRUNkRkZDNnUyNmJjc25UX2RiMnVsZzRCcVVhSm5fTmFxd0hLT3BWVUQ5OA?oc=5",
+   "source": "TVer",
+   "published": "2026-12-15T14:20:53+00:00",
+   "count": 2,
+   "sources": [
+    "TVer",
+    "Yahoo!ニュース"
+   ],
+   "score": 1.98
+  },
+  {
+   "title": "Kodiak AI Launches Daily Driverless Trucking Service for IKEA in Texas",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNHhrb01nRWp2TnRxbk5COWhsbTNHZDY2UkRSdzhCV0czb0sxby04MC1VZDM0Z0c1ZzhOdXREekh2WVREZUVTMVppTEprVEx0ZWdZOTN3RURBdUY2eGxzZkowcU04RUw1NTZjeWZHNmJRLXBuZ0FrMnVkN2pjeENMTEgyQndtQU8teVoxOEtaZ3R1dElCUUJCcmhOZHVZdjNmSVU5X3RMOVljZzFY?oc=5",
+   "source": "AI Insider",
+   "published": "2026-12-15T12:42:37+00:00",
+   "count": 2,
+   "sources": [
+    "AI Insider",
+    "USA Today"
+   ],
+   "score": 1.93
   }
  ],
  "hot_news": [
   {
-   "title": "大日本印刷とアトム、国産人型ロボットの開発・実用化で基本合意",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE16MlZMLUpEbUotMmpqZUVzeEtBLXBMSzZtb0loYVlvT2RjbUdZaEtibUlMdDFvYWdUMWE4MmRHZ1RxbEk3b045OFdXdkp4SDUzdGJNalpnRmlZWDN2Ymhr0gFkQVVfeXFMTTUwZ3d2bExPNGRMNjd5UDdTcFJDZjVjaVl3aXNJWWkwTTQwVTUwNVVhV0ZlMTVkX0h0WVJaYm9nUFA2cHdhRVdZUmJhRXlPQkZTa0NFdUtBXzFrOVhMNVpJZkppQg?oc=5",
-   "source": "Infoseek",
-   "published": "2026-12-14T07:34:26+00:00",
-   "count": 9,
+   "title": "DNPとアトム、国産ヒューマノイドロボットの社会実装に向けた共同開発を開始",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9Rc3FkeThIaTVNZVdYbVcyeWpkRldiYl9YcVpzanFESzEyWGFmdVpBUmFaVWhqV0hkMEZQWDZQcmY4eUp1aE5qa0owb1NNNFcySmFv?oc=5",
+   "source": "IT Leaders",
+   "published": "2026-12-15T03:11:04+00:00",
+   "count": 11,
    "sources": [
+    "DRONE.jp",
+    "IT Leaders",
     "Infoseek",
     "PR TIMES",
     "Yahoo!ニュース",
-    "Yahoo!ファイナンス",
-    "ニコニコニュース",
-    "ロボスタ"
+    "Yahoo!ファイナンス"
    ],
-   "score": 8.78
+   "score": 9.3
   },
   {
    "title": "ZaiNar Raises US$190 Million at US$3.5 Billion Valuation to Scale Physical AI Infrastructure",
@@ -351,120 +343,119 @@
     "Ventureburn",
     "Yahoo Finance"
    ],
-   "score": 7.96
+   "score": 5.26
   },
   {
-   "title": "LG Electronics Wins World's First AI Safety Certification for Humanoid Robot Technology",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5SdVk2VDg1Qm44Zk1oV25obWZndVc1bHFnVDRpRjBjZmNmR2g0aGFURHhOQ3M2bE5YbXRyVWZDaUl6RVRyUjdja2cydzRSek5FLWtB?oc=5",
-   "source": "매일경제",
-   "published": "2026-12-14T06:05:49+00:00",
-   "count": 5,
+   "title": "LG Display to Unveil Humanoid Robot Face Display at CES",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBLZ09sRjE5MFJPQnJBZFItbVNQWE5Lck5OSE9NMFV3UUhWUWs1c3dyY3JsN0taMVh0Q0dfTjNHaGllLVN3YXNtVkJsNzZTUXJqdGJweE5EY082d3d5TnZnaFVzQk13TmM?oc=5",
+   "source": "THE ELEC, Korea Electronics Industry Media",
+   "published": "2026-12-15T01:46:36+00:00",
+   "count": 6,
    "sources": [
-    "Businesskorea",
+    "BigGo Finance",
+    "MLQ.ai",
+    "Nasdaq",
+    "THE ELEC, Korea Electronics Industry Media",
+    "The Korea Times",
+    "머니투데이"
+   ],
+   "score": 4.98
+  },
+  {
+   "title": "LG Electronics Secures Global Safety Certification for Physical AI Technology in Industrial Robots",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Ic3FvRVN5Tmt3emN1MXpWNFVFMUcybEktOG5aWUpPLWNrdmZackI4MHBPalFobDAtZ1hrd3lXQWdIbkJVbVNqOWM2TUZFOHNyQkpoU0pxTXhxZnpLSWxwNlFVa0FGWUhTLWgxbkoyRDI?oc=5",
+   "source": "Korea IT Times",
+   "published": "2026-12-15T00:25:55+00:00",
+   "count": 6,
+   "sources": [
+    "A3 Association for Advancing Automation",
+    "Korea IT Times",
     "The Korea Times",
     "Unite.AI",
     "매일경제",
     "조선일보"
    ],
-   "score": 4.78
+   "score": 4.88
   },
   {
-   "title": "【週間振り返り】Niantic Spatial、フィジカルAI向け基盤モデル「Vega」を発表",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBfdXlGTGNwSW02QWdKaFhjeVY2elpWWWxieTVVYmJRRU5ucllpdzItekY3di1vcGptc0ZZbTkyNVozSmFhTlN6MVBmRmQ0Wi00ckdkLUdNVHozRFpmWjlYU1pR?oc=5",
-   "source": "Mogura VR",
-   "published": "2026-12-13T23:44:11+00:00",
-   "count": 5,
+   "title": "Play Robotics、法人向け「フィジカルAI基礎研修」第1期の募集開始",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE85V2d4c3hEcEFfYlBaRWhDNlpnVkd2Ml9RdWpTTkppMW5OajkyYXQ0YmgwSFFhRlZlMk1jWE1XVkdkck9BSWNrQ1ZNUHhVMklibjUxcDVLbEZndw?oc=5",
+   "source": "ICT教育ニュース",
+   "published": "2026-12-15T00:54:26+00:00",
+   "count": 4,
    "sources": [
-    "GIGAZINE",
-    "Ledge.ai",
-    "Mogura VR",
-    "PR TIMES"
+    "Excite エキサイト",
+    "ICT教育ニュース",
+    "ロボスタ"
    ],
-   "score": 4.38
+   "score": 3.28
   },
   {
-   "title": "富士通、人とマルチロボットの協働を支援する「Fujitsu Kozuchi Physical OS」V1.0を開発",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAzMTI5Vk9NbFRGbjJjaV9qc3g5ZlhXYXFSRkdkY1JFcm84UEZLZ1dxaEJaV1VGS3NrVFYyTGI2dWJzM2Z4UU1oSU1nQklxMkNzVUdtTF9n?oc=5",
-   "source": "LIGARE（リガーレ）",
-   "published": "2026-12-11T05:22:56+00:00",
-   "count": 9,
-   "sources": [
-    "IT Leaders",
-    "LIGARE（リガーレ）",
-    "Mogura VR",
-    "Yahoo!ニュース",
-    "デジコン",
-    "マイナビニュース"
-   ],
-   "score": 3.13
-  },
-  {
-   "title": "LG Display unveils Real-Face Display for humanoid robots ahead of CES 2027",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSTF5UmJZLUpHbjlZYk15Vnl1OTdXSU5yNURYMVM0N3BaX2FtWWpqZHJYYk1UU2wtSkFGd0pYOXh1RzEyRkpybUxGZlg1YUYtbGQyY2pVNzgyTkpVSHd4YjVRUzEyT0VIclo5SklzT1ctOTZZTlhxb193YW5TaTN2UUxmdkkybzd6MFhDc0lZYjJEVUx0NzVtUEhkTmpBNmNBTzRfMFZTTVdyOUNzRlBqMjJn?oc=5",
-   "source": "The Luxe Review",
-   "published": "2026-12-14T09:13:06+00:00",
+   "title": "Chinese Firms Dominate Robotics Lineup at CES 2027",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPclFoeFVBS1loZjlkQkRzWTBfX2VKaHNkTGZ5OUdxWUtzQjhwN2VKY3ZtNlJ0dS16ZnZxU3FZeUlMM2ZKTDl4ZkEzT0NvXzJzYWFWblVlZmZIX1d0ZmxNWVZsVmJNVkU1WHM2ZG1zSDl2YndQWm01ZlNCa3BpOGlhOHU1cUVOa1c4RlpF?oc=5",
+   "source": "Yicai Global",
+   "published": "2026-12-15T10:10:40+00:00",
    "count": 3,
    "sources": [
-    "BigGo Finance",
-    "The Luxe Review",
-    "머니투데이"
+    "Global Times",
+    "Yicai Global",
+    "매일경제"
    ],
-   "score": 3.0
+   "score": 2.8
   },
   {
-   "title": "国産人型ロボットで協業",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ZSDlRRmk5MjJvZk5FNDdhdUlVaTE3a3B4dmRyVEJpQ3M5SFN6QlppWXFHVnJjMnRkclMwM3plRGZoRjZweS1IRG82RU1MZzhSZnUxQU1kbXFzSHYtZm8tWVN0N1djemhvZ1B2TNIBckFVX3lxTE5yNnZDOGtsUHNnOE1QaTM0Tzl4YmZrRm9oUk1qLTVHMDE0bk1wSUw3Yzh5aS1Ic054UXNHaDdoSEtVb2d0R04tdnl4Q1hZdnJfLWlpOWI5RmVaOTgwaEJNRkZrenhST0d0T3dIUGZBOHR4UQ?oc=5",
-   "source": "Infoseek",
-   "published": "2026-12-14T07:31:45+00:00",
-   "count": 3,
-   "sources": [
-    "Infoseek",
-    "時事ドットコム"
-   ],
-   "score": 2.93
-  },
-  {
-   "title": "日立とSakana AI、フィジカルAIの社会実装に向けセキュリティ・ソブリンAI領域で提携（クラウド Watch）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5EMUg1aElIOE1MWVY5SXF0VmI2S1d0eGIyNmJUd09GQUdZUEo4NlFtU1BIb1JRM0xud0wyOFdrVE55QWlWLTBLRWY0LVRlOVZMcUZ4c2N4WVM3VklHaXdrNHJGRVlXelFJbjdhVEJFYWV2Ml80TzBLUnl2ZzFVaTg?oc=5",
+   "title": "フィジカルAI開発に向けたデータ収集施設がオープン 人がロボットを操作しデータを蓄積 「製造業の底上げができたら」 名古屋のSTATION Ai（CBCテレビ）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0weWNDVWZ6bUVNV24wNnBlQlhyWVhVSDgyaGJqV2dpeHBWM1NvbzhGSzlCbENNalRoY0t6cDF5Y0k2QThoYmlib0I0MFZKaDFrV05EVmxJUlBxVHAwMjhvODNLVmxEdlA1bzZENm5pRE1uLVFoN05xX2JnX2ZjNWc?oc=5",
    "source": "Yahoo!ニュース",
-   "published": "2026-12-14T06:51:00+00:00",
+   "published": "2026-12-15T09:52:14+00:00",
    "count": 3,
    "sources": [
-    "Yahoo!ニュース",
-    "ZDNET Japan"
+    "TBS NEWS DIG",
+    "Yahoo!ニュース"
    ],
-   "score": 2.9
+   "score": 2.78
   },
   {
-   "title": "日立、「盾」のサイバー防御と「剣」のフィジカルAIを両輪に社会インフラの未来に貢献",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBTaG5NRENiLUtzaHdRQXMyemo1RWNFb21WOG1zZmo2b2xud3paYzNTaVZfclVQNUd5WGdGWlNOelp3YldMek9fblc1TUU2Q254Y1VXYU80U1FaY0pleHIzdlJqdndscnM?oc=5",
-   "source": "クラウド Watch",
-   "published": "2026-12-14T02:38:06+00:00",
+   "title": "SERES Launches Physical AI Brand AIROB, Deploys Humanoid Robots in Super Factory",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPakNWb3ZrV1RERk41RlFGVEp1SllJTHJPX094eUNMV2RCaDF0ZExhZHZaSE8zcTZnek1acmhVMTVPYkEtWUx2RDFHcER6alVZZFNLdzNzR2x6dVIwa1RmSEtsdkF4dG5kT1hsSFVtVDd3LV92blBqUVF2NmZnSVpPNG90SV9TMDctQW1XNlk5NjlpSkdZSEFBM2h6VVlrQzh4TVV5d0p6V3pjZGFKSUVOSW9Wc2ZCZDVvb0p4bU9fYlN2dkJfQjdrdTE4U2ZaRGtxaU40Z2ppSWM?oc=5",
+   "source": "Gasgoo",
+   "published": "2026-12-15T07:03:40+00:00",
    "count": 3,
    "sources": [
-    "PR TIMES",
-    "クラウド Watch",
-    "日本経済新聞"
+    "CnEVPost",
+    "Gasgoo",
+    "Pandaily"
    ],
-   "score": 2.73
+   "score": 2.68
   },
   {
-   "title": "LG Electronics、産業用ロボットAIでUL安全認証を取得",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNeTZCWGFQYjN6SmNvZEM4SUxwOGd2VWNFT25xRExkaDVwZC10ZjdxdENoWFJkR05mTDJaazFQMHJTMU9FYW1GR2E1LUF4aWdSNUdER1lKZHRLeE45MGRHMmJVTGp6aVdFZ1Z4VzBoTlRadVplM0NBZzdENnFxeGJqY0s1aGJTRWdYQmgyd09WQ29qSHh2LXNsOA?oc=5",
-   "source": "Unite.AI",
-   "published": "2026-12-14T01:35:03+00:00",
+   "title": "AVITA、クウェートのAlfaresiと業務提携 AIアバターとフィジカルAIの中東展開を図る",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ORFBoajhYdFBsem5xYy1Eamo1U0VDcHpnZGl5amJLNEFDSG1mSHc5bk9KeHZwYUF4bmdHd1M5R0tTNElLN0o0cy16VDhZQzlQRDR6Q0RlS2h4cjB0Y09LSGg5azI?oc=5",
+   "source": "ロボスタ",
+   "published": "2026-12-15T00:30:02+00:00",
    "count": 3,
    "sources": [
+    "ロボスタ",
+    "毎日新聞"
+   ],
+   "score": 2.44
+  },
+  {
+   "title": "Fujitsu develops physical AI platform to support manufacturing automation",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcFFhUjY2MVpEZkVqcllYcWk4YXRUV1FhVnFzN0dCUjRKdG9kNTh6WkVWdzd0QVAtMDdkZHJXVXA1VThUT0d5U2c0eHhxX3RYZ2RGaHhZeVBqTXhsd3ROQnhpM0xNSU4zdmliQmRXcjN0ZlVsN2RESUgySmRLLVdoSjFDNDFzRXNlQVAydFo0TjJYZlhVRGNsbHFEbFN5bDE1eDVTeFdsaWFCWHRmSl9CMzFFOEx0Qk9z?oc=5",
+   "source": "Australian Manufacturing",
+   "published": "2026-12-15T00:25:20+00:00",
+   "count": 3,
+   "sources": [
+    "Australian Manufacturing",
     "Unite.AI",
-    "디지털투데이",
-    "조선일보"
+    "digitimes"
    ],
-   "score": 2.69
+   "score": 2.44
   }
  ],
  "trend": {
   "dates": [
-   "2026-11-15",
    "2026-11-16",
    "2026-11-17",
    "2026-11-18",
@@ -493,14 +484,14 @@
    "2026-12-11",
    "2026-12-12",
    "2026-12-13",
-   "2026-12-14"
+   "2026-12-14",
+   "2026-12-15"
   ],
   "series": [
    {
     "id": "physical_ai_en",
     "label": "Physical AI (EN)",
     "values": [
-     12,
      12,
      18,
      54,
@@ -529,14 +520,14 @@
      45,
      7,
      12,
-     28
+     40,
+     37
     ]
    },
    {
     "id": "physical_ai_ja",
     "label": "フィジカルAI",
     "values": [
-     13,
      19,
      25,
      51,
@@ -565,14 +556,14 @@
      33,
      5,
      9,
-     37
+     48,
+     38
     ]
    },
    {
     "id": "embodied_ai",
     "label": "Embodied AI (EN)",
     "values": [
-     7,
      8,
      5,
      5,
@@ -597,18 +588,18 @@
      2,
      11,
      8,
-     9,
+     10,
      1,
-     1,
+     2,
      3,
-     2
+     4,
+     7
     ]
    },
    {
     "id": "humanoid_en",
     "label": "Humanoid robot (EN)",
     "values": [
-     8,
      24,
      22,
      45,
@@ -636,7 +627,8 @@
      45,
      29,
      12,
-     10,
+     11,
+     36,
      19
     ]
    },
@@ -644,7 +636,6 @@
     "id": "humanoid_ja",
     "label": "ヒューマノイド (JA)",
     "values": [
-     6,
      14,
      12,
      23,
@@ -672,8 +663,9 @@
      20,
      23,
      2,
-     7,
-     25
+     9,
+     38,
+     10
     ]
    }
   ]
@@ -695,7 +687,7 @@
    "name": "GOOGLE LLC",
    "core": "GOOGLE",
    "patents": 275,
-   "news": 7
+   "news": 8
   },
   {
    "name": "HONDA MOTOR CO LTD",
@@ -719,7 +711,7 @@
    "name": "NVIDIA CORP",
    "core": "NVIDIA",
    "patents": 213,
-   "news": 66
+   "news": 64
   },
   {
    "name": "QUALCOMM INC",
