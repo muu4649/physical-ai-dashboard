@@ -1,104 +1,84 @@
 {
- "updated_at": "2026-12-16T09:25:17.122880+00:00",
+ "updated_at": "2026-12-17T01:41:27.157958+00:00",
  "kpi": {
-  "articles_7d": 783,
-  "articles_prev_7d": 794,
-  "sources_7d": 352,
-  "articles_30d": 3419,
-  "total_articles": 18039,
+  "articles_7d": 791,
+  "articles_prev_7d": 791,
+  "sources_7d": 357,
+  "articles_30d": 3475,
+  "total_articles": 18133,
   "oldest_news": "1970-01-01"
  },
  "wordcloud": [
   [
    "開発",
-   63
+   59
   ],
   [
    "ces",
-   50
+   52
   ],
   [
    "china",
-   48
+   47
   ],
   [
    "実装",
-   35
+   38
   ],
   [
    "data",
    31
   ],
   [
-   "raises",
-   25
+   "拠点",
+   29
   ],
   [
    "国産",
-   25
+   27
   ],
   [
-   "公開",
-   23
+   "中国",
+   24
   ],
   [
    "アトム",
-   23
-  ],
-  [
-   "launches",
-   22
-  ],
-  [
-   "基盤",
-   22
+   24
   ],
   [
    "社会",
-   22
+   24
+  ],
+  [
+   "データ",
+   23
   ],
   [
    "日本",
    22
   ],
   [
-   "データ",
-   22
+   "raises",
+   21
+  ],
+  [
+   "公開",
+   20
   ],
   [
    "産業",
-   21
-  ],
-  [
-   "技術",
-   21
-  ],
-  [
-   "中国",
-   21
-  ],
-  [
-   "拠点",
-   21
-  ],
-  [
-   "world",
    20
-  ],
-  [
-   "富士通",
-   20
-  ],
-  [
-   "unveils",
-   19
-  ],
-  [
-   "million",
-   18
   ],
   [
    "製造",
+   19
+  ],
+  [
+   "launches",
+   18
+  ],
+  [
+   "unveils",
    18
   ],
   [
@@ -106,11 +86,19 @@
    17
   ],
   [
-   "infrastructure",
+   "企業",
+   17
+  ],
+  [
+   "加速",
+   17
+  ],
+  [
+   "半導体",
    16
   ],
   [
-   "global",
+   "現場",
    16
   ],
   [
@@ -118,31 +106,47 @@
    16
   ],
   [
-   "企業",
+   "infrastructure",
    16
   ],
   [
-   "加速",
-   16
+   "million",
+   15
+  ],
+  [
+   "global",
+   15
+  ],
+  [
+   "市場",
+   15
+  ],
+  [
+   "戦略",
+   15
+  ],
+  [
+   "safety",
+   15
   ],
   [
    "startup",
    15
   ],
   [
-   "japan",
+   "display",
    15
   ],
   [
-   "現場",
-   15
-  ],
-  [
-   "市場",
+   "world",
    14
   ],
   [
-   "戦略",
+   "korea",
+   14
+  ],
+  [
+   "基盤",
    14
   ],
   [
@@ -150,7 +154,11 @@
    14
   ],
   [
-   "display",
+   "machines",
+   14
+  ],
+  [
+   "三井不動産",
    14
   ],
   [
@@ -166,43 +174,59 @@
    13
   ],
   [
-   "半導体",
-   13
-  ],
-  [
-   "machines",
-   13
-  ],
-  [
-   "latentworlds",
-   12
-  ],
-  [
    "industrial",
-   12
+   13
   ],
   [
-   "korea",
-   12
+   "south",
+   13
   ],
   [
    "実証",
-   12
+   13
   ],
   [
-   "韓国",
-   12
+   "japan",
+   13
   ],
   [
-   "基本",
-   12
+   "技術",
+   13
   ],
   [
    "production",
-   12
+   13
+  ],
+  [
+   "研究",
+   13
+  ],
+  [
+   "大日本印刷",
+   13
+  ],
+  [
+   "合意",
+   13
   ],
   [
    "noble",
+   12
+  ],
+  [
+   "世界",
+   12
+  ],
+  [
+   "technology",
+   12
+  ],
+  [
+   "検証",
+   12
+  ],
+  [
+   "開催",
    12
   ],
   [
@@ -210,11 +234,7 @@
    12
   ],
   [
-   "合意",
-   12
-  ],
-  [
-   "大日本印刷",
+   "基本",
    12
   ],
   [
@@ -226,94 +246,78 @@
    12
   ],
   [
-   "mechanics",
-   11
-  ],
-  [
-   "fujitsu",
-   11
-  ],
-  [
-   "south",
-   11
-  ],
-  [
-   "deployment",
-   11
-  ],
-  [
-   "支援",
-   11
-  ],
-  [
-   "研究",
+   "use",
    11
   ]
  ],
  "today_top5": [
   {
-   "title": "STATION Ai、製造業向けフィジカルAIの検証拠点を名古屋市に開設：製造ITニュース",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5udnM5ZGNrbVF0RzR6ZmxockZCd1VkRFdwSkZ0Wi1LSjFyajFWWURIZnpuVmFvOEcyOTk1N28zQWxwYS1ZZkhnN2JLNXlreDdwamJWQ3RwRkVGeEdkR2xib0NZbkw5bEhXeGltV0ZfVQ?oc=5",
-   "source": "MONOist",
-   "published": "2026-12-16T07:00:00+00:00",
-   "count": 8,
+   "title": "三井不動産×東北大学、都内最大級の半導体共用施設を2027年夏に開設へ‐研究開発から人材育成まで",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1INFd6ZU1OXzRFZkU4SC1nOF9KLW5Ec1pUQ1ZnRWQwTDR0NlNVQS1MVy1CNmEtX3JSSjhPQzRIR0tWaUJ0R1RPdV9ldlU1NkIyMENiWDVFWXh4RzUzRzdHcVR3QWJrdTBLV3o1VldB?oc=5",
+   "source": "au Webポータル",
+   "published": "2026-12-17T01:04:10+00:00",
+   "count": 5,
    "sources": [
-    "Howl.Link",
-    "MONOist",
-    "TBS NEWS DIG",
-    "Yahoo!ニュース",
-    "ZDNET Japan",
-    "月刊「事業構想」オンライン"
+    "PR TIMES",
+    "au Webポータル",
+    "日本経済新聞",
+    "河北新報オンライン",
+    "産経ニュース"
    ],
-   "score": 7.74
+   "score": 4.96
   },
   {
-   "title": "【フィジカルAI】NVIDIA(R) Jetson AGX Orin(TM)搭載エッジAIコンピューター『reComputer Classic J501』フィジカルAI開発を加速する開発キット互換の即戦力モデル",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE95Qmt6VnJjUkFKQm5Lal9YZkRsWklOZVBGZGRpUXh2M1ZjZkZSQnRNNlZHM3JvYXd1MlhyaDdSTHJqaWI5bGw0Wkk3Njc0LW1GWGRIVg?oc=5",
-   "source": "ASCII.jp",
-   "published": "2026-12-16T04:59:18+00:00",
+   "title": "東北大×三井不動産 フィジカルＡＩ拠点 東京に",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9qTlBNUFBST0F3d0JUNlQwMEVfdVB1TURDZ0hQTEFCQVpoYzExYmY4cV9KRHo3RWtJcjlDcFhiRTVtR1lJQjd0bnNsdkJ2TXFWQUtXR1hhUG9wdw?oc=5",
+   "source": "北海道新聞デジタル",
+   "published": "2026-12-16T20:00:00+00:00",
+   "count": 4,
+   "sources": [
+    "NEWSjp",
+    "北海道新聞デジタル",
+    "南日本新聞",
+    "沖縄タイムス社"
+   ],
+   "score": 3.7
+  },
+  {
+   "title": "Anthropic and Arm Want to Help AI Agents Run Physical Devices",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTjlDY18zNDBXTEljMGdKVFNaVkVUX2kxX1JORkdqTWRGM2JTVE9yYTFHZzBYRGtReHBDVi1xczZOM0FwN1h0V1NJeFh1Tzd0YnZPaWtKaHRGX3E0MUFVeHZKeXkyWC0wMHhFOU11SEhmMGl4VzFXRFBOSFpwLU15T3lxUy1rQnJyc0ZBT3VleTh1WnRuemFwM1Z6WldnNG0wNDlqUGlBOWVsWGRUQVFRZklyM2R0UEJyYjJZ?oc=5",
+   "source": "PYMNTS.com",
+   "published": "2026-12-16T21:21:43+00:00",
    "count": 3,
    "sources": [
-    "ASCII.jp",
-    "PR TIMES",
-    "テクノエッジ TechnoEdge"
+    "PYMNTS.com",
+    "Quartz",
+    "RuntimeWire"
    ],
    "score": 2.82
   },
   {
-   "title": "How Will U Power Limited (NASDAQ:UCAR) Use Embodied AI Data for Robotic Battery Swapping?",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNNnNTbkdNdWxBa0lGbXdSc0NhV0h4T0tBTG5XM054RE0xUVRSQ3BERDR2ckQxd2xfLXRqUFFYdWRwazV2MTVrMlN1T1FIemdtSkxVS3ZwZ1BmdmNPemxxRkJNUExoWWNBb2lsaFh4aUp1RDhYN0ZEbW04cGFOaFMxVWpJeXcwQVlVYzVqblEtQVdzamJlcVZxdTlIUWtja3JUU3lKMlZsWUhDQnFyOTNxd1lFbHFWMlVDR2dPVWdGM0laLVVWcmM3Mm5n?oc=5",
-   "source": "Kalkine",
-   "published": "2026-12-16T06:56:00+00:00",
-   "count": 2,
+   "title": "Anthropic brings Arm onboard to advance the Model Hardware Standard for physical AI devices",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSWlWaEN6Y0xQTFZFTzhscTlsT043S2ZCX1RxbHRaQTl2aTdTN0dQcERUUkxGWG1XYmQ3aWdjbEVxYm9TY29ZajRSa3lOMzhnUEtob1hpYzJObW9lWDRnejVQUnIxUC1SeGlWZ0dnamNhS2dXaVp2dnRsOVNLVmtnRTliVk0yMGI3b2JDX2lwNlBCLW85dHkzQW9vM0hha1dpZWlpd29ad0ZtOTFmUkphM0hwcnZwQ0cwbURaT3U4YW01VEpJMk93?oc=5",
+   "source": "SiliconANGLE",
+   "published": "2026-12-16T16:00:00+00:00",
+   "count": 3,
    "sources": [
-    "Kalkine",
-    "Quantisnow"
+    "Anthropic",
+    "Bloomberg",
+    "SiliconANGLE"
    ],
-   "score": 1.93
+   "score": 2.62
   },
   {
-   "title": "国産ヒューマノイドロボットに立ちはだかる｢雨と油｣。アトムと大日本印刷が実用化に挑む (BUSINESS INSIDER JAPAN)",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMDUzanJNRVk3MWtYT29rR2dveEtkbmRfWVZpQzNTcHBwS2RYRTBSeUJwVUtDdl9waUQ5NE5ka3ZKRjhzZVJZNWNyWEdrY3lfcDRJNTlVYkk1cjY2SEFpVlBQQW1UQ0RBWlhVdEVNeWZJUGJ3QVhTNERpX2pGWWxFYmwwbFZtaUtwQl9FMktR?oc=5",
-   "source": "Yahoo!ニュース",
-   "published": "2026-12-15T21:12:06+00:00",
-   "count": 2,
+   "title": "STATION Ai、製造業向けフィジカルAIの検証拠点を名古屋市に開設：製造ITニュース",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5udnM5ZGNrbVF0RzR6ZmxockZCd1VkRFdwSkZ0Wi1LSjFyajFWWURIZnpuVmFvOEcyOTk1N28zQWxwYS1ZZkhnN2JLNXlreDdwamJWQ3RwRkVGeEdkR2xib0NZbkw5bEhXeGltV0ZfVQ?oc=5",
+   "source": "MONOist",
+   "published": "2026-12-16T07:00:00+00:00",
+   "count": 3,
    "sources": [
+    "Howl.Link",
+    "MONOist",
     "Yahoo!ニュース"
    ],
-   "score": 1.69
-  },
-  {
-   "title": "Zighra Secures Federal Contract To Advance Physical AI For Electromagnetic Intelligence",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOQ2piWUg0ZktPbmlNc0xmRjhlZUp2dkZkblZ1OEZ1b25JM1RmakRhYlEyUk5jSlFyV3ZiVll1MF9HSmNGMkZVZWJpQy1FWFdGUWNkVjgzejhCQ2JsTDJlbXdWbzFmNDAxbFo0VHRmQVFuQ3dUaTJHaGhLbWZTeVpBUFlBTWlUT3dPQjJtbkd0aWhFYnJIaWMyeFp4VkFLRnZRVHdrNVZoMTVWZi16U1RHODNyZVZDYUxjcTBmYU1SQXBJcVh4WTV0cEVqV2pRcEx6X3N2eDFveFpIenRZZFhmeQ?oc=5",
-   "source": "Canadian Manufacturing",
-   "published": "2026-12-15T14:59:58+00:00",
-   "count": 2,
-   "sources": [
-    "Canadian Manufacturing",
-    "Mena FN"
-   ],
-   "score": 1.55
+   "score": 2.31
   }
  ],
  "hot_news": [
@@ -331,7 +335,7 @@
     "ZDNET Japan",
     "月刊「事業構想」オンライン"
    ],
-   "score": 7.74
+   "score": 6.17
   },
   {
    "title": "DNPとアトム、国産ヒューマノイドロボットの社会実装に向けた共同開発を開始",
@@ -345,25 +349,70 @@
     "Infoseek",
     "PR TIMES",
     "Yahoo!ニュース",
-    "Yahoo!ファイナンス"
+    "ニコニコニュース"
    ],
-   "score": 7.23
+   "score": 5.77
   },
   {
-   "title": "Physical AI Data Startup Aktoria Raises $6M Seed Led by Accel",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5aZFdhSU5RUWNRQWt2aDRWSncxOUhtcy03dVJKOVhpYWhUN3EzYWhtX3dHb3VJU29zQVV2TXlkMUNuUHhCcVUyeGJMblY4cThkNVI4?oc=5",
-   "source": "Wowtale",
-   "published": "2026-12-15T21:13:07+00:00",
-   "count": 8,
+   "title": "LatentWorlds Secures $31M Seed Round to Build Data Infrastructure for Physical AI",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVkJ0a3J1TVczd2F6S0FBZGVUWm9Qd3JZSVhuTWdqU3ZGMEFaRzBYdzZuM3phS2huTkMwQ0c0S2NBNTVIQ3NZZ3JfMWJMc1BJZUNJUFh5WXN0Yk1aQUxZME82eWhKRzM1cG5vUjE5RE5jWER0NE9IUHppOS1tQ2NxRFhhWnI5U2I0cC1nSmgyRjJHeHpDN2NhRDRXRWw0LWFPQnNISU5RS3ZueGtmQ0ZrRG9MTGItNHpUMHc?oc=5",
+   "source": "AI Insider",
+   "published": "2026-12-16T08:13:25+00:00",
+   "count": 7,
    "sources": [
     "AI Insider",
     "Robotics & Automation News",
     "Startupticker.ch",
     "Ventureburn",
     "Wowtale",
-    "Yahoo Finance"
+    "www.trendingtopics.eu"
    ],
-   "score": 6.75
+   "score": 5.49
+  },
+  {
+   "title": "Robot Startup Physical Intelligence Raises $1.5 Billion At $20.6 Billion Valuation",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQUU9CNnJqMXhya3haM1FqMnNhRGNBUERnWmFGbXc3Nm4yaXVpRWZ4cEwyeUI1WEFjVjdwT3pYaElBckViSUpUTTdZRWszUmM2U1VaVFhnN0dfLTFnVXljX0haODBGMkZQLWUwalRTcDN4ZEs1RC11QUtmMTBudDJWRkc3V1lzTERBNnNRSTZuWjNNM243YmwtOFR1OWc5RnNCUzlEOXVESmE0emt4cWthUk8tWEtENmhqSHBjOW5RblYtRHFJcTJr?oc=5",
+   "source": "Forbes",
+   "published": "2026-12-16T19:04:46+00:00",
+   "count": 6,
+   "sources": [
+    "Axios",
+    "Forbes",
+    "The Fast Mode",
+    "The Next Web",
+    "Yahoo Finance",
+    "citybiz"
+   ],
+   "score": 5.47
+  },
+  {
+   "title": "三井不動産×東北大学、都内最大級の半導体共用施設を2027年夏に開設へ‐研究開発から人材育成まで",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1INFd6ZU1OXzRFZkU4SC1nOF9KLW5Ec1pUQ1ZnRWQwTDR0NlNVQS1MVy1CNmEtX3JSSjhPQzRIR0tWaUJ0R1RPdV9ldlU1NkIyMENiWDVFWXh4RzUzRzdHcVR3QWJrdTBLV3o1VldB?oc=5",
+   "source": "au Webポータル",
+   "published": "2026-12-17T01:04:10+00:00",
+   "count": 5,
+   "sources": [
+    "PR TIMES",
+    "au Webポータル",
+    "日本経済新聞",
+    "河北新報オンライン",
+    "産経ニュース"
+   ],
+   "score": 4.96
+  },
+  {
+   "title": "東北大×三井不動産 フィジカルＡＩ拠点 東京に",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9qTlBNUFBST0F3d0JUNlQwMEVfdVB1TURDZ0hQTEFCQVpoYzExYmY4cV9KRHo3RWtJcjlDcFhiRTVtR1lJQjd0bnNsdkJ2TXFWQUtXR1hhUG9wdw?oc=5",
+   "source": "北海道新聞デジタル",
+   "published": "2026-12-16T20:00:00+00:00",
+   "count": 4,
+   "sources": [
+    "NEWSjp",
+    "北海道新聞デジタル",
+    "南日本新聞",
+    "沖縄タイムス社"
+   ],
+   "score": 3.7
   },
   {
    "title": "LG Display to Unveil Humanoid Robot Face Display at CES",
@@ -379,7 +428,7 @@
     "The Korea Times",
     "머니투데이"
    ],
-   "score": 3.87
+   "score": 3.08
   },
   {
    "title": "LG Electronics Secures Global Safety Certification for Physical AI Technology in Industrial Robots",
@@ -395,76 +444,36 @@
     "매일경제",
     "조선일보"
    ],
-   "score": 3.79
+   "score": 3.03
   },
   {
-   "title": "【フィジカルAI】NVIDIA(R) Jetson AGX Orin(TM)搭載エッジAIコンピューター『reComputer Classic J501』フィジカルAI開発を加速する開発キット互換の即戦力モデル",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE95Qmt6VnJjUkFKQm5Lal9YZkRsWklOZVBGZGRpUXh2M1ZjZkZSQnRNNlZHM3JvYXd1MlhyaDdSTHJqaWI5bGw0Wkk3Njc0LW1GWGRIVg?oc=5",
-   "source": "ASCII.jp",
-   "published": "2026-12-16T04:59:18+00:00",
+   "title": "Pudu Robotics to debut humanoid robots at CES 2027",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeFVBZm9UUFRLMTRyRWl2M2p4X0tLbkt2aHctYUJBcFgwcmhnalhsdDMzaURPZkVFYW9lcUI1M3JBbkFfUzJzY3BJM29QUFptUU9VWVZRdmJKUEhsSnZ4QTh3V2xieGpPZ0U5YjFlSnk3dHhfWkp6dnl4TTNPaU43a2tKZVhQcDY1OXp0a0tkZEZnRHVYdFhrbGVVOEUyX2c?oc=5",
+   "source": "Robotics & Automation News",
+   "published": "2026-12-16T22:14:00+00:00",
    "count": 3,
    "sources": [
-    "ASCII.jp",
-    "PR TIMES",
-    "テクノエッジ TechnoEdge"
+    "Interesting Engineering",
+    "Robotics & Automation News"
+   ],
+   "score": 2.86
+  },
+  {
+   "title": "Anthropic and Arm Want to Help AI Agents Run Physical Devices",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTjlDY18zNDBXTEljMGdKVFNaVkVUX2kxX1JORkdqTWRGM2JTVE9yYTFHZzBYRGtReHBDVi1xczZOM0FwN1h0V1NJeFh1Tzd0YnZPaWtKaHRGX3E0MUFVeHZKeXkyWC0wMHhFOU11SEhmMGl4VzFXRFBOSFpwLU15T3lxUy1rQnJyc0ZBT3VleTh1WnRuemFwM1Z6WldnNG0wNDlqUGlBOWVsWGRUQVFRZklyM2R0UEJyYjJZ?oc=5",
+   "source": "PYMNTS.com",
+   "published": "2026-12-16T21:21:43+00:00",
+   "count": 3,
+   "sources": [
+    "PYMNTS.com",
+    "Quartz",
+    "RuntimeWire"
    ],
    "score": 2.82
-  },
-  {
-   "title": "Play Robotics、法人向け「フィジカルAI基礎研修」第1期の募集開始",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE85V2d4c3hEcEFfYlBaRWhDNlpnVkd2Ml9RdWpTTkppMW5OajkyYXQ0YmgwSFFhRlZlMk1jWE1XVkdkck9BSWNrQ1ZNUHhVMklibjUxcDVLbEZndw?oc=5",
-   "source": "ICT教育ニュース",
-   "published": "2026-12-15T00:54:26+00:00",
-   "count": 4,
-   "sources": [
-    "Excite エキサイト",
-    "ICT教育ニュース",
-    "ロボスタ"
-   ],
-   "score": 2.55
-  },
-  {
-   "title": "国産ヒューマノイドロボットに立ちはだかる｢雨と油｣。アトムと大日本印刷が実用化に挑む (BUSINESS INSIDER JAPAN)",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMDUzanJNRVk3MWtYT29rR2dveEtkbmRfWVZpQzNTcHBwS2RYRTBSeUJwVUtDdl9waUQ5NE5ka3ZKRjhzZVJZNWNyWEdrY3lfcDRJNTlVYkk1cjY2SEFpVlBQQW1UQ0RBWlhVdEVNeWZJUGJ3QVhTNERpX2pGWWxFYmwwbFZtaUtwQl9FMktR?oc=5",
-   "source": "Yahoo!ニュース",
-   "published": "2026-12-15T21:12:06+00:00",
-   "count": 3,
-   "sources": [
-    "Business Insider Japan",
-    "Yahoo!ニュース"
-   ],
-   "score": 2.53
-  },
-  {
-   "title": "Chinese Firms Dominate Robotics Lineup at CES 2027",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPclFoeFVBS1loZjlkQkRzWTBfX2VKaHNkTGZ5OUdxWUtzQjhwN2VKY3ZtNlJ0dS16ZnZxU3FZeUlMM2ZKTDl4ZkEzT0NvXzJzYWFWblVlZmZIX1d0ZmxNWVZsVmJNVkU1WHM2ZG1zSDl2YndQWm01ZlNCa3BpOGlhOHU1cUVOa1c4RlpF?oc=5",
-   "source": "Yicai Global",
-   "published": "2026-12-15T10:10:40+00:00",
-   "count": 3,
-   "sources": [
-    "Global Times",
-    "Yicai Global",
-    "매일경제"
-   ],
-   "score": 2.17
-  },
-  {
-   "title": "SERES Launches Physical AI Brand AIROB, Deploys Humanoid Robots in Super Factory",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPakNWb3ZrV1RERk41RlFGVEp1SllJTHJPX094eUNMV2RCaDF0ZExhZHZaSE8zcTZnek1acmhVMTVPYkEtWUx2RDFHcER6alVZZFNLdzNzR2x6dVIwa1RmSEtsdkF4dG5kT1hsSFVtVDd3LV92blBqUVF2NmZnSVpPNG90SV9TMDctQW1XNlk5NjlpSkdZSEFBM2h6VVlrQzh4TVV5d0p6V3pjZGFKSUVOSW9Wc2ZCZDVvb0p4bU9fYlN2dkJfQjdrdTE4U2ZaRGtxaU40Z2ppSWM?oc=5",
-   "source": "Gasgoo",
-   "published": "2026-12-15T07:03:40+00:00",
-   "count": 3,
-   "sources": [
-    "CnEVPost",
-    "Gasgoo",
-    "Pandaily"
-   ],
-   "score": 2.08
   }
  ],
  "trend": {
   "dates": [
-   "2026-11-17",
    "2026-11-18",
    "2026-11-19",
    "2026-11-20",
@@ -493,14 +502,14 @@
    "2026-12-13",
    "2026-12-14",
    "2026-12-15",
-   "2026-12-16"
+   "2026-12-16",
+   "2026-12-17"
   ],
   "series": [
    {
     "id": "physical_ai_en",
     "label": "Physical AI (EN)",
     "values": [
-     18,
      54,
      52,
      35,
@@ -527,16 +536,16 @@
      45,
      7,
      12,
-     40,
-     49,
-     20
+     41,
+     50,
+     52,
+     3
     ]
    },
    {
     "id": "physical_ai_ja",
     "label": "フィジカルAI",
     "values": [
-     25,
      51,
      46,
      30,
@@ -563,16 +572,16 @@
      33,
      5,
      9,
+     49,
      48,
-     46,
-     20
+     38,
+     3
     ]
    },
    {
     "id": "embodied_ai",
     "label": "Embodied AI (EN)",
     "values": [
-     5,
      5,
      13,
      6,
@@ -601,14 +610,14 @@
      3,
      4,
      9,
-     4
+     6,
+     0
     ]
    },
    {
     "id": "humanoid_en",
     "label": "Humanoid robot (EN)",
     "values": [
-     22,
      45,
      37,
      18,
@@ -635,16 +644,16 @@
      29,
      13,
      11,
-     38,
-     32,
-     8
+     39,
+     33,
+     25,
+     1
     ]
    },
    {
     "id": "humanoid_ja",
     "label": "ヒューマノイド (JA)",
     "values": [
-     12,
      23,
      12,
      8,
@@ -671,9 +680,10 @@
      24,
      2,
      9,
-     38,
-     17,
-     6
+     41,
+     18,
+     11,
+     3
     ]
    }
   ]
@@ -719,7 +729,7 @@
    "name": "NVIDIA CORP",
    "core": "NVIDIA",
    "patents": 213,
-   "news": 66
+   "news": 67
   },
   {
    "name": "QUALCOMM INC",
