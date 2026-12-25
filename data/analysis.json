@@ -1,68 +1,60 @@
 {
- "updated_at": "2026-12-24T01:07:53.204961+00:00",
+ "updated_at": "2026-12-25T01:01:59.328420+00:00",
  "kpi": {
-  "articles_7d": 740,
-  "articles_prev_7d": 809,
-  "sources_7d": 332,
-  "articles_30d": 3574,
-  "total_articles": 18900,
+  "articles_7d": 688,
+  "articles_prev_7d": 788,
+  "sources_7d": 315,
+  "articles_30d": 3494,
+  "total_articles": 18980,
   "oldest_news": "1970-01-01"
  },
  "wordcloud": [
   [
    "開発",
-   54
-  ],
-  [
-   "china",
-   45
-  ],
-  [
-   "ces",
-   40
+   55
   ],
   [
    "実証",
    38
   ],
   [
-   "モデル",
-   25
+   "china",
+   37
   ],
   [
-   "大和ハウス",
-   24
+   "ces",
+   34
   ],
   [
    "協業",
-   23
+   30
+  ],
+  [
+   "大和ハウス",
+   26
   ],
   [
    "ソフトバンク",
-   23
-  ],
-  [
-   "拠点",
-   22
-  ],
-  [
-   "データ",
-   21
-  ],
-  [
-   "実装",
-   21
-  ],
-  [
-   "日本",
-   21
-  ],
-  [
-   "現場",
-   21
+   25
   ],
   [
    "国産",
+   23
+  ],
+  [
+   "現場",
+   23
+  ],
+  [
+   "モデル",
+   22
+  ],
+  [
+   "製造",
+   22
+  ],
+  [
+   "建設",
    21
   ],
   [
@@ -74,43 +66,47 @@
    21
   ],
   [
-   "製造",
+   "自動",
    20
   ],
   [
-   "建設",
+   "中国",
    20
+  ],
+  [
+   "実装",
+   20
+  ],
+  [
+   "拠点",
+   18
+  ],
+  [
+   "検証",
+   18
   ],
   [
    "案内",
    18
   ],
   [
-   "中国",
-   18
-  ],
-  [
-   "nvidia",
-   17
-  ],
-  [
-   "自動",
-   17
-  ],
-  [
-   "体験",
-   16
-  ],
-  [
    "導入",
+   17
+  ],
+  [
+   "データ",
+   17
+  ],
+  [
+   "日本",
+   17
+  ],
+  [
+   "半導体",
    16
   ],
   [
-   "billion",
-   15
-  ],
-  [
-   "作業",
+   "事業",
    15
   ],
   [
@@ -122,51 +118,31 @@
    15
   ],
   [
+   "世界",
+   15
+  ],
+  [
+   "産業",
+   15
+  ],
+  [
    "社会",
+   15
+  ],
+  [
+   "nvidia",
    14
+  ],
+  [
+   "技術",
+   13
   ],
   [
    "写真",
-   14
+   13
   ],
   [
    "画像",
-   14
-  ],
-  [
-   "事業",
-   14
-  ],
-  [
-   "検証",
-   14
-  ],
-  [
-   "factory",
-   13
-  ],
-  [
-   "market",
-   13
-  ],
-  [
-   "data",
-   13
-  ],
-  [
-   "基盤",
-   13
-  ],
-  [
-   "研究",
-   13
-  ],
-  [
-   "世界",
-   13
-  ],
-  [
-   "企業",
    13
   ],
   [
@@ -174,23 +150,35 @@
    13
   ],
   [
-   "future",
+   "研究",
+   13
+  ],
+  [
+   "factory",
+   13
+  ],
+  [
+   "billion",
    12
   ],
   [
-   "models",
+   "market",
    12
   ],
   [
-   "工場",
+   "体験",
+   12
+  ],
+  [
+   "規模",
+   12
+  ],
+  [
+   "作業",
    12
   ],
   [
    "共同",
-   12
-  ],
-  [
-   "launches",
    12
   ],
   [
@@ -206,130 +194,141 @@
    12
   ],
   [
-   "産業",
+   "市場",
    12
   ],
   [
-   "center",
-   11
-  ],
-  [
-   "開催",
-   11
-  ],
-  [
-   "調達",
-   11
-  ],
-  [
-   "公開",
-   11
-  ],
-  [
-   "unitree",
-   11
-  ],
-  [
-   "市場",
-   11
-  ],
-  [
-   "規模",
-   11
-  ],
-  [
    "工業",
+   12
+  ],
+  [
+   "models",
    11
   ],
   [
-   "industry",
+   "japan",
+   11
+  ],
+  [
+   "plan",
+   11
+  ],
+  [
+   "data",
+   11
+  ],
+  [
+   "企業",
+   11
+  ],
+  [
+   "基盤",
+   11
+  ],
+  [
+   "launches",
+   11
+  ],
+  [
+   "center",
    10
   ],
   [
-   "unveils",
+   "research",
+   10
+  ],
+  [
+   "unitree",
+   10
+  ],
+  [
+   "言語",
+   10
+  ],
+  [
+   "noetra",
    10
   ]
  ],
  "today_top5": [
   {
-   "title": "ソフトバンクと大和ハウス工業、建設業向けフィジカルAIで協業 ヒューマノイドロボットで内装工事の自動化を検証",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBkZjlqTmVMUHNncGtZMGFMaUxPMXZ5bDBJNHpPNFFGRDlncFhCaXN5TkpqX3R0YklVN1Vtd1RkYVBzSlFYNTZwV01Ma1p5QTNnM21TVVU0ZEtpdU0?oc=5",
-   "source": "LIGARE（リガーレ）",
-   "published": "2026-12-23T23:33:03+00:00",
-   "count": 3,
+   "title": "ルネサスとスタートアップのアトム、ヒューマノイドロボ向け半導体開発で協業",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5qR3hDZjQtWkt3U0hwcHRyUzV1cUwtSE5aMGUzTHdlWDdGTjJaYVdUZThjc1FuN0VUdkhFSzFVbEVnQ3hOckVraFF1M0dxUW1zSUl4Rm5lVmgyQdIBX0FVX3lxTE1DS2Q3VDZfVG5aLWFZdUk0VUNUVUxvR0F4cnJNakVKdklFYUh6V2VMckZ3cGVRblgzYVVpTTlYMVBoeDNUMEZsY1Y2aU5rcEVYOTVIajg5NjZWcG9zT1NJ?oc=5",
+   "source": "DG Lab Haus",
+   "published": "2026-12-24T10:27:54+00:00",
+   "count": 6,
    "sources": [
-    "LIGARE（リガーレ）",
-    "ZDNET Japan",
-    "日刊建設工業新聞"
-   ],
-   "score": 2.93
-  },
-  {
-   "title": "APTOとダイドーが業務提携、ヒューマノイドロボットのAI開発で連携",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ZZElLUVBWMU5nbFRaWUhmLURDX2ZJeEhlU09pQjY2ODF4alJRaXhaNU5DRmRxNnZ3U09JU2pDclJzVmZGSUVuQnU0UFZlaEQ3UnNlbVZZUTdTNXN1aDE40gFkQVVfeXFMUHF6WHZUNVRUTHBGVWUzTnlVM0I1S2R0SlR2Y3pPSTJ6cENyTkZKaHVIdzFxWWYta1gtU3BzTVpVdHU1Y2JUUURwQzBqd3oxaWlmOVl6cFh4dVFrMDlLMmpwaEtvNg?oc=5",
-   "source": "Infoseek",
-   "published": "2026-12-23T15:52:53+00:00",
-   "count": 3,
-   "sources": [
+    "DG Lab Haus",
     "Infoseek",
-    "RBB TODAY",
-    "ライブドアニュース"
-   ],
-   "score": 2.64
-  },
-  {
-   "title": "フィジカルＡＩの基盤モデル開発予算8577億円を了承、財務相",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVl9BLXdlNjd2S1BpVEZEZkk0T1ZiN2drajFqYVFyb19WYnBZdGZPZ0hiSHFtVk1QcWhfOFpIMkxXcDVvaFV1RVA3WUh5bjhOVEN5QVZJSWY3YkM3cFJnQUV3dlJUU1RqcGwyWmkweUpwLWNhRWY3RlNYblNpRTYyV1VNODVHdw?oc=5",
-   "source": "Reuters",
-   "published": "2026-12-23T06:47:43+00:00",
-   "count": 3,
-   "sources": [
-    "Bloomberg.com",
+    "Renesas",
     "Reuters",
-    "Yahoo!ニュース"
+    "Yahoo!ニュース",
+    "時事通信ニュース"
    ],
-   "score": 2.33
+   "score": 4.9
   },
   {
-   "title": "東京都庁でヒューマノイドが来庁者を案内へ…AVITAによるフィジカルAI実証事業",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBnSnRmNnV0UC15UTZBejJWbEIyVTU0LU5IbVhSZlQ4aC1CRmZjMjA4b0pvSWxOTWVia0VSV3B4VUdkRGVDbElwQnBpYzlyblMyWVg0MHFKei1PZG9QQ3F0Ump3?oc=5",
-   "source": "レスポンス（Response.jp）",
-   "published": "2026-12-23T23:00:02+00:00",
+   "title": "ルネサスー続伸 アトムとヒューマノイドロボット向け半導体の開発などで協業",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE14RXBfRHdZRkY0SFV2VDF3VzNGcUttZ1dzOEduekUwbjV0a2o4WHRTdUwteVlpdkNGS2NuVFhIeGlnUDB6cEtWdkNteFdLVFFVb3UwQkVxWnM0TWJfdHFLMlNZWmx0UzF0cG8xZEhxMA?oc=5",
+   "source": "TradingView",
+   "published": "2026-12-24T06:08:56+00:00",
    "count": 2,
    "sources": [
     "PR TIMES",
-    "レスポンス（Response.jp）"
+    "TradingView"
    ],
-   "score": 1.94
+   "score": 1.54
   },
   {
-   "title": "現代自動車、車もロボットも先頭に立つ…アトラスで「ロボットリーダーシップ」を印象付け",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE84QmpWMVV4TW9Rd0szUzN3aEZJYVVMU1QyeS1Ka1BPWWZmNDdvdXloVG9LdGhqeHEyXzE5MGVHVlowVlpyblF4OFYtc0FyOUl3RGFV?oc=5",
-   "source": "매일경제",
-   "published": "2026-12-23T21:47:38+00:00",
-   "count": 2,
+   "title": "【フィジカルAI】教育・研究から搬送の自動化検証まで Elephant Robotics 移動ロボット『myAGV』シリーズ",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBPMHRvZHF2UzJ6VWh4YkdvMWEtRk1DZU9xYWY2S2J4UTZtU0p4eDlVc25KZjhaNm9IUnkxcWVETU1Jd2JNSDJmaXk1cDNuR045NEgwMWZobUpXa2VFSHBTQTJtQkNGT01MdDNn?oc=5",
+   "source": "PR TIMES",
+   "published": "2026-12-24T23:50:01+00:00",
+   "count": 1,
    "sources": [
-    "매일경제"
+    "PR TIMES"
    ],
-   "score": 1.91
+   "score": 0.98
+  },
+  {
+   "title": "フィジカルAI関連銘柄 12月は半導体株下落の中で急騰",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1nMndJUkl2eS1FN1pOZXhpeUhWQWE1d25xNTBhekI1UENzd0VDVU9PSEVKeEJYeGNnWlJPLU9uQTRkcnFnT1ljLXFIWm0xUThocmNrOA?oc=5",
+   "source": "日経CNBC online",
+   "published": "2026-12-24T23:30:00+00:00",
+   "count": 1,
+   "sources": [
+    "日経CNBC online"
+   ],
+   "score": 0.98
+  },
+  {
+   "title": "Beyond the Headline Numbers: 3 Takeaways From ECARX Holdings' Earnings",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNRVFrMFpwOVlzY2Jld3lLNlZZU3lnTldGU0pqTlFiRkFsc2ZDcGwwUFBxV1BHMWREc2NtUVlva25RVk96NE5MT0stVFJVa3J5OFE3VWlSR3NuOXc1VDRaUHhfYmlTOVpPQV9TTi1HZERBcGtJLXFDVHY5eG9sdW81M3ZOdzZDOTQzeS1xcW1EcTJfNnB5STl1aTdGcHRzbjJ4UWdZZ2lEa3lsTC1yRjZFNjZBa1ppeU5VMHMzOFp6S0hwdTUzTlc4RDNGaXBZWmZsTi1nYUtfaUIwTVlpMG54Wmp0SVBTMWM?oc=5",
+   "source": "The Globe and Mail",
+   "published": "2026-12-24T22:05:07+00:00",
+   "count": 1,
+   "sources": [
+    "The Globe and Mail"
+   ],
+   "score": 0.96
   }
  ],
  "hot_news": [
   {
-   "title": "ソフトバンクと大和ハウス工業、建設業向けフィジカルAIで協業 ヒューマノイドロボットで内装工事の自動化を検証",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBkZjlqTmVMUHNncGtZMGFMaUxPMXZ5bDBJNHpPNFFGRDlncFhCaXN5TkpqX3R0YklVN1Vtd1RkYVBzSlFYNTZwV01Ma1p5QTNnM21TVVU0ZEtpdU0?oc=5",
-   "source": "LIGARE（リガーレ）",
-   "published": "2026-12-23T23:33:03+00:00",
+   "title": "ソフトバンクと大和ハウス工業、建設業向けフィジカルAIで協業。施工業務の自動化に向けた共同検証を開始",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBZRWFXUHMzaTFUaU83Y0FKZUo0d1I0ZXRmdGFoZmtqY1ctV3otTGxWZ2d5WlFxRjNacmx4UW5uVUtrd0g1UFZkWU81NWc1VVBUSlpwZHBjT2FJdUF0ejJvYlFCS3pLcXd4U2ItUDg3Nmo?oc=5",
+   "source": "AIsmiley",
+   "published": "2026-12-24T09:12:57+00:00",
    "count": 10,
    "sources": [
+    "AIsmiley",
     "EnterpriseZine",
-    "Housing Tribune Online",
     "IT Leaders",
     "LIGARE（リガーレ）",
     "LOGI-BIZ online",
-    "ZDNET Japan"
+    "Yahoo!ファイナンス"
    ],
-   "score": 9.78
+   "score": 8.03
   },
   {
    "title": "エディオン、ヒューマノイドロボットによる店頭案内の実証実験を開始 囲碁ロボットやAI搭載テレビを試せる売場も",
@@ -345,7 +344,23 @@
     "共同通信PRワイヤー",
     "株式会社インプレス"
    ],
-   "score": 7.96
+   "score": 5.71
+  },
+  {
+   "title": "ルネサスとスタートアップのアトム、ヒューマノイドロボ向け半導体開発で協業",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5qR3hDZjQtWkt3U0hwcHRyUzV1cUwtSE5aMGUzTHdlWDdGTjJaYVdUZThjc1FuN0VUdkhFSzFVbEVnQ3hOckVraFF1M0dxUW1zSUl4Rm5lVmgyQdIBX0FVX3lxTE1DS2Q3VDZfVG5aLWFZdUk0VUNUVUxvR0F4cnJNakVKdklFYUh6V2VMckZ3cGVRblgzYVVpTTlYMVBoeDNUMEZsY1Y2aU5rcEVYOTVIajg5NjZWcG9zT1NJ?oc=5",
+   "source": "DG Lab Haus",
+   "published": "2026-12-24T10:27:54+00:00",
+   "count": 6,
+   "sources": [
+    "DG Lab Haus",
+    "Infoseek",
+    "Renesas",
+    "Reuters",
+    "Yahoo!ニュース",
+    "時事通信ニュース"
+   ],
+   "score": 4.9
   },
   {
    "title": "東京都庁でヒューマノイドが来庁者を案内へ…AVITAによるフィジカルAI実証事業",
@@ -360,7 +375,7 @@
     "ロボスタ",
     "株式会社インプレス"
    ],
-   "score": 5.83
+   "score": 4.18
   },
   {
    "title": "Noetra、国産フィジカルAIの実現に向け大規模言語モデル2種類を開発",
@@ -376,36 +391,62 @@
     "Yahoo!ニュース",
     "レスポンス（Response.jp）"
    ],
-   "score": 5.61
+   "score": 4.02
   },
   {
-   "title": "SB、大和ハウス 建設業に特化したフィジカルAIで協業を開始",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNaXVZdUZQVjRFNmdhaGhKVFhSdTVjWGl1d2FtZ2hpZGlVSDFVMGlXWUxYYXhRM3phS2YtbVk1VW15LVJfU2Vfa0ZmTVlVc1Z1VXZyZi0yaGtsay1PWXRleDd0MEhwOEVaU3NoSXRaX05PNjhIbzMxZlhBRmxVWmExMzgyUEF5Zw?oc=5",
-   "source": "月刊「事業構想」オンライン",
-   "published": "2026-12-23T01:29:34+00:00",
-   "count": 6,
+   "title": "ソフトバンクと大和ハウス、建設業界特化フィジカルAIで協業",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE53cUxKUVVHanBta2I3V2VxTjFSbjJQbk9TTHBhdUpnOUJ3QVpuUGZzM3VTWi03elFoc1VLWF9DNE9sOWJ4RlRoWXVMTm00RTh1ejE4?oc=5",
+   "source": "ZDNET Japan",
+   "published": "2026-12-23T06:00:00+00:00",
+   "count": 7,
    "sources": [
+    "Housing Tribune Online",
     "Impress Watch",
-    "Yahoo!ファイナンス",
+    "ZDNET Japan",
     "ビジネスネットワーク",
     "建設通信新聞Digital",
-    "月刊「事業構想」オンライン",
-    "株式会社インプレス"
+    "月刊「事業構想」オンライン"
    ],
-   "score": 4.32
+   "score": 3.85
+  },
+  {
+   "title": "ソフトバンクと大和ハウスが建設特化のフィジカルAI社会実装へ 国産人型ロボで床工事自動化を検証",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBsYWlRY2dRNDZxV1lJSUNrOHQ4blNQc2x1WS1CT1RlMkkwdU5aLWFDWkZhQnRvdC10WTU4c1VUN1pOVS1EOHpSVzVEcnVTQ3ktRXU1RHJRYnV1NEFqejJVdmMtMWJhZ3hMZFcyTw?oc=5",
+   "source": "ITmedia",
+   "published": "2026-12-24T02:00:00+00:00",
+   "count": 4,
+   "sources": [
+    "BigGo ファイナンス",
+    "ITmedia",
+    "Infoseek",
+    "マイナビニュース"
+   ],
+   "score": 2.9
+  },
+  {
+   "title": "HII, GrayMatter Robotics Deploy AI-Powered Blasting System at Ingalls Shipyard",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYXptcnhvQWNMdHh2X0lrWG5weTg3UWQ1LUVIUENhZHQtaFNBVUo0d3R1RkxlVXNhRUw0VmtqaHdnb1hKY3lvREMyTDA1eEV5MmRsanJqc3BwZUhIVERfTFNfeWNELXQ3dFljeXdqdnFReXR1SVlIZFRyLXRIN2xpT0NRTnNDMS1tdFBReml4RHRCWnRTZWo2Y2NlMU5qUFVJTEI3dFIwMk5SR1lEcGN3UWNxSWhzQQ?oc=5",
+   "source": "AI Insider",
+   "published": "2026-12-24T10:43:04+00:00",
+   "count": 3,
+   "sources": [
+    "AI Insider",
+    "GlobeNewswire",
+    "Unite.AI"
+   ],
+   "score": 2.46
   },
   {
    "title": "「自社ならどう使うか」を検討できるフィジカルAI拠点 リョーサン菱洋が「お茶の水ロボットラボ」を開設｜森山和道 ライター、書評屋",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE43cV83ajVwajA1a05IVV9VOGhZR0RwdWxJaURfVW9FbFRpVWItWUxhY2JyRHJRRXNaZjRzQ09maXVENG5zWWJoUW92TmZLWE5OSTlfZw?oc=5",
    "source": "note",
    "published": "2026-12-23T13:37:38+00:00",
-   "count": 5,
+   "count": 4,
    "sources": [
-    "EnterpriseZine",
     "note",
     "ロボスタ"
    ],
-   "score": 4.26
+   "score": 2.45
   },
   {
    "title": "SoftBank and Daiwa House automate construction work with physical AI",
@@ -419,51 +460,11 @@
     "Telecompaper",
     "The Next Web"
    ],
-   "score": 3.04
-  },
-  {
-   "title": "China’s year of the robot",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTTZ5TzBfcy14aTRmbFJRYnlLVlpkTkQ0Q0hKTW9zeEphUVhwVXVTYldMVFdqckFyTkxOQU1NSzl3SEVkWXM1STVNOE1hYnQzajlhR25kN3NQdkYtVnBtTHlUeUpyNzdrSVk2TVdlNm1QTmt2V3JTTHRKMGtTQmZZaGJ0d0Y?oc=5",
-   "source": "Financial Times",
-   "published": "2026-12-24T01:00:07+00:00",
-   "count": 3,
-   "sources": [
-    "BusinessToday Malaysia",
-    "Financial Times",
-    "TNGlobal"
-   ],
-   "score": 2.99
-  },
-  {
-   "title": "Europe bets on factory know-how in AI robot race against US, China",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdUFtdDZUR1M1WTJlVGJNWnhWTGthenhpTE5Bc2EwazlxWHZJRW81VnNiaGJOZV9paU5vVnFXczA2TzBRQU9NaDkyTmN4U2g2ZHBVUy1qaFIzdFhfX3dkb2NZZEJtWGxFMlFPTWVHV1VKUjd4cVJna2pYMHdEc0YzYks4ak9BX21tUWk3UE5LWGNzbnJRTVo0enpMbmlxeHJqNFlNaU1vQnhDd2c?oc=5",
-   "source": "Reuters",
-   "published": "2026-12-23T17:16:50+00:00",
-   "count": 3,
-   "sources": [
-    "Reuters",
-    "The Japan Times",
-    "digitimes"
-   ],
-   "score": 2.69
-  },
-  {
-   "title": "APTOとダイドーが業務提携、ヒューマノイドロボットのAI開発で連携",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ZZElLUVBWMU5nbFRaWUhmLURDX2ZJeEhlU09pQjY2ODF4alJRaXhaNU5DRmRxNnZ3U09JU2pDclJzVmZGSUVuQnU0UFZlaEQ3UnNlbVZZUTdTNXN1aDE40gFkQVVfeXFMUHF6WHZUNVRUTHBGVWUzTnlVM0I1S2R0SlR2Y3pPSTJ6cENyTkZKaHVIdzFxWWYta1gtU3BzTVpVdHU1Y2JUUURwQzBqd3oxaWlmOVl6cFh4dVFrMDlLMmpwaEtvNg?oc=5",
-   "source": "Infoseek",
-   "published": "2026-12-23T15:52:53+00:00",
-   "count": 3,
-   "sources": [
-    "Infoseek",
-    "RBB TODAY",
-    "ライブドアニュース"
-   ],
-   "score": 2.64
+   "score": 2.18
   }
  ],
  "trend": {
   "dates": [
-   "2026-11-25",
    "2026-11-26",
    "2026-11-27",
    "2026-11-28",
@@ -492,14 +493,14 @@
    "2026-12-21",
    "2026-12-22",
    "2026-12-23",
-   "2026-12-24"
+   "2026-12-24",
+   "2026-12-25"
   ],
   "series": [
    {
     "id": "physical_ai_en",
     "label": "Physical AI (EN)",
     "values": [
-     64,
      31,
      37,
      5,
@@ -519,7 +520,7 @@
      7,
      12,
      42,
-     50,
+     51,
      54,
      53,
      38,
@@ -527,7 +528,8 @@
      17,
      33,
      32,
-     40,
+     42,
+     26,
      0
     ]
    },
@@ -535,7 +537,6 @@
     "id": "physical_ai_ja",
     "label": "フィジカルAI",
     "values": [
-     34,
      54,
      30,
      12,
@@ -561,17 +562,17 @@
      45,
      5,
      12,
-     45,
+     46,
      61,
      29,
-     2
+     31,
+     0
     ]
    },
    {
     "id": "embodied_ai",
     "label": "Embodied AI (EN)",
     "values": [
-     7,
      11,
      4,
      2,
@@ -594,12 +595,13 @@
      9,
      6,
      8,
-     9,
+     10,
      6,
      2,
      4,
      8,
-     2,
+     3,
+     3,
      0
     ]
    },
@@ -607,7 +609,6 @@
     "id": "humanoid_en",
     "label": "Humanoid robot (EN)",
     "values": [
-     34,
      48,
      38,
      8,
@@ -636,14 +637,14 @@
      21,
      28,
      28,
-     2
+     2,
+     0
     ]
    },
    {
     "id": "humanoid_ja",
     "label": "ヒューマノイド (JA)",
     "values": [
-     22,
      21,
      27,
      9,
@@ -670,8 +671,9 @@
      4,
      6,
      14,
-     20,
-     22,
+     21,
+     23,
+     14,
      0
     ]
    }
@@ -682,7 +684,7 @@
    "name": "INTEL CORP",
    "core": "INTEL",
    "patents": 1051,
-   "news": 4
+   "news": 3
   },
   {
    "name": "BOSCH GMBH ROBERT",
@@ -694,7 +696,7 @@
    "name": "GOOGLE LLC",
    "core": "GOOGLE",
    "patents": 275,
-   "news": 8
+   "news": 7
   },
   {
    "name": "HONDA MOTOR CO LTD",
@@ -706,7 +708,7 @@
    "name": "SAMSUNG ELECTRONICS CO LTD",
    "core": "SAMSUNG ELECTRONICS",
    "patents": 260,
-   "news": 114
+   "news": 111
   },
   {
    "name": "X DEV LLC",
@@ -718,7 +720,7 @@
    "name": "NVIDIA CORP",
    "core": "NVIDIA",
    "patents": 213,
-   "news": 68
+   "news": 64
   },
   {
    "name": "QUALCOMM INC",
