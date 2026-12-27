@@ -190236,6 +190236,7 @@
    "source": "Reuters",
    "published": "2026-12-24T06:11:40+00:00",
    "topics": [
+    "humanoid_ja",
     "physical_ai_ja"
    ]
   },
@@ -191538,7 +191539,509 @@
    "topics": [
     "humanoid_ja"
    ]
+  },
+  "0e9f8fe52c055a43": {
+   "id": "0e9f8fe52c055a43",
+   "title": "Wireless Connectivity for Physical AI Part One: What happens when a warehouse robot loses Wi-Fi? - Wi-Fi NOW Global",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNS2FsS3M4ZEROclRQUkF5Tl92QVlMdUQ2SjF0NWRYSGNqclYtZUFsTWotSmRUaDJjaFY0QnRlbW5lbE5VX2VMVHFrMzRSTk00NlBxZ1BsX2ZBY1RCTS14NGJjTkNrWWg5WUs1TDQ0bFY2ZDRHeVJ6WXlxU1REZTAxM09Ma08wNXJZbWR0c0MzLW85S0Y4cERER1BVc0tNazNWU2dhVHJZLU5IVVo5Nk5QVkZCWUNpWlNjVG1sZnZ5NWdhVE5paVN2cHh5MA?oc=5",
+   "source": "Wi-Fi NOW Global",
+   "published": "2026-12-26T09:40:05+00:00",
+   "topics": [
+    "physical_ai_en"
+   ]
+  },
+  "69bef4350cbe11b0": {
+   "id": "69bef4350cbe11b0",
+   "title": "Japan backs Sakana AI with up to $136M for physical AI research",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeDJQSWZUSmJKWkw4NDhVY0NrRC1nM2dUTjNKSzlGRkE5ZnpLb1dSam14NnBPZ2R2RkQ1SHlGM2FnUDYwbExrUmFFV3EyZHdBMVhDN2psN2xsRHF6ekltVjVmeGFjbHBmZkN2N1JibEJnY0ZBMGp4ZVdHM3k0YVc0V0o0UEhMTjduNXMxSVk1UjRXMnQ4ZVprRjFBVGs?oc=5",
+   "source": "Dealroom",
+   "published": "2026-12-25T15:21:52+00:00",
+   "topics": [
+    "physical_ai_en"
+   ]
+  },
+  "57c5fc2a19e03926": {
+   "id": "57c5fc2a19e03926",
+   "title": "NVIDIA Wants to Build AI Models, Not Just the Chips That Run Them",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMU1ybVkySTFkRGZmWmtWYVFBLTh4ZjhFNk1wYnlzb2dibE1YY2RaeEZQZ0hNekJMa1o5cnJTNHFoWXNxQUE1bnBsb2tIb0ZwT2tHNTc2cFpNdy0xVEdUdF9WeGRtS2p4MWpLd2FvTmVNTGdSa2NXdG9RMXlxSkFFVTh4b3U?oc=5",
+   "source": "Yahoo Tech",
+   "published": "2026-12-26T16:41:34+00:00",
+   "topics": [
+    "physical_ai_en"
+   ]
+  },
+  "6a4c6c39b09b73de": {
+   "id": "6a4c6c39b09b73de",
+   "title": "Litchi World White Paper Reports Real-World Robot Validation of Simulation-Trained Policies",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQ0M4MldRbnBsSGVpRmxjRXRXTVdzczlKZU50dDVwenlUT1RsSEpaeU9EWGVuY3N0MlJaYmNRVjVMMHpYZk8zeWZkX1VYMTJZUWlSOFFDa0hoWDhvLVdIenNlUDlxcllWTHhfN1NtWDBXd1Y0YnM1Z2RQenRLY3hDN2VUSTU2SF9ZS0JBU2w1WWt2OWFtWC15c0h3ZkNIbG5VeVByZWl2VUdLWk1BMnJuYUNPbDNPNTcwLVByN1NIX19ic0stSFAtcG1yRk01VkF0OHMxd245MEFmRDRzVzFscFluaWc?oc=5",
+   "source": "StreetInsider",
+   "published": "2026-12-26T14:43:24+00:00",
+   "topics": [
+    "physical_ai_en"
+   ]
+  },
+  "7842c533a741f336": {
+   "id": "7842c533a741f336",
+   "title": "Japan’s Atom & Renesas Partner on Humanoid Robot Chips and Factory Applications",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNem5BT01wWDdQV0s4a2o2dXl0cjVHeVlnY0VyTHNkb1AtY3BiZHE0OVVaTkp6TmhNaXhIZUxMbFFuMWEwOTFISWx4YnFPTDd2bE9SVVI0YTVma09LVUxicnBueVNUamFzNjU0eElsQWZVdnhQV0pxazE3b1JfcFBfTTQxQlpxN04wYWstWnFhSnRteG4tLUVqdmFmdnJ0S0ZhR2ZYQ2wyMTNuYWhmU0hjSEpkWWI?oc=5",
+   "source": "AI Insider",
+   "published": "2026-12-26T13:36:50+00:00",
+   "topics": [
+    "humanoid_en",
+    "physical_ai_en"
+   ]
+  },
+  "8f9d0b84c4b6f640": {
+   "id": "8f9d0b84c4b6f640",
+   "title": "SOOP Demonstrates Supers Humanoid for Event-Based Streamer Support",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbXg4Zi10OW9qcERwZ0ktTXI4bUVUMlBRakhVYnJ2eV94ZUdSRkxDeFBTbzJGTS13QkxsaTl0NFFseEpTeDI1OWlmcEEzOTNMUjVsTzFvWFZTODEwOEhKd0dYX1BVRU0xSWRfYW9xRUpSMDlHNERrTFBYZXZVS2hQeEdkVkNqV09CUEk4WXh1bFNHQQ?oc=5",
+   "source": "Unite.AI",
+   "published": "2026-12-26T14:30:08+00:00",
+   "topics": [
+    "humanoid_en",
+    "physical_ai_en"
+   ]
+  },
+  "d6affdf60f343c2f": {
+   "id": "d6affdf60f343c2f",
+   "title": "The Year in Review - the year in Robotics",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9YX2JoMlVzZDhFN2NpeVhRZ3lrVlJDdWpWM3hRR1FOcm5sQ01rTWlaZVRzQlU3cWE5Tm45Vm9tRGVKbGZ5eTdEMTI0b0x0WWJUZUJZLTRKamJTUDd5?oc=5",
+   "source": "Diginomica",
+   "published": "2026-12-24T09:05:01+00:00",
+   "topics": [
+    "physical_ai_en"
+   ]
+  },
+  "9017e57f6a438b12": {
+   "id": "9017e57f6a438b12",
+   "title": "HardKr Exclusive: Water-Domain Embodied Intelligence Firm Secures Tens of Millions RMB Series A+ Financing to Bet Big on Ocean Physics AI",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1STEg0UF96T2hNOTc4cmEzd1RCdk9fbnlELUd1aXRlcEpGODk4a1FUdUNqNUF3cnNlUTJQWGdfU3ZkelhpV1JsWDQ1YzJLY2J5Z3RF?oc=5",
+   "source": "36Kr",
+   "published": "2026-12-26T10:24:47+00:00",
+   "topics": [
+    "physical_ai_en"
+   ]
+  },
+  "815b42e2fe35da45": {
+   "id": "815b42e2fe35da45",
+   "title": "フィジカルAI、「日本発」へ官民協業が目指すモノ",
+   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1mdkJ3WE0taGFxajJSQTR6NkI1azhyMDNCLW1wYUVZWm8zLTZmNkxqVHc4MndOellUZ1VsZVpLaHRLQQ?oc=5",
+   "source": "ニュースイッチ by 日刊工業新聞社",
+   "published": "2026-12-26T21:03:00+00:00",
+   "topics": [
+    "physical_ai_ja"
+   ]
+  },
+  "316416054caffce9": {
+   "id": "316416054caffce9",
+   "title": "日立・阿部副社長に聞くフィジカルAIの展望 20兆円市場と「暗黙知の継承」：2026年ヒット記事を振り返る（1/3 ページ）",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ZYWZoay1fV2hsQVg3LVNxbmRmQ1ZQZDhXYXIycXhWR3NUT2JYdXJmYWY2cDJ1RUpGZ2g3Wkw2QWxfQllUZEhOM290UGF6d0pFSi11ZFd2LWZPOUFBd0ZDMzlRbGQxTE9MTExEcXNuZVYwQQ?oc=5",
+   "source": "ITmedia",
+   "published": "2026-12-26T23:00:00+00:00",
+   "topics": [
+    "physical_ai_ja"
+   ]
+  },
+  "90a623a6efe7f6bc": {
+   "id": "90a623a6efe7f6bc",
+   "title": "富士通社長「フィジカルAIこそ日本の勝ち筋」 NVIDIAと挑む“脳”の開発：2026年ヒット記事を振り返る（1/4 ページ）",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBSVy1DeDd4V25xUDhQZ2JKRnJKR3RBajdIOWM1OVJzbFRSWFF5cGRlbzM0NU1CRE1qVy1DLUhqZU5jdEFJbkp5a2VVQkcyMHhWTHJXMjJYdGx3TjlGYjVBQ2NndDB6X2dBdjhiMFVacnh6QQ?oc=5",
+   "source": "ITmedia",
+   "published": "2026-12-26T23:00:00+00:00",
+   "topics": [
+    "physical_ai_ja"
+   ]
+  },
+  "053929d13564e045": {
+   "id": "053929d13564e045",
+   "title": "【フィジカルAI】【次世代ロボット】医療画像・産業検査・ロボットの「リアルタイムAI処理」を実現！ホストからセンサー入力まで一貫して支える製品群、「NVIDIA Holoscanエコシステム」",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBuZmJicUVYcUlSUFBPc1hSdEN6LVJ1eXFxbU9zclRERGstNldpVDBPNTE3VmVGb18weUJFTXRkZGlMUGd5dkV1d3FmczRzcjBhMWRYcTBXa3hjQVp4VWc2NzR6U3FaRXdIbnhR?oc=5",
+   "source": "PR TIMES",
+   "published": "2026-12-25T23:50:01+00:00",
+   "topics": [
+    "physical_ai_ja"
+   ]
+  },
+  "6c32329057c7b38a": {
+   "id": "6c32329057c7b38a",
+   "title": "CES 2027、注目すべき5つのトレンド──フィジカルAI・人型ロボ・PC・モビリティ・ウェアラブル",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE00NEVNNWloTkNRa1Z1T2ZmbklMcl80QjBObkZicHB2ZU9zZ0dScDBndnBuRkloTXFkRzVZWG9XeG9XZ29oeFJZZlRnSDRJanB5VzRud1FUVzJaUQ?oc=5",
+   "source": "Forbes JAPAN",
+   "published": "2026-12-26T02:00:00+00:00",
+   "topics": [
+    "physical_ai_ja"
+   ]
+  },
+  "47c00bc1e9443ef8": {
+   "id": "47c00bc1e9443ef8",
+   "title": "富士通、複数ロボットの自律・協調作業を支援するフィジカルAI基盤「Fujitsu Kozuchi Physical OS」を開発",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBkY2cyU2JXczN3SnpJOF84VjFsdTJ6ZlRFbWdTVzROaDVhSzN5S3hNekZQYWs5NWRrVTFaUzAtN0dJWDh2bjZJRnJjdjZPRlRmM2RubjlyWnBEX0xlakRBUzVLTU5RaFNrSmc?oc=5",
+   "source": "ドローンジャーナル",
+   "published": "2026-12-25T09:46:30+00:00",
+   "topics": [
+    "physical_ai_ja"
+   ]
+  },
+  "d6343c7249dd3a0a": {
+   "id": "d6343c7249dd3a0a",
+   "title": "フィジカルＡＩに２９００億円 経産省、政策パッケージ 来夏まで具体化 産業復興",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5NeWdYNjFnX1RlZ09vRXpKZlgtOXlIdlFiRDRfM0QySUVSb0YyN0lTS2g4SkFPb0ZlWlJaM3RCR090U05MVThPaldHRQ?oc=5",
+   "source": "47NEWS",
+   "published": "2026-12-26T02:00:00+00:00",
+   "topics": [
+    "physical_ai_ja"
+   ]
+  },
+  "73a2385f8f7ffc80": {
+   "id": "73a2385f8f7ffc80",
+   "title": "経済産業省・NEDOの研究開発事業に採択〜「Sakana Sawara」開発を加速",
+   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1RT1hQZ1FSSnAxbjYtSjBhQ20wUkdEaDMtRlVfVjB0TkotZDQzcFdYV1VDUHJkZXBQa213NzJ6aE55aTNs?oc=5",
+   "source": "Sakana AI",
+   "published": "2026-12-24T15:00:00+00:00",
+   "topics": [
+    "physical_ai_ja"
+   ]
+  },
+  "5d3c71879a405f14": {
+   "id": "5d3c71879a405f14",
+   "title": "過去には飼い犬の「忘れ物」も…フィジカルAIでも1人の人間でも難しい「7分間の奇跡」、新幹線の車内清掃に密着した",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1XTTlxdjJJN1oySWFhU3d1N2NCdE44aHVJUEwtaUFGSG5lSTVVWDdxM1EyOTNYd3pvUmhTVEFxYjhYUVJQWUZIdi1NcXUxMkFMTXNObXpaOFE3UkVIWEFmZXhBSHJHdUdHeUNVU1pZckFFZXdMOWVYUmc3WkhKTTQ?oc=5",
+   "source": "Yahoo!ニュース",
+   "published": "2026-12-24T21:00:48+00:00",
+   "topics": [
+    "physical_ai_ja"
+   ]
+  },
+  "a0da551305142be9": {
+   "id": "a0da551305142be9",
+   "title": "ロボットワークスとPROTOCORE、フィジカルAI・ハードウェア領域の新規事業支援で協業",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ud2xmLTUwcno3YVBrQXpNTnZlRDVaYlpmZ240MzFCMUNCTkI0eGZERXpVX213MzRNNm5feEVndVR2RG9EVUdpM2NsbEJ4cFZqUEswb2F0b01WMnRMV29pbGhqZXJyUnRiQ1l3?oc=5",
+   "source": "PR TIMES",
+   "published": "2026-12-23T01:00:03+00:00",
+   "topics": [
+    "physical_ai_ja"
+   ]
+  },
+  "cc4bd9815fbd3751": {
+   "id": "cc4bd9815fbd3751",
+   "title": "PROTOCOREとロボットワークス、フィジカルAI・ハードウェア領域の新規事業支援で協業を開始",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBpZ3V0UzBzYnczU2NzSEhaT19jSVlncUFZeXE5aFBiRG9NN0JOOHJ4U2dSTllMa2VNTkxwUnRsc3N2em9xRWhXSHQ1WEJUamhvV1d4U1Joa05jbWU0bTNSeTVwVWxrcXNtdndn?oc=5",
+   "source": "PR TIMES",
+   "published": "2026-12-23T01:00:03+00:00",
+   "topics": [
+    "physical_ai_ja"
+   ]
+  },
+  "8b9c25bc27e42b75": {
+   "id": "8b9c25bc27e42b75",
+   "title": "【無料公開】SUGENA特別レポート「フィジカルAI 2026年総括・2027年大予測」",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBud09vaXJBeTZHOTRRYzQ0eTVGb1BYdmNId1MtR3I0YUhjczc0aXNUQ01YM18xRlNkU0pCVHBYb09pOFc1YlMtMW10dlFrUExGbTVQWXVBWG5jSjhZZDJzQUgzRUN0Y3lwMHB3?oc=5",
+   "source": "PR TIMES",
+   "published": "2026-12-22T01:00:02+00:00",
+   "topics": [
+    "physical_ai_ja"
+   ]
+  },
+  "89040f4f96dab1e1": {
+   "id": "89040f4f96dab1e1",
+   "title": "フィジカルAIで産業用ロボット進化 システム制御が「勝ち筋」に 山田昭雄・NEC執行役兼CAIOインタビュー詳報（時事通信）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1QR1hSeEx5Nkg0MGozMEZuOXFUVDFmWjVCWjRCUUFjOFp6cHlBOXBrWERCdWdBVjVWWHNFcVk2WWJiRmZFR0lHYWVnUl9TenQtOWt2aTAzaFcyLXFPZGpUdW43LWJaUkFnbDdxd1hSWHAycW0xOWc1TE8zRVY3Ykk?oc=5",
+   "source": "Yahoo!ニュース",
+   "published": "2026-12-22T04:10:04+00:00",
+   "topics": [
+    "physical_ai_ja"
+   ]
+  },
+  "46ac2ba4384f8d96": {
+   "id": "46ac2ba4384f8d96",
+   "title": "OpenAI’s New Models Challenge Embodied AI Consensus: Simulation Data Makes a Comeback as Real-Robot Data Is Revalued",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOdHZ1R2wxNmVmQWNvNGFiQW5TRkVsMXRLUUdiUUQ2MmxnWmtuNXhqNWNpWVZTaVdiNFZnOU1CSFhlR1M3bXJjVW8yVzQtMV96TEUzVUdQQkREODNDUUNMdzFpVWtQa3ZPOUx5OXBrdUtQaWRTSDBRRUJNVGppTzB1RnExaFJ5cjZ6OGFjc1BEenVya3pIQnRjSGRWUU8zd3JCQ0JZSUF6M0M5WG13b0NkMFF1d19PaVJoNUVQTXJka3UyYnQ2dGZyMVRFY2dDQmNfWXM5aWU1azNISjBBYmN3UWVwMFdXcmRDNHByZmlkYWxnMHl2R3VueVZ6d3BkUHFjTVE?oc=5",
+   "source": "WEEX",
+   "published": "2026-12-24T21:48:41+00:00",
+   "topics": [
+    "embodied_ai"
+   ]
+  },
+  "9fb4cf7cf6186063": {
+   "id": "9fb4cf7cf6186063",
+   "title": "I Touched the Future With Robotic Hands at the Humanoids Summit",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaEZneEc5azdYMThXbXd0XzY2ZWk2S2RhSzFQYThNTVJWeGpUUGZWSmlfaHBiYWQwME92TkUycUkzZEN1M3pVT3c3ZHRCem12QjJlangyTGdXQTRzQjlsemNhWmpmZllDUk80Zkowb20wYXlWbXNqeTd5Z0YtUXRSRXFqbl83LXFJLW55b2FSUGV3a2JRNkZ3?oc=5",
+   "source": "CNET",
+   "published": "2026-12-26T13:32:07+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "89c56e20b1d17f4e": {
+   "id": "89c56e20b1d17f4e",
+   "title": "The rise of the machines is set to change the trajectory of sports",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQW1SOHoyZVZrT2dLVVhKRVdQWGRuVUYyVlVvNVdtSjFuNGQ5TmxGSzgyY1dNSHFXUFlMeElSaFFUTnBTTnBHUXRjOGZDOU5fQmdVOC0xMXJXVm1CUGNpdV9PZ2hKV0x6dDR2YWk3WWtsUFd2RTNjanZDMnIxejRRSWFKcVYxaE5WdnA2MEpWOVZfLTA?oc=5",
+   "source": "The Globe and Mail",
+   "published": "2026-12-26T13:00:00+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "b01338c28b7bf1c1": {
+   "id": "b01338c28b7bf1c1",
+   "title": "Robot Quits Its Job? Russian Humanoid Syoma Drops Shovel and Walks Away While Clearing Snow",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPM2pyWDI2Y0hHR0FIZF9XNXpBdFZXT0h5aXpMQU41VzFjSU9xamRkb01OWHg5MkRaN25NMHVDQ0FNMlNLMnZWcDNTZ3VMS2Zfakh6VmxZM05mVHYyWXlXbUYxU1JiU2ozU084LVJ6YUZZS1RIVmZGeHhSbFJ6MUg2c21sMVA1S1pUalFwRm5TUjFqM0FXeWRVM1p4RUxEdmxUQVYxNDRMbk5FREExMnpwdE9IREFQY3ltdllpTWVINWlPSEtBblZz0gHPAUFVX3lxTFBQQ0dsblpNdkFfM3lCSWl5cEc3ZmdveHZiMklaNW5oWmxFWGR5SkpYa2NYLUoyNWxWWmR2RkVPZ0hpNlJ0Vkd3Z3NHRnNscGxXbUFsYzl1T1ZPT1FFUGJpYU5oTHJlS2E4TENBSFotcS1jeFduTi0xSTA0NTltR1Q2aThSc2YxcjlhX0FJZTRWSEdGVVU4NWU4dU92cmhLZXlmdHJ4MHRxTjhNZVhCSDNVOTFjZ3hTTmVjZ3RKcnMxRGp4QjRXVWU4eEotdHBVTQ?oc=5",
+   "source": "NDTV",
+   "published": "2026-12-26T08:45:02+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "8d0d2e407a07bc09": {
+   "id": "8d0d2e407a07bc09",
+   "title": "Researchers built a humanoid AI that learns walking and object-handling separately and links them on its own",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUV8wYVhpTFh4S1JLdWJaSUhqUlBQSURnQUtZeDVaMzV4WmRMTno1MV9qd3JaRG9XcXVFYWNGNllnQVpRU2hieE5jb2lRTTQyQUZmM2cyWVRrYVJ4dkJwck85dklJZ1A2aGJBVTNKdkV4RkY0QlpOZ3htNWZ3S182bjhxUEJReUlRb0UyRHA3SjhWZTB5bDFhSzE0VkxFcEJ6UWF5REhMbm9hdmsyWUJjN1FhZmtDMTJWZ2Q4bWxuUzJjMWF1R0otU3NoY0hLbUF3T2kyT3R3?oc=5",
+   "source": "Earth.com",
+   "published": "2026-12-26T19:28:16+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "60955c9eccfd6845": {
+   "id": "60955c9eccfd6845",
+   "title": "Humanoid robot shows off balancing skills on a rolling ball",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9TN0NCTzgyOEhFU0hHUE1GMDNCRUdCQml5bzlYSVZDQXpCVzI1eWJ3bEU2MTR3dzVuMm9fN09fdXlUakdESnFJZkpBQUoxRVYxUXl6M0ZRNVNLck1XUVEtT2F6YmtmTWxOSkpxbW9fZVhQQkg4S0hkNm83Rjc?oc=5",
+   "source": "Xinhua",
+   "published": "2026-12-26T11:35:15+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "abcbb1719f6959d0": {
+   "id": "abcbb1719f6959d0",
+   "title": "South Korea unveils 2.9-meter humanoid robot capable of lifting 600 kg",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSnRhWDN6MXVEQzh2M1JDU0xldjM1aFB1UjhTYmVjYXBCbHJqcEJWLVR6X2xWWk5YRFlBMVVoSHM5ZTREbTNtLTI2TVdPaUcyeTVlS1NDRkxFZDRTbXZsN3UzVGRSaXU4ZTNIbk5iZ294MTY3d3BZSmVkUVJOTnN0eGpXdk9RdWVK?oc=5",
+   "source": "UkrMedia News",
+   "published": "2026-12-26T11:05:44+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "251babc4cddee996": {
+   "id": "251babc4cddee996",
+   "title": "China's humanoid robot output expected to top 100,000 units in 2026",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbmFRUE1IUkM5UmwtREM3TWtUcmtUVXZSOVpvY0VUNVBQc0FjMmRSUUk2TElYX2ZjTDFmNWU5UDlJVlA5X19ZbFB6cnVaWXA0a0sxZ3RvcVNicXA1SkFmNExvOHZiNWN0VnlSNWp4ODJOZzNvaXpNZXVOSE9kN3B6ZElfbHRJNTJqZ2UzY1Q4MVBkYXZ0VE55dXN3YU5SWDJlN2lOcUQ4eWhwTnJSQ2VTM0piN3VsaVBi?oc=5",
+   "source": "巴士的報",
+   "published": "2026-12-26T13:21:00+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "b3a253822165f570": {
+   "id": "b3a253822165f570",
+   "title": "South Korea's SOOP Unveils Humanoid Robot \"SuperS,\" Expands Next-Year Content Support to 12 Billion Won (approximately $9.0 Million)",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5SM3JSN1dSSHE5Z3RRdGx6VW5GTE5xTmpVU1pLRXJOWVBadkk1NnB5TUJ6Z0MwUTNhSFczVHFYc0tEWEZmUURXWjlKckFDeEZTRUFHTkd1b1R2QmVONS1JZzltZ21WcVFHNkJ3MEQ5bFA1VnY5UGc?oc=5",
+   "source": "BigGo Finance",
+   "published": "2026-12-26T12:35:00+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "239dcb565239391f": {
+   "id": "239dcb565239391f",
+   "title": "SOOP Unveils AI Humanoid Robot 'Supers' to Assist Streamers",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaDl2dUF1MnZ3MndCQjNGMTZOaXhwWDZPVWlSNmJFcVlhWi1tc2xlV1FlWXB4c0dhUVNGMTlKZ3hHdlR1Ri00cDZlWFpwR0dYNmFDUk9SWFJDdVBQVkRQS29ETUh6azRKUFYwaVZoT1Y0WGVPa01BWWpKMGVpR3FGNk5RRTJya1dRTzJlc1FNTHh3SDVNMUNYZE5TcEJrYkVHOEE?oc=5",
+   "source": "Seoul Economic Daily",
+   "published": "2026-12-26T10:11:53+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "23a7cf5ba41ce6da": {
+   "id": "23a7cf5ba41ce6da",
+   "title": "Inside a humanoid robot factory in China",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNYmhRSFdWMDdKUV80aWMwcHVKbXBSejNPTzh3cUUtblhJTDFaWExVY1JNOE5QUUN5WVN2UHl6cDlWTUpzQ0dnYWliVlhTV1MycWFtalh4MnEtc0hQbXRIU0JEZV9jTFNfbjNhS2NieTBPM1p1RnhHVWRSTzk3bnQybHNTN2RJWjVDZkFQbFYzQ2ROOTdCMzRmRTFnTU03VnV0QTZVYkIzWjdueTVTWWFKVmlaMUVUQVh1MXlCbkhqeUxwLVI0WTRVQ0dLVUdnUHfSAdQBQVVfeXFMUFJ0b3RYMHloM0Fob09idGt0R2hEdTRqcHdiMUgyVG5zTHlicUJpWF9uSllCZHRyRGRXNnlhYmwxUU1Zc0l2ZGY0ZlN0dkZOSGRlbFNYYTY3Q0R3eUh3RGVqTWJkeVRpQklNVjg5TUt3SVhLeXBrQ25JZVA2aHUwbEpkejFITDVoSzZxM1hSVm1wZlVjYklMbkk1d0JmeEhOc1VKSkRrVjVaUFZsdXNiVWdXWHJOZkVXVldncWdJMURrNXBQVjFqaXpQWF9zWkMtMkc5cGk?oc=5",
+   "source": "News24",
+   "published": "2026-12-26T08:53:36+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "84ff2986db6b0d6e": {
+   "id": "84ff2986db6b0d6e",
+   "title": "Renesas and humanoid startup Atom agree to co-develop robot chips",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNVItWnExOVMxaFc2bDFkTWRIdmZlX2MwYzhqR2liZXhJN1lGUlZoMlZrOGdGRHAxRXNub2NhQW5WdldTZ2IzcWEyekI1WEx6bVVMZkJhdExVd0xvbXh4V2luZUg1Nk5BbEhoX3p0Nnd0Nm92TFZzU2ZpbFBfdFBBWDFOcDRRbDA5R3poRGczdw?oc=5",
+   "source": "MLQ.ai",
+   "published": "2026-12-26T14:24:53+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "f2e2e81268e1f2d1": {
+   "id": "f2e2e81268e1f2d1",
+   "title": "China’s humanoid robot output expected to top 100,000 units in 2026",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdE9peTM0NGIxTUNnNmVBcnBYcUc4LV8xVF9ocWVBYV9KWWZjdW85d0VObGdRYkVoUjBrX0JJRnIyWXRZSC1hSFBnUHNWTnB5LS1FYVQ1U3RDa0drTVlfNXNBVW5TVTc1UUtYc3h4N2RJbGpFX0hqQmFIaDJuay1oYkRNR0Nub0p6bF9CZGcwQ2JFYU11Zk1pS0pvSWxtUVhVS1ZhQ2pB?oc=5",
+   "source": "TV5 Kapatid Network",
+   "published": "2026-12-26T23:31:35+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "79a70ef860b0a2a4": {
+   "id": "79a70ef860b0a2a4",
+   "title": "Robot Meets Robotaxi: Hyundai Motor Group Teases Campaign Celebrating Motional Driverless Operations in Las Vegas | News",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQU1YTDdnUm1yMWV0dlFneUVCZXhVaG5NaFo5b3hPOHV4emVyVGt3V0FVM2tmOEowMDE1ZTNTNlhMRHBjMUZHSEo3TkwtamxBUkxhYTNxQVhiN3NWZURUMDBval8tNHFhY2pEWHd0MVBCTmFmY2FMTGd0YWlZdDhJaG4xdlNLMVVjeENJYk9rWlhZWTYzdjJyaDdqUHBhbk92akt2SnJfbGFyMFBFaUdoTkNn?oc=5",
+   "source": "Hyundai Motor Group",
+   "published": "2026-12-23T00:31:00+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "1a6bcd7bb7209c78": {
+   "id": "1a6bcd7bb7209c78",
+   "title": "Through human eyes: How perception and interaction shape humanoid robot acceptance",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1JS0pfRUx3SzJrU2JmcG5EMmlLQXdFdDg3WW9HQTIyS2pRUTBlQ1Nxc2VjOXFpMEhVRGpLZDVWZTE2VFZTSGlJYU9ZMF83LWV0d08yOGFiemNkM2tmM2RCTWNLalF2dw?oc=5",
+   "source": "Science | AAAS",
+   "published": "2026-11-11T08:00:00+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "ad95596913656a06": {
+   "id": "ad95596913656a06",
+   "title": "Renesas and Atom team up on humanoid chips, joints and all",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE95ZDBXVFpQUkg1UkR0SWJCeE5iblBuQngta3pnN3Zha0xMLVpaQTNCdmdmZ3RnRTBLLVVSWGJzMElzLXZXU0gycjhvRzR1N29janc?oc=5",
+   "source": "Digg",
+   "published": "2026-12-26T16:41:01+00:00",
+   "topics": [
+    "humanoid_en"
+   ]
+  },
+  "fe02f4770821d6b5": {
+   "id": "fe02f4770821d6b5",
+   "title": "韓国SOOP、ヒューマノイド「スーパース」公開…来年のコンテンツ支援を120億ウォン（約15億円）に拡大",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBOT0JDQTZ0bW5LMW5ieWgyTHVqMW5sZ085VVRBdV9TWXlnRTZEaEhlVC1KY2xzS1RJcGVqNFBscTByN2hOZjhqc2VPTVVlalJYdVhfVFhLU3R5clJUX0xURGZkRWNYS0ZoVHhmZXFuTVF1RURN?oc=5",
+   "source": "BigGo ファイナンス",
+   "published": "2026-12-26T12:35:00+00:00",
+   "topics": [
+    "humanoid_ja"
+   ]
+  },
+  "29f294b6146bbf31": {
+   "id": "29f294b6146bbf31",
+   "title": "LG Display、目を合わせるロボット向け顔ディスプレイを発表",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQa1BpbUgwYzNWcWwwUm9vLUVocHJxUUJQaVhncUVMdVBka0ZxOW94Q3lSREo5VTFvR2pEZXVRZVkwdzdpZU5QTkpIaDJ4N1JPRjM3V0tNNWZHbUpqOEhNVjdzTXVqaGJ1TGtzVFluQWV0bnRfWjkzMjdRUDRwY3hCTTVfVEoyNUhs?oc=5",
+   "source": "Pasquale Pillitteri",
+   "published": "2026-12-26T09:44:24+00:00",
+   "topics": [
+    "humanoid_ja"
+   ]
+  },
+  "a9bcec438c9ad5ab": {
+   "id": "a9bcec438c9ad5ab",
+   "title": "エディオンなんば本店にて、 ヒューマノイドロボットによる店頭案内・商品説明の実証実験を開始 ～ AI家電・ロボットが集結する体験コーナーも併せて新設 ～ 株式会社エディオン",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE10U0JVX01yOU9hRWRlU1o1OW5CSXREVTF2cEppNWlkQUg0VzFrOUhxZHJKQXk2SlF6Z3FzYndDN1hGbFA0V2tfU3dOUmhlOGdabzdNV0ozRmdCWmNIb3c?oc=5",
+   "source": "新潟日報",
+   "published": "2026-12-22T08:00:00+00:00",
+   "topics": [
+    "humanoid_ja"
+   ]
+  },
+  "33097b797cf74354": {
+   "id": "33097b797cf74354",
+   "title": "2027年の人工知能で何が起こるのか",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaDR3NDFndWpZeThCOEljQXVtRXJUT1pDNjJ1dDV0ZW83V2VoVkxqaUNoRkpPRTRxYTNYcXpCU2wyb0NCcnQ0V0VWajhjQUQ0eHI2dDlqSk9KZ3Rhc21OVnU5ckdVek9KZ093WDc1ZjktU0ZEUUpnT19RMkZGandidmoycEtPa3lUc3U4cFJFcw?oc=5",
+   "source": "Pasquale Pillitteri",
+   "published": "2026-12-26T14:49:15+00:00",
+   "topics": [
+    "humanoid_ja"
+   ]
+  },
+  "7a18239b90aef2d6": {
+   "id": "7a18239b90aef2d6",
+   "title": "韓国のKBS歌謡祭でヒューマノイドがK-POP歌手と共演 ROBOTISの機体が舞台に【動画】",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5PQ2ItSllMdDFHSVNJNVNzdlJHbi1tY005cnZPSU55YUVyVVE0TTRSSEVkcWJlR2poR3I1d2Y0SVplUkZIc25jeUlsUHJvazgtT19GYkhVaTFHT21hQ0w0cXdPOE0?oc=5",
+   "source": "ロボスタ",
+   "published": "2026-12-25T08:00:03+00:00",
+   "topics": [
+    "humanoid_ja"
+   ]
+  },
+  "bdab24ee1b7bc895": {
+   "id": "bdab24ee1b7bc895",
+   "title": "Xpeng、ヒューマノイド量産へロボットR&D人員1000人超に拡大",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWWYzTDU4Tms4QmdxWHFvUERXQUR1Sm9FMVlicE05NlZNMjJRbXgtVW5sX0dnMTNuT2hhY25WeE5rbDRFelpodVB3Y0xrRHo0MXY4UkprbDQzalYzeUFDZ056MEpuSko1bFpiQ2RrV3gtdlNfeV80OGxMdkpMbGRFdm5YQjJxTmRtVHVPdDRBUVZSbnNrUG5jUnJNMDZNWThuYXpJeUJB?oc=5",
+   "source": "디지털투데이",
+   "published": "2026-12-26T06:03:38+00:00",
+   "topics": [
+    "humanoid_ja"
+   ]
+  },
+  "4001b503bd39756c": {
+   "id": "4001b503bd39756c",
+   "title": "ルネサス、「人型ロボット」で新興企業アトムと協業…ロボット向け半導体開発・ロボットを製造現場で活用も（読売新聞オンライン）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA4NzFLLUNuR2dwSkFKZy04dl84Z0dmbGdLbmVLM0hrVVNQRC1mT3hMQ05ULUVlYUJpc3BCbExIZzNnc2h5emktVGpjUUtkcVBNc1dWdTFKQm9VVS1qT2dheWE2VEdJM0V3aW5xSm5ueUNPU2gtbU5ZM1A4bVUwZ28?oc=5",
+   "source": "Yahoo!ニュース",
+   "published": "2026-12-24T09:51:19+00:00",
+   "topics": [
+    "humanoid_ja"
+   ]
+  },
+  "5eedcfb5fa65e480": {
+   "id": "5eedcfb5fa65e480",
+   "title": "「シートベルトを確認するヒューマノイド」…現代自動車グループのフィジカルAIはどこまで？",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9vOFlFV2NlNHFrTXZJSjZIOEctTTZRR3J0Z0RERkZmTnZOM0VUckViN0pRLWJ2Y3JBb0F0N2ZHa29lbDRzZ2hfSDJvUHBSbGNSZGxV?oc=5",
+   "source": "매일경제",
+   "published": "2026-12-23T00:32:28+00:00",
+   "topics": [
+    "humanoid_ja"
+   ]
+  },
+  "ae832d80498b476c": {
+   "id": "ae832d80498b476c",
+   "title": "ルネサスとアトムが人型ロボ向け半導体で基本合意 ドーナッツは月25万円リース、GMOはロボットの手",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA2d08xRURmSllxeXRhWVhqY2xsWDVpWDFxVmxDeHFNNW1iNjcyczFNUnRJTVliN0pMVVpWU3VYV1l5NVAybGkxU0w4UklyRkV2SUk5My1KZ01SbnM?oc=5",
+   "source": "innovaTopia",
+   "published": "2026-12-26T08:07:00+00:00",
+   "topics": [
+    "humanoid_ja"
+   ]
+  },
+  "390c98d95545ff82": {
+   "id": "390c98d95545ff82",
+   "title": "RenesasとATOM、ヒューマノイド向け半導体と工場での実証試験に関する覚書を締結",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNHBvalA1bmd4Rk52LS1hdDBQWjNHbXNFSHdKcGltRlk0eGpBZGIwNjlhRUxKXzBpSDlsRlhENFlNOFVWaEpxNnJXWUZicTR6cDNOeGkzMThKY3o5eDh6WkNjTUVZd0N0cy1uZlBOVk9GMVUtUGtiZjNwa3lXdHkwVU1jakE5OW1BNnFKMVJtTmc5Zw?oc=5",
+   "source": "Unite.AI",
+   "published": "2026-12-24T06:00:02+00:00",
+   "topics": [
+    "humanoid_ja"
+   ]
+  },
+  "08f153024cc9a021": {
+   "id": "08f153024cc9a021",
+   "title": "ルネサスとアトム、人型ロボット向け半導体で協業―RZ/V2Hの評価から量産を目指す",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1wZGpCQ2ZhRk5kbzBYVVR5eDg0YnhYLXhFclVpVXVfZWRZVG1jQzZhbGMxWjRKNFc3UGFVVFJWbFNfTmRRU3BISUt6X3BLd0xTeXphNWRNZWNKdHcxWV9MV2otZ9IBaEFVX3lxTE9DaGpJZm9VNGV3OEFHbWtyTXRDaG1iSk1tRHp3dWVFX1hWblVvT0p0TWVwMW9jN3k2UnhHZEdsaXNpNzVmY0FRNnI0c2RaNk11VWNEV3Zad3k0a2J3RkFLSW1iNzUxTGVJ?oc=5",
+   "source": "財経新聞",
+   "published": "2026-12-26T05:35:03+00:00",
+   "topics": [
+    "humanoid_ja"
+   ]
+  },
+  "e2e931712aaeae41": {
+   "id": "e2e931712aaeae41",
+   "title": "テスラ、独当局がEMAG工作機械資産の買収を承認 ヒト型ロボット量産体制の構築へ前進",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBEcmgwcXJVQjZpdGF4UWRQd2pub0lsQmFGTW1GSHg4T0pTZHV2cVpqZmNRclBseHJXUlRHY2dZX3FKdEt5d014V3R6VkQ3aWhRelNua1lfcWhvVU91dUtDQUh3M0tDaDB3RHR3WVRsYWhCNlJV?oc=5",
+   "source": "BigGo ファイナンス",
+   "published": "2026-12-25T08:25:00+00:00",
+   "topics": [
+    "humanoid_ja"
+   ]
+  },
+  "13daf1c67ef106ab": {
+   "id": "13daf1c67ef106ab",
+   "title": "中国製人型ロボが転がる球体上で驚異のバランス制御を披露、量産競争へ技術力を誇示し米テスラを猛追",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBiY3gteDVDeVJlZl9uc09hTDlWZm5BaVRsYWdYaFNFdjUzQXBIRlNkUmpZZU1COGtqSnQwTlN6d2w1RzBiZUswQndBZzBwTWhMeVdXanN5M2RQYXVFenRJdlJqeWFMTWo00gFuQVVfeXFMTWRWazY5S2JDT2FHSVVuVm9DNnJWLXJDOW1sUnFIZEJieUlCblJ0dlpJZTRVMzVKaUg2N05Lc2ZuOHJKOGxvN0tRUmE2NS10OWdyVE5QcnpUd0loaWQ5TzVFNGxjM3BhcnRlLXNIb2c?oc=5",
+   "source": "Infoseek",
+   "published": "2026-12-26T18:00:00+00:00",
+   "topics": [
+    "humanoid_ja"
+   ]
   }
  },
- "updated_at": "2026-12-26T00:51:33.831960+00:00"
+ "updated_at": "2026-12-27T00:19:19.927268+00:00"
 }

@@ -1,25 +1,25 @@
 {
- "updated_at": "2026-12-26T00:51:34.564499+00:00",
+ "updated_at": "2026-12-27T00:19:20.810462+00:00",
  "kpi": {
-  "articles_7d": 644,
-  "articles_prev_7d": 809,
-  "sources_7d": 296,
-  "articles_30d": 3457,
-  "total_articles": 19081,
+  "articles_7d": 657,
+  "articles_prev_7d": 816,
+  "sources_7d": 301,
+  "articles_30d": 3354,
+  "total_articles": 19131,
   "oldest_news": "1970-01-01"
  },
  "wordcloud": [
   [
    "開発",
-   49
-  ],
-  [
-   "china",
-   39
+   52
   ],
   [
    "協業",
-   36
+   41
+  ],
+  [
+   "china",
+   33
   ],
   [
    "ces",
@@ -30,39 +30,55 @@
    26
   ],
   [
+   "現場",
+   25
+  ],
+  [
    "ソフトバンク",
    25
   ],
   [
-   "現場",
+   "半導体",
    24
   ],
   [
    "実証",
-   22
+   23
   ],
   [
    "建設",
    22
   ],
   [
+   "製造",
+   21
+  ],
+  [
    "実装",
    21
   ],
   [
-   "製造",
-   20
+   "産業",
+   19
   ],
   [
-   "半導体",
-   20
+   "アトム",
+   19
+  ],
+  [
+   "japan",
+   18
+  ],
+  [
+   "日本",
+   18
   ],
   [
    "検証",
    18
   ],
   [
-   "日本",
+   "factory",
    17
   ],
   [
@@ -70,43 +86,31 @@
    17
   ],
   [
-   "factory",
-   16
-  ],
-  [
-   "自動",
-   16
+   "ルネサス",
+   17
   ],
   [
    "中国",
    16
   ],
   [
-   "産業",
-   16
-  ],
-  [
-   "japan",
-   16
-  ],
-  [
-   "アトム",
-   16
-  ],
-  [
    "nvidia",
-   15
-  ],
-  [
-   "世界",
-   15
+   16
   ],
   [
    "社会",
    15
   ],
   [
+   "自動",
+   15
+  ],
+  [
    "技術",
+   15
+  ],
+  [
+   "世界",
    14
   ],
   [
@@ -114,15 +118,23 @@
    14
   ],
   [
-   "ルネサス",
-   14
-  ],
-  [
-   "billion",
+   "事業",
    13
   ],
   [
-   "market",
+   "制御",
+   13
+  ],
+  [
+   "企業",
+   13
+  ],
+  [
+   "工場",
+   13
+  ],
+  [
+   "韓国",
    13
   ],
   [
@@ -130,15 +142,11 @@
    13
   ],
   [
-   "市場",
+   "billion",
    12
   ],
   [
-   "企業",
-   12
-  ],
-  [
-   "工場",
+   "研究",
    12
   ],
   [
@@ -146,7 +154,15 @@
    12
   ],
   [
-   "launches",
+   "作業",
+   12
+  ],
+  [
+   "活用",
+   12
+  ],
+  [
+   "market",
    11
   ],
   [
@@ -154,15 +170,7 @@
    11
   ],
   [
-   "研究",
-   11
-  ],
-  [
-   "制御",
-   11
-  ],
-  [
-   "韓国",
+   "市場",
    11
   ],
   [
@@ -170,27 +178,27 @@
    11
   ],
   [
-   "作業",
-   11
-  ],
-  [
    "figure",
    11
   ],
   [
-   "活用",
+   "renesas",
    11
   ],
   [
-   "beijing",
-   10
+   "atom",
+   11
   ],
   [
-   "事業",
+   "新興",
    10
   ],
   [
    "導入",
+   10
+  ],
+  [
+   "korea",
    10
   ],
   [
@@ -206,15 +214,15 @@
    10
   ],
   [
-   "industry",
-   9
+   "startup",
+   10
   ],
   [
-   "エディオン",
-   9
+   "chips",
+   10
   ],
   [
-   "実験",
+   "ページ",
    9
   ],
   [
@@ -222,112 +230,116 @@
    9
   ],
   [
-   "新興",
+   "時代",
    9
   ],
   [
-   "時代",
+   "launches",
+   9
+  ],
+  [
+   "south",
+   9
+  ],
+  [
+   "secures",
    9
   ],
   [
    "政府",
    9
-  ],
-  [
-   "ハンド",
-   9
-  ],
-  [
-   "操作",
-   9
-  ],
-  [
-   "startup",
-   9
-  ],
-  [
-   "x-humanoid",
-   8
   ]
  ],
  "today_top5": [
   {
-   "title": "韓国フィジカルAI、器用な手先にこだわり スタートアップ企業、人間の繊細作業目指す (2026年12月26日掲載)",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5VMlFfUU1aSVBvbEVZNDZYLWJLQlM5eDBuQVU5ZDNNU05abTFjWElrMndpckZMNmlyZFR0THhBckM2TlZKOUNNLUVwT2psUDVxYml6Q0g2bFdqZUl4bnc?oc=5",
-   "source": "ライブドアニュース",
-   "published": "2026-12-25T23:05:05+00:00",
+   "title": "China’s humanoid robot output expected to top 100,000 units in 2026",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdE9peTM0NGIxTUNnNmVBcnBYcUc4LV8xVF9ocWVBYV9KWWZjdW85d0VObGdRYkVoUjBrX0JJRnIyWXRZSC1hSFBnUHNWTnB5LS1FYVQ1U3RDa0drTVlfNXNBVW5TVTc1UUtYc3h4N2RJbGpFX0hqQmFIaDJuay1oYkRNR0Nub0p6bF9CZGcwQ2JFYU11Zk1pS0pvSWxtUVhVS1ZhQ2pB?oc=5",
+   "source": "TV5 Kapatid Network",
+   "published": "2026-12-26T23:31:35+00:00",
    "count": 2,
    "sources": [
-    "NEWSjp",
-    "ライブドアニュース"
+    "TV5 Kapatid Network",
+    "巴士的報"
    ],
-   "score": 1.95
+   "score": 1.98
   },
   {
-   "title": "Physical AI Fellowship 2027 Offers Robotics Startups Up To $200,000 In AWS Credits",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE94azhrNWdQVm9PSndrY3liV3VIZlVZaTkzRWlDVnY2Rnk0U3liWDRWTDB4SXphbHNlcnM2NUs0MGM5TGlMaEFBVmp2d3Q5MnlrUXBGNnBxMG5fODlIZjUybVI3MUdzZzVXRkJIdXVscEtTM3hlaW5obg?oc=5",
-   "source": "Tech Build Africa",
-   "published": "2026-12-25T12:26:30+00:00",
+   "title": "Renesas and Atom team up on humanoid chips, joints and all",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE95ZDBXVFpQUkg1UkR0SWJCeE5iblBuQngta3pnN3Zha0xMLVpaQTNCdmdmZ3RnRTBLLVVSWGJzMElzLXZXU0gycjhvRzR1N29janc?oc=5",
+   "source": "Digg",
+   "published": "2026-12-26T16:41:01+00:00",
    "count": 2,
    "sources": [
-    "Opportunity Desk",
-    "Tech Build Africa"
+    "Digg",
+    "MLQ.ai"
    ],
-   "score": 1.68
+   "score": 1.8
   },
   {
-   "title": "大阪・なんばに最新ロボットが大集合！ フロア案内や商品説明を行うロボットがエディオンなんば本店で稼働中（BCN）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1kWW0zSXRuRnc1Y0tvR0RPcFl3VmhvOVdIeHN5N1p1clBZUlVEVTlxTXZ2andBSlZ3dU9FcEgwdkRXcEFfX00xelFyZFEtZWw0dFdkSEJOOUFJbUNQQWdRbGhiczZ0RjdkejI3cGJXYl8tZm9VMlN5N0JoQVdTb1k?oc=5",
-   "source": "Yahoo!ニュース",
-   "published": "2026-12-25T09:00:00+00:00",
-   "count": 2,
+   "title": "日立・阿部副社長に聞くフィジカルAIの展望 20兆円市場と「暗黙知の継承」：2026年ヒット記事を振り返る（1/3 ページ）",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ZYWZoay1fV2hsQVg3LVNxbmRmQ1ZQZDhXYXIycXhWR3NUT2JYdXJmYWY2cDJ1RUpGZ2g3Wkw2QWxfQllUZEhOM290UGF6d0pFSi11ZFd2LWZPOUFBd0ZDMzlRbGQxTE9MTExEcXNuZVYwQQ?oc=5",
+   "source": "ITmedia",
+   "published": "2026-12-26T23:00:00+00:00",
+   "count": 1,
    "sources": [
-    "Yahoo!ニュース",
-    "ライブドアニュース"
+    "ITmedia"
    ],
-   "score": 1.6
+   "score": 0.98
   },
   {
-   "title": "都庁内に“空飛ぶ警備員”が出動 ドローンによる夜間警備で「フィジカルAI」実証",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9XbmlXSlowRVc1NUc5QV84dWVqbUd1N0UtQUJWWUZwUWoyMG1nUGxrN1gwWTVQRmI0dXR2cUFTeGZ1TTZVTDJXMWdUeUduT3VNUVQxdDBuQQ?oc=5",
-   "source": "TBS NEWS DIG",
-   "published": "2026-12-25T07:55:34+00:00",
-   "count": 2,
+   "title": "富士通社長「フィジカルAIこそ日本の勝ち筋」 NVIDIAと挑む“脳”の開発：2026年ヒット記事を振り返る（1/4 ページ）",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBSVy1DeDd4V25xUDhQZ2JKRnJKR3RBajdIOWM1OVJzbFRSWFF5cGRlbzM0NU1CRE1qVy1DLUhqZU5jdEFJbkp5a2VVQkcyMHhWTHJXMjJYdGx3TjlGYjVBQ2NndDB6X2dBdjhiMFVacnh6QQ?oc=5",
+   "source": "ITmedia",
+   "published": "2026-12-26T23:00:00+00:00",
+   "count": 1,
    "sources": [
-    "TBS NEWS DIG",
-    "Yahoo!ニュース"
+    "ITmedia"
    ],
-   "score": 1.58
+   "score": 0.98
   },
   {
-   "title": "22関節の次世代多指ロボットハンドのフィジカルAI制御に向け連携",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5pR1lEUzhvNFZBRXQtN3NpU0JtaXNSUlgwVW1XTi1fSmdMNlY1cnlYbjBPUFQyemZGdzZ5d2tVQlNqODBwbkRGejZNOTFIYXYyYnZJN0VzMnNBZGFlNHYtaEJKSQ?oc=5",
-   "source": "株式会社インプレス",
-   "published": "2026-12-25T06:14:10+00:00",
-   "count": 2,
+   "title": "フィジカルAI、「日本発」へ官民協業が目指すモノ",
+   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1mdkJ3WE0taGFxajJSQTR6NkI1azhyMDNCLW1wYUVZWm8zLTZmNkxqVHc4MndOellUZ1VsZVpLaHRLQQ?oc=5",
+   "source": "ニュースイッチ by 日刊工業新聞社",
+   "published": "2026-12-26T21:03:00+00:00",
+   "count": 1,
    "sources": [
-    "PR TIMES",
-    "株式会社インプレス"
+    "ニュースイッチ by 日刊工業新聞社"
    ],
-   "score": 1.54
+   "score": 0.96
   }
  ],
  "hot_news": [
   {
-   "title": "ルネサス、スタートアップと協業、フィジカルAIロボット開発へ",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSDY5S1daVWhNOEExQ3dIX3MyZzkwbkxJR2tDejVzRGVTaHRxMDNoV0NCWjFQdGtiSDJZX2p3dnI1QmhLVmxVR2xGVy13RU9ocUFQSEVxcGhkSUtHRW1XbzFfaS1IN09xZHc5TC1uSWp6QXl3eDNYQUJ1Tkl1T1BOTXFyb2hBcXM?oc=5",
-   "source": "セミコンポータル",
-   "published": "2026-12-25T09:39:41+00:00",
-   "count": 10,
+   "title": "ルネサスとアトム、人型ロボット向け半導体で協業―RZ/V2Hの評価から量産を目指す",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1wZGpCQ2ZhRk5kbzBYVVR5eDg0YnhYLXhFclVpVXVfZWRZVG1jQzZhbGMxWjRKNFc3UGFVVFJWbFNfTmRRU3BISUt6X3BLd0xTeXphNWRNZWNKdHcxWV9MV2otZ9IBaEFVX3lxTE9DaGpJZm9VNGV3OEFHbWtyTXRDaG1iSk1tRHp3dWVFX1hWblVvT0p0TWVwMW9jN3k2UnhHZEdsaXNpNzVmY0FRNnI0c2RaNk11VWNEV3Zad3k0a2J3RkFLSW1iNzUxTGVJ?oc=5",
+   "source": "財経新聞",
+   "published": "2026-12-26T05:35:03+00:00",
+   "count": 6,
    "sources": [
     "DG Lab Haus",
+    "EE Times Japan",
     "Infoseek",
-    "PR TIMES",
-    "Renesas",
     "Reuters",
-    "Yahoo!ニュース"
+    "Yahoo!ニュース",
+    "財経新聞"
    ],
-   "score": 8.1
+   "score": 4.63
+  },
+  {
+   "title": "Renesas and Atom team up on humanoid chips, joints and all",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE95ZDBXVFpQUkg1UkR0SWJCeE5iblBuQngta3pnN3Zha0xMLVpaQTNCdmdmZ3RnRTBLLVVSWGJzMElzLXZXU0gycjhvRzR1N29janc?oc=5",
+   "source": "Digg",
+   "published": "2026-12-26T16:41:01+00:00",
+   "count": 5,
+   "sources": [
+    "Bloomberg.com",
+    "Digg",
+    "MLQ.ai",
+    "Reuters",
+    "The Next Web"
+   ],
+   "score": 4.5
   },
   {
    "title": "ソフトバンクと大和ハウス工業、建設業向けフィジカルAIで協業。施工業務の自動化に向けた共同検証を開始",
@@ -343,7 +355,7 @@
     "LOGI-BIZ online",
     "Yahoo!ファイナンス"
    ],
-   "score": 5.77
+   "score": 4.16
   },
   {
    "title": "フィジカルAIで4脚ロボットを「点検」から「設備操作」へ イクシスと富士ソフトが協業",
@@ -357,7 +369,20 @@
     "デジコン",
     "ロボスタ"
    ],
-   "score": 4.68
+   "score": 3.38
+  },
+  {
+   "title": "China’s humanoid robot output expected to top 100,000 units in 2026",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdE9peTM0NGIxTUNnNmVBcnBYcUc4LV8xVF9ocWVBYV9KWWZjdW85d0VObGdRYkVoUjBrX0JJRnIyWXRZSC1hSFBnUHNWTnB5LS1FYVQ1U3RDa0drTVlfNXNBVW5TVTc1UUtYc3h4N2RJbGpFX0hqQmFIaDJuay1oYkRNR0Nub0p6bF9CZGcwQ2JFYU11Zk1pS0pvSWxtUVhVS1ZhQ2pB?oc=5",
+   "source": "TV5 Kapatid Network",
+   "published": "2026-12-26T23:31:35+00:00",
+   "count": 3,
+   "sources": [
+    "EE Times Asia",
+    "TV5 Kapatid Network",
+    "巴士的報"
+   ],
+   "score": 2.97
   },
   {
    "title": "HII deploys first physical AI capability at Ingalls Shipbuilding with GrayMatter robotic blasting system",
@@ -371,21 +396,19 @@
     "GlobeNewswire",
     "Unite.AI"
    ],
-   "score": 3.96
+   "score": 2.86
   },
   {
-   "title": "Renesas and Atom Sign Humanoid Robot Chips Deal, Starting With 2024 Processor",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcUcwcmNHUTZxVUc0NHZsWWc2UHRSRkJybjZpcU1aaFRJSGxCX2J3ZHpGcmZhbHg3OEw1X1o5LUhqLUFKX2ZncE1uZ2FmNDFEVzRvc2JFWlpmWm14Y2hFaFVNakR1aXRVbVNUeVFaWmw3ZVpKOGM5ZXN2cjFNWE9mTzJ6SUJjOTRvSWpab2ZrQk1KWEk4UzJsR1NOQWN3VTdDVDBidWpPNnU4V3RwUExGR1M3WFQ2WEJxMkpCZjM3TQ?oc=5",
-   "source": "Tech Times",
-   "published": "2026-12-25T11:07:02+00:00",
-   "count": 4,
+   "title": "Robot Quits Its Job? Russian Humanoid Syoma Drops Shovel and Walks Away While Clearing Snow",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPM2pyWDI2Y0hHR0FIZF9XNXpBdFZXT0h5aXpMQU41VzFjSU9xamRkb01OWHg5MkRaN25NMHVDQ0FNMlNLMnZWcDNTZ3VMS2Zfakh6VmxZM05mVHYyWXlXbUYxU1JiU2ozU084LVJ6YUZZS1RIVmZGeHhSbFJ6MUg2c21sMVA1S1pUalFwRm5TUjFqM0FXeWRVM1p4RUxEdmxUQVYxNDRMbk5FREExMnpwdE9IREFQY3ltdllpTWVINWlPSEtBblZz0gHPAUFVX3lxTFBQQ0dsblpNdkFfM3lCSWl5cEc3ZmdveHZiMklaNW5oWmxFWGR5SkpYa2NYLUoyNWxWWmR2RkVPZ0hpNlJ0Vkd3Z3NHRnNscGxXbUFsYzl1T1ZPT1FFUGJpYU5oTHJlS2E4TENBSFotcS1jeFduTi0xSTA0NTltR1Q2aThSc2YxcjlhX0FJZTRWSEdGVVU4NWU4dU92cmhLZXlmdHJ4MHRxTjhNZVhCSDNVOTFjZ3hTTmVjZ3RKcnMxRGp4QjRXVWU4eEotdHBVTQ?oc=5",
+   "source": "NDTV",
+   "published": "2026-12-26T08:45:02+00:00",
+   "count": 3,
    "sources": [
-    "Bloomberg.com",
-    "Reuters",
-    "Tech Times",
-    "The Next Web"
+    "NDTV",
+    "The Times of India"
    ],
-   "score": 3.3
+   "score": 2.42
   },
   {
    "title": "ソフトバンクと大和ハウス、建設業界特化フィジカルAIで協業",
@@ -401,63 +424,36 @@
     "建設通信新聞Digital",
     "月刊「事業構想」オンライン"
    ],
-   "score": 2.77
+   "score": 2.0
   },
   {
-   "title": "大阪・なんばに最新ロボットが大集合！ フロア案内や商品説明を行うロボットがエディオンなんば本店で稼働中（BCN）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1kWW0zSXRuRnc1Y0tvR0RPcFl3VmhvOVdIeHN5N1p1clBZUlVEVTlxTXZ2andBSlZ3dU9FcEgwdkRXcEFfX00xelFyZFEtZWw0dFdkSEJOOUFJbUNQQWdRbGhiczZ0RjdkejI3cGJXYl8tZm9VMlN5N0JoQVdTb1k?oc=5",
-   "source": "Yahoo!ニュース",
-   "published": "2026-12-25T09:00:00+00:00",
+   "title": "フィジカルAI、「日本発」へ官民協業が目指すモノ",
+   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1mdkJ3WE0taGFxajJSQTR6NkI1azhyMDNCLW1wYUVZWm8zLTZmNkxqVHc4MndOellUZ1VsZVpLaHRLQQ?oc=5",
+   "source": "ニュースイッチ by 日刊工業新聞社",
+   "published": "2026-12-26T21:03:00+00:00",
+   "count": 2,
+   "sources": [
+    "ニュースイッチ by 日刊工業新聞社",
+    "日刊工業新聞"
+   ],
+   "score": 1.91
+  },
+  {
+   "title": "ルネサス、スタートアップと協業、フィジカルAIロボット開発へ",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSDY5S1daVWhNOEExQ3dIX3MyZzkwbkxJR2tDejVzRGVTaHRxMDNoV0NCWjFQdGtiSDJZX2p3dnI1QmhLVmxVR2xGVy13RU9ocUFQSEVxcGhkSUtHRW1XbzFfaS1IN09xZHc5TC1uSWp6QXl3eDNYQUJ1Tkl1T1BOTXFyb2hBcXM?oc=5",
+   "source": "セミコンポータル",
+   "published": "2026-12-25T09:39:41+00:00",
    "count": 3,
    "sources": [
-    "Yahoo!ニュース",
-    "ライブドアニュース",
-    "ｄメニューニュース"
-   ],
-   "score": 2.41
-  },
-  {
-   "title": "ソフトバンクと大和ハウスが建設特化のフィジカルAI社会実装へ 国産人型ロボで床工事自動化を検証",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBsYWlRY2dRNDZxV1lJSUNrOHQ4blNQc2x1WS1CT1RlMkkwdU5aLWFDWkZhQnRvdC10WTU4c1VUN1pOVS1EOHpSVzVEcnVTQ3ktRXU1RHJRYnV1NEFqejJVdmMtMWJhZ3hMZFcyTw?oc=5",
-   "source": "ITmedia",
-   "published": "2026-12-24T02:00:00+00:00",
-   "count": 4,
-   "sources": [
-    "BigGo ファイナンス",
-    "ITmedia",
-    "Infoseek",
-    "マイナビニュース"
-   ],
-   "score": 2.09
-  },
-  {
-   "title": "韓国フィジカルAI、器用な手先にこだわり スタートアップ企業、人間の繊細作業目指す (2026年12月26日掲載)",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5VMlFfUU1aSVBvbEVZNDZYLWJLQlM5eDBuQVU5ZDNNU05abTFjWElrMndpckZMNmlyZFR0THhBckM2TlZKOUNNLUVwT2psUDVxYml6Q0g2bFdqZUl4bnc?oc=5",
-   "source": "ライブドアニュース",
-   "published": "2026-12-25T23:05:05+00:00",
-   "count": 2,
-   "sources": [
-    "NEWSjp",
+    "Renesas",
+    "セミコンポータル",
     "ライブドアニュース"
    ],
-   "score": 1.95
-  },
-  {
-   "title": "LG Display Real-Face Display for Robots at CES 2027",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZm1pMkNRTXBiRGxZMkcwTEN1cW9xa0FmbkJhSFJZQjBaOHlmd1RadjVjSjhFNGtwaW4xQ3NTZEl0a1RENHVFaE9RUjBadGtnTFRMRHZhdGNyN0tZdmZ2OGtYdW5mV2hXVURzamV1dzltTXJ5QlZaVnNwNzl0Q1NEMWFNcTE5VTR0?oc=5",
-   "source": "Hardware Busters",
-   "published": "2026-12-25T20:30:00+00:00",
-   "count": 2,
-   "sources": [
-    "Hardware Busters",
-    "Superpower Daily"
-   ],
-   "score": 1.88
+   "score": 1.75
   }
  ],
  "trend": {
   "dates": [
-   "2026-11-27",
    "2026-11-28",
    "2026-11-29",
    "2026-11-30",
@@ -486,14 +482,14 @@
    "2026-12-23",
    "2026-12-24",
    "2026-12-25",
-   "2026-12-26"
+   "2026-12-26",
+   "2026-12-27"
   ],
   "series": [
    {
     "id": "physical_ai_en",
     "label": "Physical AI (EN)",
     "values": [
-     37,
      5,
      11,
      31,
@@ -520,16 +516,16 @@
      33,
      33,
      42,
-     27,
-     12,
-     1
+     28,
+     13,
+     7,
+     0
     ]
    },
    {
     "id": "physical_ai_ja",
     "label": "フィジカルAI",
     "values": [
-     30,
      12,
      25,
      27,
@@ -554,10 +550,11 @@
      5,
      12,
      46,
-     61,
-     29,
-     32,
-     22,
+     63,
+     31,
+     34,
+     24,
+     5,
      0
     ]
    },
@@ -565,7 +562,6 @@
     "id": "embodied_ai",
     "label": "Embodied AI (EN)",
     "values": [
-     4,
      2,
      0,
      8,
@@ -592,8 +588,9 @@
      4,
      8,
      3,
-     5,
+     6,
      3,
+     0,
      0
     ]
    },
@@ -601,7 +598,6 @@
     "id": "humanoid_en",
     "label": "Humanoid robot (EN)",
     "values": [
-     38,
      8,
      50,
      60,
@@ -627,9 +623,10 @@
      17,
      21,
      29,
-     30,
+     31,
      20,
      18,
+     15,
      0
     ]
    },
@@ -637,7 +634,6 @@
     "id": "humanoid_ja",
     "label": "ヒューマノイド (JA)",
     "values": [
-     27,
      9,
      25,
      32,
@@ -662,10 +658,11 @@
      4,
      6,
      14,
-     21,
-     23,
-     19,
-     12,
+     22,
+     24,
+     22,
+     14,
+     7,
      0
     ]
    }
@@ -688,13 +685,13 @@
    "name": "GOOGLE LLC",
    "core": "GOOGLE",
    "patents": 275,
-   "news": 7
+   "news": 6
   },
   {
    "name": "HONDA MOTOR CO LTD",
    "core": "HONDA MOTOR",
    "patents": 263,
-   "news": 3
+   "news": 0
   },
   {
    "name": "SAMSUNG ELECTRONICS CO LTD",
@@ -712,7 +709,7 @@
    "name": "NVIDIA CORP",
    "core": "NVIDIA",
    "patents": 213,
-   "news": 65
+   "news": 62
   },
   {
    "name": "QUALCOMM INC",
